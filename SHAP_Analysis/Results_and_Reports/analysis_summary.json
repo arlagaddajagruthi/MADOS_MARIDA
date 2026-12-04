@@ -1,0 +1,134 @@
+{
+  "n_patches": 26,
+  "n_pixels": 6048,
+  "classes_covered": 15,
+  "pixel_counts": {
+    "Marine Debris": 353,
+    "Dense Sargassum": 600,
+    "Sparse Floating Algae": 278,
+    "Natural Organic Material": 43,
+    "Ship": 617,
+    "Oil Spill": 344,
+    "Marine Water": 708,
+    "Sediment-Laden Water": 300,
+    "Foam": 262,
+    "Turbid Water": 300,
+    "Shallow Water": 308,
+    "Waves & Wakes": 540,
+    "Oil Platform": 563,
+    "Jellyfish": 532,
+    "Sea snot": 300
+  },
+  "max_efficiency_error_logit": 3.814697265625e-06,
+  "max_efficiency_error_prob": 1.7881393432617188e-07,
+  "sampled_pixel_accuracy": 0.7164351851851852,
+  "deletion_auc_median_curve": {
+    "SHAP order (most positive first)": 0.0423023759771253,
+    "random order (mean of 100)": 0.5404536247783578,
+    "reverse SHAP order": 0.8109864537199478
+  },
+  "model_validation": {
+    "test_patches": 120,
+    "annotated_pixels": 63746,
+    "overall_accuracy": 0.8670034198224202,
+    "mean_IoU": 0.4631717781865881,
+    "mean_F1": 0.5677815838502988
+  },
+  "global_ranking": [
+    "B4",
+    "B8",
+    "B8A",
+    "B3",
+    "B11",
+    "B12",
+    "B5",
+    "B7",
+    "B1",
+    "B6",
+    "B2"
+  ],
+  "global_importance": {
+    "B1": 0.6817583441734314,
+    "B2": 0.40484416484832764,
+    "B3": 0.9895488023757935,
+    "B4": 2.45597243309021,
+    "B5": 0.8620775938034058,
+    "B6": 0.4995240569114685,
+    "B7": 0.7547739148139954,
+    "B8": 1.2637206315994263,
+    "B8A": 1.1848819255828857,
+    "B11": 0.9503573179244995,
+    "B12": 0.8903043270111084
+  },
+  "interaction_share_pct": {
+    "Marine Debris": 61.960784912109375,
+    "Dense Sargassum": 63.651187896728516,
+    "Sparse Floating Algae": 62.55074691772461,
+    "Natural Organic Material": 61.67327880859375,
+    "Ship": 55.67852783203125,
+    "Oil Spill": 67.64834594726562,
+    "Marine Water": 57.35873031616211,
+    "Sediment-Laden Water": 48.93822479248047,
+    "Foam": 50.58917236328125,
+    "Turbid Water": 66.799072265625,
+    "Shallow Water": 57.14493942260742,
+    "Waves & Wakes": 62.033634185791016,
+    "Oil Platform": 62.46235275268555,
+    "Jellyfish": 60.241573333740234,
+    "Sea snot": 63.59763717651367
+  },
+  "top_global_pairs": [
+    [
+      "B4",
+      "B11",
+      1.0660560131072998
+    ],
+    [
+      "B6",
+      "B8A",
+      0.8774893283843994
+    ],
+    [
+      "B4",
+      "B5",
+      0.7994009852409363
+    ]
+  ],
+  "confused_pairs": [
+    [
+      "Waves & Wakes",
+      "Marine Water",
+      391
+    ],
+    [
+      "Oil Spill",
+      "Marine Water",
+      287
+    ],
+    [
+      "Ship",
+      "Oil Platform",
+      224
+    ],
+    [
+      "Jellyfish",
+      "Ship",
+      152
+    ],
+    [
+      "Marine Water",
+      "Waves & Wakes",
+      101
+    ],
+    [
+      "Oil Platform",
+      "Ship",
+      82
+    ]
+  ],
+  "resolution_share": {
+    "10": 46.7562370300293,
+    "20": 47.01070022583008,
+    "60": 6.233068943023682
+  }
+}

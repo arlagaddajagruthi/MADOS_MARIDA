@@ -1,0 +1,73 @@
+# =====================================================================
+# MARIDA_MADOS project - files that must NOT be committed to Git
+# =====================================================================
+
+# ---------- Model weights / checkpoints ----------
+*.pth
+*.pt
+*.ckpt
+*.onnx
+*.safetensors
+model_code/marinext/trained_models/
+
+# ---------- Datasets (download separately, see model_code/data/README.txt) ----------
+MADOS/
+MARIDA/
+MADOS_nearest/
+**/MADOS/
+**/MARIDA/
+**/MADOS_nearest/
+*.tif
+*.tiff
+*.h5
+*.hdf5
+
+# keep the placeholder notes, ignore everything else in data/ and logs/
+model_code/data/*
+!model_code/data/README.txt
+model_code/logs/*
+!model_code/logs/README.txt
+
+# ---------- Training / evaluation outputs ----------
+runs/
+**/predicted_marinext/
+tensorboard/
+events.out.tfevents.*
+wandb/
+*.log
+
+# ---------- Archives ----------
+*.zip
+*.tar
+*.tar.gz
+*.7z
+*.rar
+
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# ---------- Environments ----------
+.venv/
+venv/
+env/
+.env
+.conda/
+
+# ---------- IDE / editor ----------
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ---------- OS files ----------
+.DS_Store
+Thumbs.db
+desktop.ini
