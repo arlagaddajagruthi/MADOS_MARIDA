@@ -1,0 +1,16 @@
+name: marida
+channels:
+  - conda-forge
+dependencies:
+  - python=3.13
+  - numpy>=2.0          # left loose: shap needs numba, which often lags the newest numpy
+  - pandas=2.3          # kept on 2.x: pandas 3 changes the default string dtype, which affects the HDF5 (PyTables) tables used here
+  - pytables=3.11       # backend for pandas HDFStore (.h5 feature tables)
+  - gdal>=3.10          # osgeo.gdal, used in utils/spectral_extraction.py; left loose so conda can match rasterio's libgdal build
+  - rasterio=1.5
+  - scikit-image=0.26
+  - scikit-learn=1.9
+  - joblib=1.6
+  - tqdm=4.70
+  - shap=0.54           # SHAP analysis of the random forest (pulls in numba)
+  - matplotlib-base     # needed for shap's plots (summary, dependence, waterfall)

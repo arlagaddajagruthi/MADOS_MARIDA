@@ -1,0 +1,12 @@
+Date,Tile,Image,XCoords,YCoords,True,Predicted
+3-11-16,16PDC,7,467785.0,1753185.0,Clouds,Clouds
+30-8-18,16PCC,23,335535.0,1774905.0,Dense Sargassum,Dense Sargassum
+14-11-18,48PZC,2,865285.0,1758785.0,Foam,Foam
+22-12-20,18QYF,0,729445.0,2086405.0,Marine Debris,Marine Debris
+27-1-19,16PCC,14,365915.0,1770375.0,Marine Water,Marine Water
+17-7-16,51PTS,1,258015.0,1615595.0,Natural Organic Material,Natural Organic Material
+14-9-18,16PCC,9,361555.0,1744305.0,Sediment-Laden Water,Sediment-Laden Water
+27-1-19,16QED,8,542395.0,1800825.0,Shallow Water,Shallow Water
+14-9-18,16PCC,41,396845.0,1749955.0,Ship,Ship
+27-1-19,16QED,0,538725.0,1804735.0,Sparse Sargassum,Sparse Sargassum
+30-8-18,16PCC,29,367595.0,1742455.0,Turbid Water,Turbid Water

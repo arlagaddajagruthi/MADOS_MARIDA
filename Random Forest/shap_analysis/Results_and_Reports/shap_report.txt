@@ -1,0 +1,112 @@
+SHAP analysis - MARIDA Random Forest (test set)
+==================================================
+
+Pixels explained: 8458  (up to 1000 per class, seed 0)
+Accuracy on these pixels: 0.837
+
+Pixels per class:
+Class
+Clouds                      1000
+Sediment-Laden Water        1000
+Marine Water                1000
+Turbid Water                1000
+Shallow Water               1000
+Ship                        1000
+Sparse Sargassum             881
+Dense Sargassum              760
+Foam                         387
+Marine Debris                381
+Natural Organic Material      49
+
+Top 5 features (global mean |SHAP|):
+NRD     0.020335
+NDWI    0.019905
+NDVI    0.019249
+FDI     0.018283
+CON     0.017708
+
+Top 10 features (global mean |SHAP|):
+NRD      0.020335
+NDWI     0.019905
+NDVI     0.019249
+FDI      0.018283
+CON      0.017708
+NDMI     0.012852
+FAI      0.011796
+BSI      0.010926
+nm560    0.009985
+DIS      0.009494
+
+Top 15 features (global mean |SHAP|):
+NRD       0.020335
+NDWI      0.019905
+NDVI      0.019249
+FDI       0.018283
+CON       0.017708
+NDMI      0.012852
+FAI       0.011796
+BSI       0.010926
+nm560     0.009985
+DIS       0.009494
+nm842     0.009060
+nm1600    0.008644
+nm440     0.008236
+nm665     0.008187
+nm2200    0.008184
+
+Top 5 features per class:
+  Clouds: CON, COR, NDMI, NDWI, nm440
+  Dense Sargassum: FAI, NDVI, NRD, NDWI, FDI
+  Foam: CON, DIS, NRD, NDWI, FDI
+  Marine Debris: FDI, NDWI, NDMI, NDVI, NRD
+  Marine Water: FDI, nm560, NRD, NDWI, nm842
+  Natural Organic Material: BSI, NDWI, NRD, NDVI, FAI
+  Sediment-Laden Water: NRD, CON, nm705, nm665, FDI
+  Shallow Water: NDWI, FDI, nm560, nm842, NDVI
+  Ship: CON, DIS, nm1600, nm2200, nm440
+  Sparse Sargassum: NDVI, NRD, BSI, NDWI, nm490
+  Turbid Water: NDWI, NDVI, NRD, FDI, FAI
+
+Top 10 features per class:
+  Clouds: CON, COR, NDMI, NDWI, nm440, nm2200, nm1600, NRD, NDVI, FDI
+  Dense Sargassum: FAI, NDVI, NRD, NDWI, FDI, BSI, nm783, NDMI, nm842, nm740
+  Foam: CON, DIS, NRD, NDWI, FDI, NDVI, ASM, NDMI, ENER, nm2200
+  Marine Debris: FDI, NDWI, NDMI, NDVI, NRD, nm2200, FAI, COR, nm705, nm842
+  Marine Water: FDI, nm560, NRD, NDWI, nm842, NDVI, FAI, nm665, nm783, COR
+  Natural Organic Material: BSI, NDWI, NRD, NDVI, FAI, NDMI, nm1600, nm490, nm440, CON
+  Sediment-Laden Water: NRD, CON, nm705, nm665, FDI, NDVI, DIS, nm1600, NDMI, nm783
+  Shallow Water: NDWI, FDI, nm560, nm842, NDVI, NDMI, NRD, nm440, CON, ASM
+  Ship: CON, DIS, nm1600, nm2200, nm440, nm842, BSI, ASM, NDVI, FDI
+  Sparse Sargassum: NDVI, NRD, BSI, NDWI, nm490, FAI, FDI, SI, nm560, nm665
+  Turbid Water: NDWI, NDVI, NRD, FDI, FAI, nm560, nm842, CON, nm783, nm440
+
+Top 15 features per class:
+  Clouds: CON, COR, NDMI, NDWI, nm440, nm2200, nm1600, NRD, NDVI, FDI, DIS, nm490, nm842, ENER, ASM
+  Dense Sargassum: FAI, NDVI, NRD, NDWI, FDI, BSI, nm783, NDMI, nm842, nm740, nm865, nm705, nm560, SI, CON
+  Foam: CON, DIS, NRD, NDWI, FDI, NDVI, ASM, NDMI, ENER, nm2200, HOMO, nm560, FAI, nm440, nm842
+  Marine Debris: FDI, NDWI, NDMI, NDVI, NRD, nm2200, FAI, COR, nm705, nm842, BSI, nm1600, nm440, nm490, CON
+  Marine Water: FDI, nm560, NRD, NDWI, nm842, NDVI, FAI, nm665, nm783, COR, NDMI, nm705, SI, nm440, nm740
+  Natural Organic Material: BSI, NDWI, NRD, NDVI, FAI, NDMI, nm1600, nm490, nm440, CON, nm865, FDI, nm560, nm665, nm842
+  Sediment-Laden Water: NRD, CON, nm705, nm665, FDI, NDVI, DIS, nm1600, NDMI, nm783, nm560, BSI, SI, nm740, nm842
+  Shallow Water: NDWI, FDI, nm560, nm842, NDVI, NDMI, NRD, nm440, CON, ASM, nm490, BSI, ENER, FAI, nm665
+  Ship: CON, DIS, nm1600, nm2200, nm440, nm842, BSI, ASM, NDVI, FDI, NDWI, ENER, NRD, NDMI, COR
+  Sparse Sargassum: NDVI, NRD, BSI, NDWI, nm490, FAI, FDI, SI, nm560, nm665, NDMI, nm783, nm1600, CON, nm2200
+  Turbid Water: NDWI, NDVI, NRD, FDI, FAI, nm560, nm842, CON, nm783, nm440, BSI, nm665, nm740, nm705, NDMI
+
+
+Top 15 feature interactions:
+FDI    NDWI    0.003335
+NDWI   NRD     0.003102
+NDVI   NDWI    0.003017
+       FDI     0.002577
+FDI    NRD     0.002314
+NDVI   NRD     0.002298
+NDWI   NDMI    0.002293
+NRD    CON     0.002267
+NDWI   CON     0.002151
+NDVI   BSI     0.001979
+FAI    NDWI    0.001958
+NDVI   CON     0.001955
+NDWI   BSI     0.001942
+CON    DIS     0.001774
+nm560  FDI     0.001742
