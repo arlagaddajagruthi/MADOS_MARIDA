@@ -1,0 +1,12 @@
+class,Top 5,Top 10,Top 15,All 25
+Clouds,0.8181,0.8474,0.858,0.9147
+Dense Sargassum,0.9064,0.9141,0.9122,0.9333
+Foam,0.5551,0.6798,0.6238,0.7523
+Marine Debris,0.2703,0.7588,0.7728,0.7893
+Marine Water,0.7972,0.8002,0.8016,0.8597
+Natural Organic Material,0.4578,0.3704,0.3922,0.375
+Sediment-Laden Water,0.9939,0.9965,0.996,0.9975
+Shallow Water,0.4923,0.4115,0.4275,0.4549
+Ship,0.6012,0.7173,0.7356,0.8072
+Sparse Sargassum,0.8811,0.9,0.866,0.9175
+Turbid Water,0.941,0.933,0.9277,0.941

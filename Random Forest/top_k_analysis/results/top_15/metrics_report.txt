@@ -1,0 +1,47 @@
+Random Forest (MARIDA) - evaluation metrics
+============================================================
+
+Model
+  n_estimators: 125
+  max_depth: 20
+  class_weight: balanced_subsample
+  n_features: 15
+  features: ['NRD', 'NDWI', 'NDVI', 'FDI', 'CON', 'NDMI', 'FAI', 'BSI', 'nm560', 'DIS', 'nm842', 'nm1600', 'nm440', 'nm665', 'nm2200']
+  classes: ['Clouds', 'Dense Sargassum', 'Foam', 'Marine Debris', 'Marine Water', 'Natural Organic Material', 'Sediment-Laden Water', 'Shallow Water', 'Ship', 'Sparse Sargassum', 'Turbid Water']
+  oob_score: 0.9889593211181802
+
+Overall metrics (rows = split)
+       n_pixels  overall_accuracy  balanced_accuracy_mPA  cohen_kappa     mcc  precision_macro  recall_macro  f1_macro  precision_weighted  recall_weighted  f1_weighted    miou  iou_weighted  roc_auc_macro_ovr  average_precision_macro  log_loss
+split                                                                                                                                                                                                                                               
+val    213102.0            0.9449                 0.7611       0.9081  0.9089           0.7917        0.7611    0.7694              0.9510           0.9449       0.9461  0.6482        0.9062             0.9884                   0.7871    0.1536
+test   194863.0            0.9197                 0.7594       0.8836  0.8842           0.7579        0.7594    0.7558              0.9224           0.9197       0.9198  0.6418        0.8644             0.9837                   0.7873    0.2119
+
+Per-class metrics - val split
+                          precision  recall      f1     iou  roc_auc  average_precision  support  predicted
+class                                                                                                      
+Clouds                       0.8934  0.8320  0.8616  0.7569   0.9949             0.9580    19262      17938
+Dense Sargassum              0.9926  0.8055  0.8893  0.8007   0.9927             0.9599     1167        947
+Foam                         0.7590  0.5718  0.6522  0.4839   0.9871             0.7451      369        278
+Marine Debris                0.7837  0.8428  0.8122  0.6838   0.9825             0.8358     1075       1156
+Marine Water                 0.7396  0.9103  0.8161  0.6894   0.9905             0.9341    24270      29871
+Natural Organic Material     0.5135  0.4130  0.4578  0.2969   0.9662             0.3497       92         74
+Sediment-Laden Water         0.9977  0.9976  0.9977  0.9953   1.0000             1.0000   125565     125553
+Shallow Water                0.8091  0.5955  0.6860  0.5221   0.9860             0.6988     1011        744
+Ship                         0.6772  0.7485  0.7111  0.5517   0.9853             0.7524     1340       1481
+Sparse Sargassum             0.5591  0.7740  0.6492  0.4806   0.9882             0.4289      385        533
+Turbid Water                 0.9840  0.8809  0.9296  0.8684   0.9990             0.9958    38566      34527
+
+Per-class metrics - test split
+                          precision  recall      f1     iou  roc_auc  average_precision  support  predicted
+class                                                                                                      
+Clouds                       0.9066  0.8143  0.8580  0.7513   0.9908             0.9588    32843      29497
+Dense Sargassum              0.9607  0.8684  0.9122  0.8386   0.9986             0.9750      760        687
+Foam                         0.6628  0.5891  0.6238  0.4533   0.9958             0.6609      387        344
+Marine Debris                0.6893  0.8793  0.7728  0.6297   0.9992             0.8310      381        486
+Marine Water                 0.7493  0.8616  0.8016  0.6688   0.9804             0.9005    30619      35207
+Natural Organic Material     0.3774  0.4082  0.3922  0.2439   0.9282             0.2524       49         53
+Sediment-Laden Water         0.9926  0.9995  0.9960  0.9921   1.0000             1.0000    93037      93678
+Shallow Water                0.4882  0.3803  0.4275  0.2719   0.9386             0.3511     2506       1952
+Ship                         0.7285  0.7428  0.7356  0.5817   0.9932             0.8184     1174       1197
+Sparse Sargassum             0.8325  0.9024  0.8660  0.7637   0.9991             0.9302      881        955
+Turbid Water                 0.9490  0.9072  0.9277  0.8651   0.9967             0.9823    32226      30807

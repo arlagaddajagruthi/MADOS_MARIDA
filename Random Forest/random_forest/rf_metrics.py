@@ -361,20 +361,22 @@ def plot_split_comparison(overall_df, per_class_f1, out_dir):
     savefig(os.path.join(out_dir, 'per_class_f1_by_split.png'))
 
 
-def plot_feature_importance(values, path, title, xlabel, err=None):
-    s = pd.Series(values, index=rf_features)
+def plot_feature_importance(values, path, title, xlabel, err=None, features=None):
+    features = features or rf_features
+    s = pd.Series(values, index=features)
     order = s.sort_values().index
     y = np.arange(len(order))
     fig, ax = plt.subplots(figsize=(7, 0.28 * len(order) + 1.5))
     ax.barh(y, s[order], height=0.65, color=[GROUP_COLOR[FEATURE_GROUP[f]] for f in order],
-            xerr=None if err is None else pd.Series(err, index=rf_features)[order],
+            xerr=None if err is None else pd.Series(err, index=features)[order],
             error_kw=dict(ecolor=INK2, lw=1, capsize=2))
     ax.set_yticks(y, order)
     ax.set_xlabel(xlabel)
     ax.xaxis.grid(True)
     ax.set_axisbelow(True)
     ax.set_title(title, loc='left', pad=24)
-    ax.legend(handles=[Patch(color=c, label=g) for g, c in GROUP_COLOR.items()],
+    present = {FEATURE_GROUP[f] for f in features}
+    ax.legend(handles=[Patch(color=c, label=g) for g, c in GROUP_COLOR.items() if g in present],
               ncol=3, loc='lower left', bbox_to_anchor=(0, 1.0), borderaxespad=0.2)
     savefig(path)
 
@@ -400,11 +402,13 @@ def write_report(path, overall_df, per_class_all, model_info):
 
 
 # ---------------------------------------------------------------- main entry
-def run_evaluation(pipe, split_data, out_dir=metrics_root, perm_per_class=2000, perm_split=None):
+def run_evaluation(pipe, split_data, out_dir=metrics_root, perm_per_class=2000, perm_split=None, features=None):
     '''
     pipe       : fitted sklearn Pipeline (scaler + rf)
     split_data : {split_name: (X, y)} e.g. {'val': (X_val, y_val), 'test': (X_test, y_test)}
+    features   : names of the columns of X, in order (default: all 25 rf_features)
     '''
+    features = list(features or rf_features)
     os.makedirs(out_dir, exist_ok=True)
     rf = pipe.named_steps['rf']
     classes = list(pipe.classes_)
@@ -426,11 +430,12 @@ def run_evaluation(pipe, split_data, out_dir=metrics_root, perm_per_class=2000, 
     plot_split_comparison(overall_df, per_class_f1, out_dir)
 
     # impurity-based (MDI) importance, built into the trained forest
-    mdi = pd.DataFrame({'feature': rf_features, 'group': [FEATURE_GROUP[f] for f in rf_features],
+    mdi = pd.DataFrame({'feature': features, 'group': [FEATURE_GROUP[f] for f in features],
                         'mdi_importance': rf.feature_importances_}).sort_values('mdi_importance', ascending=False)
     mdi.round(5).to_csv(os.path.join(out_dir, 'feature_importance_mdi.csv'), index=False)
     plot_feature_importance(rf.feature_importances_, os.path.join(out_dir, 'feature_importance_mdi.png'),
-                            'Random Forest: impurity-based feature importance (MDI)', 'Mean decrease in impurity')
+                            'Random Forest: impurity-based feature importance (MDI)', 'Mean decrease in impurity',
+                            features=features)
 
     # permutation importance: drop in macro F1 when one feature is shuffled
     if perm_per_class > 0:
@@ -443,17 +448,18 @@ def run_evaluation(pipe, split_data, out_dir=metrics_root, perm_per_class=2000, 
         pi = permutation_importance(pipe, Xp, yp, scoring=f1_macro, n_repeats=5,
                                     random_state=SEED, n_jobs=1)
         print(f'[metrics] permutation importance done ({time.time() - t0:.0f}s)')
-        pd.DataFrame({'feature': rf_features, 'group': [FEATURE_GROUP[f] for f in rf_features],
+        pd.DataFrame({'feature': features, 'group': [FEATURE_GROUP[f] for f in features],
                       'f1_macro_drop_mean': pi.importances_mean, 'f1_macro_drop_std': pi.importances_std}) \
             .sort_values('f1_macro_drop_mean', ascending=False).round(5) \
             .to_csv(os.path.join(out_dir, 'permutation_importance.csv'), index=False)
         plot_feature_importance(pi.importances_mean, os.path.join(out_dir, 'permutation_importance.png'),
                                 f'Random Forest: permutation importance ({perm_split} split)',
-                                'Drop in macro F1 when the feature is shuffled', err=pi.importances_std)
+                                'Drop in macro F1 when the feature is shuffled', err=pi.importances_std,
+                                features=features)
 
     model_info = {
         'n_estimators': rf.n_estimators, 'max_depth': rf.max_depth,
-        'class_weight': rf.class_weight, 'n_features': len(rf_features), 'classes': classes,
+        'class_weight': rf.class_weight, 'n_features': len(features), 'features': features, 'classes': classes,
         'oob_score': float(rf.oob_score_) if getattr(rf, 'oob_score', False) and hasattr(rf, 'oob_score_') else None,
     }
     with open(os.path.join(out_dir, 'metrics_summary.json'), 'w') as f:

@@ -1,0 +1,6 @@
+feature,group,mdi_importance
+CON,GLCM texture,0.21882
+NDVI,Spectral index,0.21334
+NRD,Spectral index,0.20407
+FDI,Spectral index,0.18514
+NDWI,Spectral index,0.17863

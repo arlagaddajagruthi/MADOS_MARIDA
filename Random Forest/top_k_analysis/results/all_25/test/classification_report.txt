@@ -1,0 +1,38 @@
+Random Forest - test split
+
+                          precision    recall  f1-score   support
+
+                  Clouds     0.9804    0.8573    0.9147     32843
+         Dense Sargassum     0.9364    0.9303    0.9333       760
+                    Foam     0.7552    0.7494    0.7523       387
+           Marine Debris     0.7092    0.8898    0.7893       381
+            Marine Water     0.7922    0.9398    0.8597     30619
+Natural Organic Material     0.4839    0.3061    0.3750        49
+    Sediment-Laden Water     0.9954    0.9996    0.9975     93037
+           Shallow Water     0.5742    0.3767    0.4549      2506
+                    Ship     0.7978    0.8169    0.8072      1174
+        Sparse Sargassum     0.9134    0.9217    0.9175       881
+            Turbid Water     0.9596    0.9232    0.9410     32226
+
+                accuracy                         0.9429    194863
+               macro avg     0.8089    0.7919    0.7948    194863
+            weighted avg     0.9466    0.9429    0.9427    194863
+
+
+MARIDA-style confusion matrix (rows = true, columns = predicted):
+                           Clouds Dense Sargassum   Foam Marine Debris Marine Water Natural Organic Material Sediment-Laden Water Shallow Water    Ship Sparse Sargassum Turbid Water        Sum Recall
+Clouds                    28156.0             0.0    0.0           8.0       4612.0                      0.0                  0.0           8.0    19.0             21.0         19.0    32843.0   0.86
+Dense Sargassum               0.0           707.0    0.0           0.0          0.0                      0.0                  0.0           0.0     0.0             53.0          0.0      760.0   0.93
+Foam                          5.0             0.0  290.0           5.0         19.0                      0.0                  0.0           0.0    68.0              0.0          0.0      387.0   0.75
+Marine Debris                 3.0             0.0    0.0         339.0         33.0                      5.0                  0.0           0.0     1.0              0.0          0.0      381.0   0.89
+Marine Water                440.0             0.0   67.0          66.0      28777.0                      0.0                  0.0          75.0   132.0              1.0       1061.0    30619.0   0.94
+Natural Organic Material      0.0            13.0    0.0          13.0          8.0                     15.0                  0.0           0.0     0.0              0.0          0.0       49.0   0.31
+Sediment-Laden Water          1.0             0.0    0.0          10.0          0.0                      0.0              92997.0           0.0    23.0              0.0          6.0    93037.0    1.0
+Shallow Water                48.0             0.0    1.0           0.0       1357.0                      2.0                  0.0         944.0     0.0              1.0        153.0     2506.0   0.38
+Ship                         16.0             0.0   26.0          36.0        118.0                      1.0                  3.0           0.0   959.0              1.0         14.0     1174.0   0.82
+Sparse Sargassum              5.0            35.0    0.0           1.0         20.0                      8.0                  0.0           0.0     0.0            812.0          0.0      881.0   0.92
+Turbid Water                 46.0             0.0    0.0           0.0       1382.0                      0.0                431.0         617.0     0.0              0.0      29750.0    32226.0   0.92
+Sum                       28720.0           755.0  384.0         478.0      36326.0                     31.0              93431.0        1644.0  1202.0            889.0      31003.0       mPA:   0.79
+IoU                          0.84            0.88    0.6          0.65         0.75                     0.23                 0.99          0.29    0.68             0.85         0.89      mIoU:    0.7
+Precision                    0.98            0.94   0.76          0.71         0.79                     0.48                  1.0          0.57     0.8             0.91         0.96        OA:   0.94
+F1-score                     0.91            0.93   0.75          0.79         0.86                     0.38                  1.0          0.45    0.81             0.92         0.94  F1-macro:   0.79

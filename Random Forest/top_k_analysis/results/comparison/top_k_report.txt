@@ -1,0 +1,51 @@
+Random Forest top-k feature analysis (features ranked by mean |SHAP|)
+======================================================================
+
+top_5 (5): NRD, NDWI, NDVI, FDI, CON
+top_10 (10): NRD, NDWI, NDVI, FDI, CON, NDMI, FAI, BSI, nm560, DIS
+top_15 (15): NRD, NDWI, NDVI, FDI, CON, NDMI, FAI, BSI, nm560, DIS, nm842, nm1600, nm440, nm665, nm2200
+all_25 (25): nm440, nm490, nm560, nm665, nm705, nm740, nm783, nm842, nm865, nm1600, nm2200, NDVI, FAI, FDI, SI, NDWI, NRD, NDMI, BSI, CON, DIS, HOMO, ENER, COR, ASM
+
+Overall metrics
+ model  n_features split  overall_accuracy  balanced_accuracy_mPA  f1_macro   miou  cohen_kappa  oob_score  train_time_s
+ top_5           5   val            0.9392                 0.7285    0.7317 0.6076       0.8986     0.9706          33.9
+ top_5           5  test            0.9109                 0.7167    0.7013 0.5856       0.8711     0.9706          33.9
+top_10          10   val            0.9409                 0.7749    0.7782 0.6592       0.9015     0.9816          39.5
+top_10          10  test            0.9173                 0.7611    0.7572 0.6456       0.8803     0.9816          39.5
+top_15          15   val            0.9449                 0.7611    0.7694 0.6482       0.9081     0.9890          35.2
+top_15          15  test            0.9197                 0.7594    0.7558 0.6418       0.8836     0.9890          35.2
+all_25          25   val            0.9573                 0.7985    0.8093 0.7020       0.9288     0.9949          43.2
+all_25          25  test            0.9429                 0.7919    0.7948 0.6963       0.9174     0.9949          43.2
+
+Per-class F1 (val split)
+                          Top 5  Top 10  Top 15  All 25
+class                                                  
+Clouds                    0.834   0.838   0.862   0.909
+Dense Sargassum           0.900   0.894   0.889   0.923
+Foam                      0.721   0.800   0.652   0.662
+Marine Debris             0.716   0.809   0.812   0.840
+Marine Water              0.800   0.799   0.816   0.850
+Natural Organic Material  0.362   0.435   0.458   0.471
+Sediment-Laden Water      0.999   0.998   0.998   0.999
+Shallow Water             0.567   0.718   0.686   0.798
+Ship                      0.656   0.694   0.711   0.803
+Sparse Sargassum          0.567   0.647   0.649   0.709
+Turbid Water              0.928   0.929   0.930   0.939
+
+Per-class F1 (test split)
+                          Top 5  Top 10  Top 15  All 25
+class                                                  
+Clouds                    0.818   0.847   0.858   0.915
+Dense Sargassum           0.906   0.914   0.912   0.933
+Foam                      0.555   0.680   0.624   0.752
+Marine Debris             0.270   0.759   0.773   0.789
+Marine Water              0.797   0.800   0.802   0.860
+Natural Organic Material  0.458   0.370   0.392   0.375
+Sediment-Laden Water      0.994   0.996   0.996   0.997
+Shallow Water             0.492   0.411   0.428   0.455
+Ship                      0.601   0.717   0.736   0.807
+Sparse Sargassum          0.881   0.900   0.866   0.918
+Turbid Water              0.941   0.933   0.928   0.941
+
+Note: the SHAP ranking was computed on test-split pixels, so test scores of the
+top-k models are slightly optimistic; the val split is the unbiased comparison.

@@ -18,6 +18,7 @@ This trains a pixel-level Random Forest on the MARIDA dataset. It is based on th
 │   │   ├── assets.py                # class names, feature lists, mappings
 │   │   ├── metrics.py               # confusion matrix and metrics
 │   │   └── spectral_extraction.py   # turns rasters into .h5 feature tables
+│   ├── top_k_analysis\              # top-k SHAP feature retraining + comparison (step 9)
 │   ├── metrics\                     # created by rf_metrics.py (see section 3b)
 │   ├── shap_analysis\               # shap_analysis.py + result sub-folders (see section 4)
 │   ├── outputs\                     # created by the pipeline (indices, texture, .h5, predicted masks)
@@ -68,8 +69,9 @@ Run every command from this folder (`C:\PROJECT\baseline-shap-analysis\Random Fo
 | 6 | `python random_forest/train_eval.py` | Trains the RF on 25 features (11 bands + 8 indices + 6 textures), evaluates on the test set, writes predicted masks | `predicted_rf\` |
 | 7 | `python random_forest/rf_metrics.py` | Metrics + plots for the **saved** model (no retraining). Also runs automatically at the end of step 6 | `metrics\` (in this folder) |
 | 8 | `python shap_analysis/shap_analysis.py` | SHAP analysis of the trained RF (see section 4) | `shap_analysis\...` |
+| 9 | `python top_k_analysis/top_k_analysis.py` | Retrains the RF on the top 5 / 10 / 15 SHAP features (+ all 25) and compares metrics (see `top_k_analysis\README.md`) | `top_k_analysis\results\` |
 
-Steps 1–5 only need to be run **once**. After that you can re-run step 6 (and 7, 8) as often as you like. Step 7 alone is enough to regenerate metrics and plots from the saved `rf_classifier.joblib`.
+Steps 1–5 only need to be run **once**. After that you can re-run step 6 (and 7–9) as often as you like. Step 7 alone is enough to regenerate metrics and plots from the saved `rf_classifier.joblib`.
 
 ### The 25 features
 

@@ -1,0 +1,5 @@
+NRD
+NDWI
+NDVI
+FDI
+CON
