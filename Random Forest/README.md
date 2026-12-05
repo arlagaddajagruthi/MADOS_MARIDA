@@ -12,11 +12,13 @@ This trains a pixel-level Random Forest on the MARIDA dataset. It is based on th
 │   ├── random_forest\
 │   │   ├── engineering_patches.py   # makes spectral-index / GLCM texture rasters
 │   │   ├── random_forest.py         # RF model definition (scaler + RF pipeline)
+│   │   ├── rf_metrics.py            # metrics, tables and plots -> metrics\
 │   │   └── train_eval.py            # training, evaluation, predicted masks
 │   ├── utils\
 │   │   ├── assets.py                # class names, feature lists, mappings
 │   │   ├── metrics.py               # confusion matrix and metrics
 │   │   └── spectral_extraction.py   # turns rasters into .h5 feature tables
+│   ├── metrics\                     # created by rf_metrics.py (see section 3b)
 │   ├── shap_analysis\               # shap_analysis.py + result sub-folders (see section 4)
 │   ├── outputs\                     # created by the pipeline (indices, texture, .h5, predicted masks)
 │   └── logs\                        # created by train_eval.py
@@ -64,9 +66,10 @@ Run every command from this folder (`C:\PROJECT\baseline-shap-analysis\Random Fo
 | 4 | `python utils/spectral_extraction.py --type indices` | Extracts index values for labelled pixels | `dataset_si.h5` |
 | 5 | `python utils/spectral_extraction.py --type texture` | Extracts texture values for labelled pixels | `dataset_glcm.h5` |
 | 6 | `python random_forest/train_eval.py` | Trains the RF on 25 features (11 bands + 8 indices + 6 textures), evaluates on the test set, writes predicted masks | `predicted_rf\` |
-| 7 | `python shap_analysis/shap_analysis.py` | SHAP analysis of the trained RF (see section 4) | `shap_analysis\...` |
+| 7 | `python random_forest/rf_metrics.py` | Metrics + plots for the **saved** model (no retraining). Also runs automatically at the end of step 6 | `metrics\` (in this folder) |
+| 8 | `python shap_analysis/shap_analysis.py` | SHAP analysis of the trained RF (see section 4) | `shap_analysis\...` |
 
-Steps 1–5 only need to be run **once**. After that you can re-run step 6 (and 7) as often as you like.
+Steps 1–5 only need to be run **once**. After that you can re-run step 6 (and 7, 8) as often as you like. Step 7 alone is enough to regenerate metrics and plots from the saved `rf_classifier.joblib`.
 
 ### The 25 features
 
@@ -85,6 +88,7 @@ Steps 1–5 only need to be run **once**. After that you can re-run step 6 (and 
 | Feature tables | `outputs\dataset.h5`, `dataset_si.h5`, `dataset_glcm.h5` |
 | Derived rasters | `outputs\indices\`, `outputs\texture\` |
 | Predicted test masks | `outputs\predicted_rf\*_rf.tif` |
+| Metrics, tables and plots | `metrics\` (see section 3b) |
 | SHAP results | `shap_analysis\` sub-folders |
 
 ### Useful options for `train_eval.py`
@@ -95,6 +99,7 @@ Steps 1–5 only need to be run **once**. After that you can re-run step 6 (and 
 | `--predict_masks` | `True` | `False` skips writing predicted masks (faster) |
 | `--gen_masks_path` | `outputs\predicted_rf` | Where predicted masks are written |
 | `--agg_to_water` | `'["Mixed Water", "Wakes", "Cloud Shadows", "Waves"]'` | Classes merged into *Marine Water* (as in the MARIDA paper, which leaves 11 classes) |
+| `--save_metrics` | `True` | `False` skips the `metrics\` folder (see section 3b) |
 | `--path` | MARIDA folder | Dataset location |
 
 Example:
@@ -106,6 +111,40 @@ python random_forest/train_eval.py --eval_set val --predict_masks False
 ### Optional extra features (not used by the RF)
 
 `engineering_patches.py` also supports `--type spatial` (20 multiscale features) and `--type lbp` (local binary patterns). These are **not** part of the default 25-feature RF and are not needed to run the pipeline.
+
+## 3b. Metrics and plots (`rf_metrics.py`)
+
+Evaluates the saved model on the chosen splits and stores every metric as CSV/JSON/text plus PNG plots in `metrics\`:
+
+```
+python random_forest/rf_metrics.py                        # val + test (default)
+python random_forest/rf_metrics.py --splits train val test
+python random_forest/rf_metrics.py --perm_per_class 0     # skip permutation importance (faster)
+```
+
+| Option | Default | Meaning |
+|--------|---------|---------|
+| `--splits` | `val test` | Any of `train`, `val`, `test` |
+| `--perm_per_class` | `2000` | Test pixels per class used for permutation importance; `0` skips it |
+| `--model` | `random_forest\rf_classifier.joblib` | Model to evaluate |
+| `--out` | `metrics\` | Output folder |
+| `--agg_to_water` | same as `train_eval.py` | Must match what the model was trained with |
+
+**Metrics.** Overall: OA, balanced accuracy (mPA), Cohen's kappa, MCC, macro and weighted precision/recall/F1, mIoU, weighted IoU, macro ROC-AUC and average precision (one-vs-rest), log loss, and the forest's OOB score. Per class: precision, recall, F1, IoU, ROC-AUC, average precision, true and predicted pixel counts.
+
+| File | Contents |
+|------|----------|
+| `summary_overall.csv`, `metrics_summary.json`, `metrics_report.txt` | All overall + per-class metrics for every split |
+| `overall_metrics_by_split.png`, `per_class_f1_by_split.png` (+ `.csv`) | Split comparison (overfitting check) |
+| `feature_importance_mdi.png/.csv` | Impurity-based importance of the 25 features, coloured by group |
+| `permutation_importance.png/.csv` | Drop in macro F1 when each feature is shuffled (test split, stratified sample) |
+| `<split>\per_class_metrics.csv`, `classification_report.txt` | Per-class table, sklearn report and the MARIDA-style confusion table |
+| `<split>\confusion_matrix.csv`, `confusion_matrix_normalized.csv` | Raw and row-normalised confusion matrices |
+| `<split>\confusion_matrix_counts.png`, `confusion_matrix_normalized.png` | Confusion-matrix heatmaps (log counts / % of true class) |
+| `<split>\per_class_precision_recall_f1.png`, `per_class_iou.png` | Per-class scores |
+| `<split>\roc_curves.png`, `pr_curves.png` | One-vs-rest ROC and precision-recall curves, one panel per class |
+| `<split>\class_support.png` | True vs predicted pixels per class |
+| `<split>\prediction_confidence.png` | Confidence (tree vote share) of correct vs misclassified pixels |
 
 ## 4. SHAP analysis
 

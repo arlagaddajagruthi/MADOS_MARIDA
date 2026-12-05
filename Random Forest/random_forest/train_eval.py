@@ -24,6 +24,7 @@ from os.path import dirname as up
 
 sys.path.append(up(os.path.abspath(__file__)))
 from random_forest import rf_classifier, bands_mean
+from rf_metrics import run_evaluation
 
 sys.path.append(os.path.join(up(up(os.path.abspath(__file__))), 'utils'))
 from metrics import confusion_matrix
@@ -134,7 +135,14 @@ def main(options):
     conf_mat = confusion_matrix(y_test, rf_classifier.predict(X_test), rf_classifier.classes_)
     logging.info("Confusion Matrix:  \n" + str(conf_mat.to_string()))
     print("Confusion Matrix:  \n" + str(conf_mat.to_string()))
-    
+
+    # Detailed metrics + plots -> metrics/ (same code as running random_forest/rf_metrics.py)
+    if options['save_metrics']:
+        split_data = {'val': (df_val[rf_features].values, df_val['Class'].values)}
+        split_data[options['eval_set']] = (X_test, y_test)
+        run_evaluation(rf_classifier, split_data, perm_split=options['eval_set'])
+        logging.info("Metrics and plots saved in: " + os.path.join(root_path, 'metrics'))
+
     if options['predict_masks']:
     
         path = os.path.join(options['path'], 'patches')
@@ -224,6 +232,7 @@ if __name__ == "__main__":
     # Produce Predicted Masks
     parser.add_argument('--eval_set', default='test', type=str, help="Set for the evaluation 'val' or 'test' for final testing")
     parser.add_argument('--predict_masks', default=True, type=lambda s: str(s).strip().lower() in ('true', '1', 'yes', 'y'), help='Generate test set prediction masks?')
+    parser.add_argument('--save_metrics', default=True, type=lambda s: str(s).strip().lower() in ('true', '1', 'yes', 'y'), help='Save detailed metrics + plots to metrics/?')
     parser.add_argument('--gen_masks_path', default=os.path.join(out_path, 'predicted_rf'), help='Path to where to produce store predictions')
 
     parser.add_argument('--agg_to_water', default='["Mixed Water", "Wakes", "Cloud Shadows", "Waves"]', type=str, help='Specify the Classes that will aggregate with Marine Water')

@@ -1,0 +1,286 @@
+{
+  "model": {
+    "n_estimators": 125,
+    "max_depth": 20,
+    "class_weight": "balanced_subsample",
+    "n_features": 25,
+    "classes": [
+      "Clouds",
+      "Dense Sargassum",
+      "Foam",
+      "Marine Debris",
+      "Marine Water",
+      "Natural Organic Material",
+      "Sediment-Laden Water",
+      "Shallow Water",
+      "Ship",
+      "Sparse Sargassum",
+      "Turbid Water"
+    ],
+    "oob_score": 0.994853427477574
+  },
+  "overall": {
+    "val": {
+      "n_pixels": 213102,
+      "overall_accuracy": 0.9573162147703916,
+      "balanced_accuracy_mPA": 0.7985029045791058,
+      "cohen_kappa": 0.9288351303004001,
+      "mcc": 0.9294756707971761,
+      "precision_macro": 0.8316217711147131,
+      "recall_macro": 0.7985029045791058,
+      "f1_macro": 0.8092773770787679,
+      "precision_weighted": 0.9618717451631573,
+      "recall_weighted": 0.9573162147703916,
+      "f1_weighted": 0.9582139902553036,
+      "miou": 0.7019918899388179,
+      "iou_weighted": 0.9252686095942714,
+      "roc_auc_macro_ovr": 0.9921319197261639,
+      "average_precision_macro": 0.829512532009227,
+      "log_loss": 0.13552021740285472
+    },
+    "test": {
+      "n_pixels": 194863,
+      "overall_accuracy": 0.942949662070275,
+      "balanced_accuracy_mPA": 0.7918740329060884,
+      "cohen_kappa": 0.9173713738653855,
+      "mcc": 0.9182840328845153,
+      "precision_macro": 0.808875374737254,
+      "recall_macro": 0.7918740329060884,
+      "f1_macro": 0.7947721599083991,
+      "precision_weighted": 0.9466168945237554,
+      "recall_weighted": 0.9429496620702751,
+      "f1_weighted": 0.9427497917642335,
+      "miou": 0.6963410127174522,
+      "iou_weighted": 0.9001451269506833,
+      "roc_auc_macro_ovr": 0.9873981891892402,
+      "average_precision_macro": 0.8237416427405541,
+      "log_loss": 0.18147676371391588
+    }
+  },
+  "per_class": {
+    "val": {
+      "Clouds": {
+        "precision": 0.935732,
+        "recall": 0.882878,
+        "f1": 0.908537,
+        "iou": 0.832403,
+        "roc_auc": 0.995613,
+        "average_precision": 0.966788,
+        "support": 19262,
+        "predicted": 18174
+      },
+      "Dense Sargassum": {
+        "precision": 0.996028,
+        "recall": 0.859469,
+        "f1": 0.922723,
+        "iou": 0.856533,
+        "roc_auc": 0.990882,
+        "average_precision": 0.966686,
+        "support": 1167,
+        "predicted": 1007
+      },
+      "Foam": {
+        "precision": 0.74744,
+        "recall": 0.593496,
+        "f1": 0.661631,
+        "iou": 0.494357,
+        "roc_auc": 0.991881,
+        "average_precision": 0.788524,
+        "support": 369,
+        "predicted": 293
+      },
+      "Marine Debris": {
+        "precision": 0.82395,
+        "recall": 0.857674,
+        "f1": 0.840474,
+        "iou": 0.724843,
+        "roc_auc": 0.990742,
+        "average_precision": 0.857904,
+        "support": 1075,
+        "predicted": 1119
+      },
+      "Marine Water": {
+        "precision": 0.77838,
+        "recall": 0.935146,
+        "f1": 0.849592,
+        "iou": 0.738514,
+        "roc_auc": 0.992225,
+        "average_precision": 0.940066,
+        "support": 24270,
+        "predicted": 29158
+      },
+      "Natural Organic Material": {
+        "precision": 0.590164,
+        "recall": 0.391304,
+        "f1": 0.470588,
+        "iou": 0.307692,
+        "roc_auc": 0.976723,
+        "average_precision": 0.353342,
+        "support": 92,
+        "predicted": 61
+      },
+      "Sediment-Laden Water": {
+        "precision": 0.999243,
+        "recall": 0.998813,
+        "f1": 0.999028,
+        "iou": 0.998058,
+        "roc_auc": 0.99999,
+        "average_precision": 0.999993,
+        "support": 125565,
+        "predicted": 125511
+      },
+      "Shallow Water": {
+        "precision": 0.872216,
+        "recall": 0.735905,
+        "f1": 0.798283,
+        "iou": 0.664286,
+        "roc_auc": 0.989054,
+        "average_precision": 0.805595,
+        "support": 1011,
+        "predicted": 853
+      },
+      "Ship": {
+        "precision": 0.794161,
+        "recall": 0.81194,
+        "f1": 0.802952,
+        "iou": 0.670777,
+        "roc_auc": 0.9887,
+        "average_precision": 0.84245,
+        "support": 1340,
+        "predicted": 1370
+      },
+      "Sparse Sargassum": {
+        "precision": 0.624506,
+        "recall": 0.820779,
+        "f1": 0.709315,
+        "iou": 0.549565,
+        "roc_auc": 0.998522,
+        "average_precision": 0.607331,
+        "support": 385,
+        "predicted": 506
+      },
+      "Turbid Water": {
+        "precision": 0.98602,
+        "recall": 0.896126,
+        "f1": 0.938926,
+        "iou": 0.884883,
+        "roc_auc": 0.99912,
+        "average_precision": 0.995959,
+        "support": 38566,
+        "predicted": 35050
+      }
+    },
+    "test": {
+      "Clouds": {
+        "precision": 0.980362,
+        "recall": 0.857291,
+        "f1": 0.914705,
+        "iou": 0.842817,
+        "roc_auc": 0.993805,
+        "average_precision": 0.978417,
+        "support": 32843,
+        "predicted": 28720
+      },
+      "Dense Sargassum": {
+        "precision": 0.936424,
+        "recall": 0.930263,
+        "f1": 0.933333,
+        "iou": 0.875,
+        "roc_auc": 0.999943,
+        "average_precision": 0.986219,
+        "support": 760,
+        "predicted": 755
+      },
+      "Foam": {
+        "precision": 0.755208,
+        "recall": 0.749354,
+        "f1": 0.75227,
+        "iou": 0.602911,
+        "roc_auc": 0.999248,
+        "average_precision": 0.76602,
+        "support": 387,
+        "predicted": 384
+      },
+      "Marine Debris": {
+        "precision": 0.709205,
+        "recall": 0.889764,
+        "f1": 0.78929,
+        "iou": 0.651923,
+        "roc_auc": 0.999095,
+        "average_precision": 0.853989,
+        "support": 381,
+        "predicted": 478
+      },
+      "Marine Water": {
+        "precision": 0.792187,
+        "recall": 0.939841,
+        "f1": 0.859721,
+        "iou": 0.753956,
+        "roc_auc": 0.986939,
+        "average_precision": 0.924013,
+        "support": 30619,
+        "predicted": 36326
+      },
+      "Natural Organic Material": {
+        "precision": 0.483871,
+        "recall": 0.306122,
+        "f1": 0.375,
+        "iou": 0.230769,
+        "roc_auc": 0.934545,
+        "average_precision": 0.302245,
+        "support": 49,
+        "predicted": 31
+      },
+      "Sediment-Laden Water": {
+        "precision": 0.995355,
+        "recall": 0.99957,
+        "f1": 0.997458,
+        "iou": 0.994929,
+        "roc_auc": 0.99997,
+        "average_precision": 0.99997,
+        "support": 93037,
+        "predicted": 93431
+      },
+      "Shallow Water": {
+        "precision": 0.574209,
+        "recall": 0.376696,
+        "f1": 0.45494,
+        "iou": 0.294448,
+        "roc_auc": 0.952688,
+        "average_precision": 0.404633,
+        "support": 2506,
+        "predicted": 1644
+      },
+      "Ship": {
+        "precision": 0.797837,
+        "recall": 0.816865,
+        "f1": 0.807239,
+        "iou": 0.676782,
+        "roc_auc": 0.998164,
+        "average_precision": 0.896122,
+        "support": 1174,
+        "predicted": 1202
+      },
+      "Sparse Sargassum": {
+        "precision": 0.913386,
+        "recall": 0.92168,
+        "f1": 0.917514,
+        "iou": 0.847599,
+        "roc_auc": 0.999703,
+        "average_precision": 0.962246,
+        "support": 881,
+        "predicted": 889
+      },
+      "Turbid Water": {
+        "precision": 0.959585,
+        "recall": 0.923168,
+        "f1": 0.941024,
+        "iou": 0.888617,
+        "roc_auc": 0.99728,
+        "average_precision": 0.987284,
+        "support": 32226,
+        "predicted": 31003
+      }
+    }
+  }
+}
