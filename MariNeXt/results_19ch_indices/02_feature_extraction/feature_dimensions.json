@@ -1,0 +1,75 @@
+{
+  "feature_set": "bands11_indices8",
+  "n_features": 19,
+  "features": [
+    "B1",
+    "B2",
+    "B3",
+    "B4",
+    "B5",
+    "B6",
+    "B7",
+    "B8",
+    "B8A",
+    "B11",
+    "B12",
+    "NDVI",
+    "FAI",
+    "FDI",
+    "SI",
+    "NDWI",
+    "NRD",
+    "NDMI",
+    "BSI"
+  ],
+  "splits": {
+    "train": {
+      "input_raw": [
+        1433,
+        11,
+        240,
+        240
+      ],
+      "features": [
+        1433,
+        19,
+        240,
+        240
+      ],
+      "dtype": "float32",
+      "size_GB": 6.273
+    },
+    "val": {
+      "input_raw": [
+        642,
+        11,
+        240,
+        240
+      ],
+      "features": [
+        642,
+        19,
+        240,
+        240
+      ],
+      "dtype": "float32",
+      "size_GB": 2.81
+    },
+    "test": {
+      "input_raw": [
+        728,
+        11,
+        240,
+        240
+      ],
+      "features": [
+        728,
+        19,
+        240,
+        240
+      ],
+      "dtype": "float32",
+      "size_GB": 3.187
+    }
+  }
+}

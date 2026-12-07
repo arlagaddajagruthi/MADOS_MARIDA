@@ -38,7 +38,7 @@ class Logger:
     def __call__(self, msg):
         line = f'[{time.strftime("%Y-%m-%d %H:%M:%S")}] {msg}'
         print(line, flush=True)
-        with open(self.path, 'a') as f:
+        with open(self.path, 'a', encoding='utf-8') as f:
             f.write(line + '\n')
 
 
@@ -71,7 +71,7 @@ def write_config(args, out):
         code_hash[os.path.basename(f)] = hashlib.sha256(open(f, 'rb').read()).hexdigest()[:16]
         shutil.copy(f, os.path.join(d, 'code_snapshot_' + os.path.basename(f)))
     cfg['code_sha256_16'] = code_hash
-    json.dump(cfg, open(os.path.join(d, f'pipeline_config_{time.strftime("%Y%m%d_%H%M%S")}.json'), 'w'), indent=2, default=str)
+    json.dump(cfg, open(os.path.join(d, f'pipeline_config_{time.strftime("%Y%m%d_%H%M%S")}.json'), 'w', encoding='utf-8'), indent=2, default=str)
 
 
 def hp_from_args(a):
@@ -117,13 +117,13 @@ def model_summary(out, in_chans, log):
     json.dump(dict(input_channels=in_chans, features=C.FEATURE_SETS[args.feature_set], n_parameters=total,
                    first_layer='backbone.patch_embed1.proj.0: Conv2d(%d -> 16, 3x3, stride 2)' % in_chans,
                    n_parameters_11_band_model=count_parameters(MariNeXt(in_chans=11))[1],
-                   feature_dimensions=dims), open(os.path.join(d, 'model_summary.json'), 'w'), indent=2)
-    open(os.path.join(d, 'architecture.txt'), 'w').write(str(m))
+                   feature_dimensions=dims), open(os.path.join(d, 'model_summary.json'), 'w', encoding='utf-8'), indent=2)
+    open(os.path.join(d, 'architecture.txt'), 'w', encoding='utf-8').write(str(m))
     log(f'model summary: {in_chans} input channels, {total:,} parameters; logits {tuple(out_t.shape)} at 1/4 resolution')
 
 
 # ============================================================ stage: test (one run)
-def test_run(out, cache, fs, run, seed, device, log):
+def test_run(out, cache, fs, run, seed, device, log, keep_resume=False):
     import torch
     from model import MariNeXt
     from engine import predict_split, write_evaluation
@@ -175,7 +175,11 @@ def test_run(out, cache, fs, run, seed, device, log):
             intermediate(model, fp, cache, tn, pick[:3], rd, run, seed, device)
         del model
         torch.cuda.empty_cache() if device.type == 'cuda' else None
-    json.dump(summary, open(done, 'w'), indent=2)
+    json.dump(summary, open(done, 'w', encoding='utf-8'), indent=2)
+    # training and testing are both finished: the resume checkpoint (model + EMA + optimizer state) is no longer needed
+    resume_f = os.path.join(rd, 'checkpoints', 'resume_checkpoint.pth')
+    if not keep_resume and os.path.exists(resume_f):
+        os.remove(resume_f); log(f'run_{run}: removed {os.path.basename(resume_f)} (use --keep_resume to keep it)')
     b = summary['best_val_ema']['tta']
     log(f'run_{run}: TEST (best-val EMA, 8x TTA) macro F1 {100 * b["macro_f1"]:.2f}  mIoU {100 * b["miou"]:.2f}  OA {100 * b["oa"]:.2f}')
 
@@ -200,7 +204,7 @@ def intermediate(model, fp, cache, tn, pick, rd, run, seed, device):
                          os.path.join(d, f'{tn[i]}_intermediate_activations.png'))
     json.dump(dict(patches=[tn[i] for i in pick], shapes_without_batch=dims,
                    note='arrays stored as float16; logits_quarter_res is upsampled x4 (bilinear) for the final prediction'),
-              open(os.path.join(d, 'intermediate_feature_dimensions.json'), 'w'), indent=2)
+              open(os.path.join(d, 'intermediate_feature_dimensions.json'), 'w', encoding='utf-8'), indent=2)
 
 
 # ============================================================ stage: compare
@@ -258,6 +262,24 @@ def compare(out, runs, fs, base_dir, log):
                 row[f'{met}_{r}'] = x
         cls_rows.append(row)
     cdf = pd.DataFrame(cls_rows); cdf.to_csv(os.path.join(d, 'classwise_metrics_mean_std_test.csv'), index=False)
+    # same layout as the 11-band Test_Evaluation/five_runs/classwise_metrics_5runs.csv (percent, 2 decimals)
+    bl = pd.DataFrame({'class': C.CLASS_ABBR, 'gt_pixels': cdf.gt_pixels,
+                       **{f'{met}_mean': 100 * cdf[f'{met}_mean'] for met in ['recall', 'precision', 'f1', 'iou']},
+                       **{f'{met}_{r}': 100 * cdf[f'{met}_{r}'] for met in ['recall', 'iou', 'f1'] for r in pcs}})
+    bl.round(2).to_csv(os.path.join(d, 'classwise_metrics_19ch_runs.csv'), index=False)
+
+    # pointer for the SHAP step: the run with the best test macro F1 (8x TTA, best-val EMA checkpoint)
+    best_run = df['macro_f1'].astype(float).idxmax()
+    stats_f = os.path.join(out, '02_feature_extraction', 'feature_normalisation_statistics.json')
+    json.dump(dict(run=best_run, selection='highest test macro F1 (8x TTA) among runs ' + ', '.join(df.index),
+                   test_macro_f1=float(df.loc[best_run, 'macro_f1']), test_miou=float(df.loc[best_run, 'miou']),
+                   checkpoint=os.path.abspath(os.path.join(out, best_run, 'checkpoints', 'best_model_ema.pth')),
+                   feature_set=fs, in_chans=len(C.FEATURE_SETS[fs]), features=C.FEATURE_SETS[fs],
+                   normalisation_statistics=os.path.abspath(stats_f),
+                   bands_mean=C.BANDS_MEAN.tolist(), bands_std=C.BANDS_STD.tolist(), z_clip_indices=C.Z_CLIP,
+                   classes=C.CLASSES, patch_size=C.PATCH,
+                   note='load with model.MariNeXt(in_chans=in_chans); output logits at 1/4 resolution, upsample x4 bilinear'),
+              open(os.path.join(out, 'MODEL_FOR_SHAP.json'), 'w', encoding='utf-8'), indent=2)
 
     # confusion matrices: pooled counts and mean of the per-run row percentages
     pooled = sum(cms.values()); mean_rowp = np.mean(rowps, 0); std_rowp = np.std(rowps, 0, ddof=1) if len(rowps) > 1 else 0 * mean_rowp
@@ -323,7 +345,7 @@ def compare(out, runs, fs, base_dir, log):
     for r, h in vals.items():
         be = int(df.loc[r, 'best_epoch']); hb = h[h.epoch == be].iloc[0]
         lines.append(f'| {r} | {be} | {100 * hb.val_macro_f1_ema:.1f} | {100 * hb.val_miou_ema:.1f} | {h.epoch_time_s.sum() / 60:.0f} |')
-    open(os.path.join(d, 'comparison_report.md'), 'w').write('\n'.join(lines) + '\n')
+    open(os.path.join(d, 'comparison_report.md'), 'w', encoding='utf-8').write('\n'.join(lines) + '\n')
 
     viz.runs_overall_bars(df, os.path.join(d, 'overall_metrics_per_run.png'), f'{fs}: test metrics per run', baseline=bmean)
     for met in ['f1', 'iou', 'precision', 'recall']:
@@ -352,6 +374,8 @@ def table2_md_mean(rowp, cdf, df):
 # ============================================================ main
 def main(argv=None):
     global args
+    if hasattr(sys.stdout, 'reconfigure'):   # Windows: log lines contain ± etc.; cp1252 stdout would raise
+        sys.stdout.reconfigure(encoding='utf-8', errors='replace')
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument('--mados', required=True, help='MADOS root (Scene_* folders and splits/)')
     p.add_argument('--cache', required=True, help='fast local folder for the .npy memory maps (~20 GB)')
@@ -366,6 +390,8 @@ def main(argv=None):
     p.add_argument('--num_workers', type=int, default=2)
     p.add_argument('--amp', action='store_true', help='mixed precision (faster, not used by the original)')
     p.add_argument('--baseline_dir', default=None, help='Test_Evaluation/five_runs of the 11-band model, for the comparison')
+    p.add_argument('--keep_resume', action='store_true',
+                   help='keep checkpoints/resume_checkpoint.pth after a run is tested (deleted by default)')
     p.add_argument('--max_patches', type=int, default=0, help='smoke test only: use the first N patches of each split')
     args = p.parse_args(argv)
     stages = STAGES if 'all' in args.stages else args.stages
@@ -392,14 +418,14 @@ def main(argv=None):
     for r in args.runs:
         seed = C.RUN_SEEDS[r]
         rlog = Logger(os.path.join(args.out, f'run_{r}', 'logs', f'run_{r}.log'))
-        both = lambda m, rlog=rlog: (rlog(m), open(log.path, 'a').write(f'    [run_{r}] {m}\n'))
+        both = lambda m, rlog=rlog: (rlog(m), open(log.path, 'a', encoding='utf-8').write(f'    [run_{r}] {m}\n'))
         if 'train' in stages:
             from engine import train_run
             both(f'training run_{r} (seed {seed})')
             train_run(os.path.join(args.out, f'run_{r}'), feature_paths(args.cache, fs), in_chans, seed,
                       hp_from_args(args), device, rlog, num_workers=args.num_workers, amp=args.amp)
         if 'test' in stages:
-            test_run(args.out, args.cache, fs, r, seed, device, rlog)
+            test_run(args.out, args.cache, fs, r, seed, device, rlog, keep_resume=args.keep_resume)
     if 'compare' in stages:
         compare(args.out, args.runs, fs, args.baseline_dir, log)
     log('done')

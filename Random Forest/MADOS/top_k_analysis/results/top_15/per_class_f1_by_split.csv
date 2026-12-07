@@ -1,0 +1,16 @@
+class,val,test
+Dense Sargassum,0.8975,0.8923
+Foam,0.5156,0.5223
+Jellyfish,0.8628,0.129
+Marine Debris,0.7758,0.5414
+Marine Water,0.8745,0.8066
+Natural Organic Material,0.288,0.11
+Oil Platform,0.6254,0.8544
+Oil Spill,0.5934,0.5785
+Sea snot,0.7767,0.5365
+Sediment-Laden Water,0.9982,0.993
+Shallow Water,0.665,0.6861
+Ship,0.6938,0.6788
+Sparse Floating Algae,0.5544,0.6051
+Turbid Water,0.9205,0.8098
+Waves & Wakes,0.268,0.4017

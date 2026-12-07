@@ -1,0 +1,5 @@
+NDWI
+CON
+NDVI
+NDMI
+nm440

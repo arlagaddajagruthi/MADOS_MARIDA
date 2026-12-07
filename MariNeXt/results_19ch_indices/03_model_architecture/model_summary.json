@@ -1,0 +1,95 @@
+{
+  "input_channels": 19,
+  "features": [
+    "B1",
+    "B2",
+    "B3",
+    "B4",
+    "B5",
+    "B6",
+    "B7",
+    "B8",
+    "B8A",
+    "B11",
+    "B12",
+    "NDVI",
+    "FAI",
+    "FDI",
+    "SI",
+    "NDWI",
+    "NRD",
+    "NDMI",
+    "BSI"
+  ],
+  "n_parameters": 4239215,
+  "first_layer": "backbone.patch_embed1.proj.0: Conv2d(19 -> 16, 3x3, stride 2)",
+  "n_parameters_11_band_model": 4238063,
+  "feature_dimensions": {
+    "backbone_stage1": [
+      1,
+      32,
+      60,
+      60
+    ],
+    "backbone_stage2": [
+      1,
+      64,
+      30,
+      30
+    ],
+    "backbone_stage3": [
+      1,
+      160,
+      15,
+      15
+    ],
+    "backbone_stage4": [
+      1,
+      256,
+      8,
+      8
+    ],
+    "decoder_concat": [
+      1,
+      512,
+      60,
+      60
+    ],
+    "decoder_squeeze": [
+      1,
+      256,
+      60,
+      60
+    ],
+    "decoder_hamburger": [
+      1,
+      256,
+      60,
+      60
+    ],
+    "decoder_align": [
+      1,
+      256,
+      60,
+      60
+    ],
+    "logits_quarter_res": [
+      1,
+      15,
+      60,
+      60
+    ],
+    "input": [
+      1,
+      19,
+      240,
+      240
+    ],
+    "logits_upsampled": [
+      1,
+      15,
+      240,
+      240
+    ]
+  }
+}

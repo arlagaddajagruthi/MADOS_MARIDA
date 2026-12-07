@@ -202,7 +202,7 @@ def train_run(run_dir, feature_paths, in_chans, seed, hp, device, log, num_worke
                        device=str(device), gpu=torch.cuda.get_device_name(0) if device.type == 'cuda' else None,
                        torch=torch.__version__, amp=amp, num_workers=num_workers,
                        class_weights=class_weights(hp['weight_param']).tolist()),
-                  open(os.path.join(d_tr, 'run_configuration.json'), 'w'), indent=2)
+                  open(os.path.join(d_tr, 'run_configuration.json'), 'w', encoding='utf-8'), indent=2)
 
     for epoch in range(start, hp['epochs'] + 1):
         t0 = time.time(); model.train()
@@ -254,7 +254,7 @@ def train_run(run_dir, feature_paths, in_chans, seed, hp, device, log, num_worke
             cm_b, m_b = cms[sel_suf]
             np.save(os.path.join(d_va, 'best_epoch_val_confusion_matrix.npy'), cm_b)
             json.dump(dict(epoch=epoch, **{k: float(v) for k, v in overall_row(m_b).items()}),
-                      open(os.path.join(d_va, 'best_epoch_val_metrics.json'), 'w'), indent=2)
+                      open(os.path.join(d_va, 'best_epoch_val_metrics.json'), 'w', encoding='utf-8'), indent=2)
         for e in hp.get('snapshot_epochs', []):
             if epoch == e:
                 torch.save(sel_net.state_dict(), os.path.join(d_ck, f'epoch_{epoch:03d}_model{sel_suf}.pth'))
@@ -283,7 +283,7 @@ def train_run(run_dir, feature_paths, in_chans, seed, hp, device, log, num_worke
                    epochs=hp['epochs'], total_train_time_min=float(df.epoch_time_s.sum() / 60),
                    final_val=dict({k: float(v) for k, v in df.iloc[-1].items()}),
                    best_val=dict({k: float(v) for k, v in df[df.epoch == best['epoch']].iloc[0].items()}))
-    json.dump(summary, open(done_f, 'w'), indent=2)
+    json.dump(summary, open(done_f, 'w', encoding='utf-8'), indent=2)
     log(f'training complete: best epoch {best["epoch"]} ({best.get("metric")} {100 * best["score"]:.2f}), '
         f'{summary["total_train_time_min"]:.0f} min')
     return summary
@@ -360,8 +360,8 @@ def write_evaluation(out_dir, cm, label, title):
     np.save(os.path.join(out_dir, f'confusion_matrix_counts_{label}.npy'), cm)
     pcd = per_class_df(m)
     pcd.to_csv(os.path.join(out_dir, f'classwise_metrics_{label}.csv'), index=False)
-    json.dump({k: float(v) for k, v in overall_row(m).items()}, open(os.path.join(out_dir, f'overall_metrics_{label}.json'), 'w'), indent=2)
-    open(os.path.join(out_dir, f'table2_confusion_{label}.md'), 'w').write(table2_md(cm, m))
+    json.dump({k: float(v) for k, v in overall_row(m).items()}, open(os.path.join(out_dir, f'overall_metrics_{label}.json'), 'w', encoding='utf-8'), indent=2)
+    open(os.path.join(out_dir, f'table2_confusion_{label}.md'), 'w', encoding='utf-8').write(table2_md(cm, m))
     viz.confusion_heatmaps(cm, os.path.join(out_dir, f'confusion_matrix_counts_{label}.png'),
                            os.path.join(out_dir, f'confusion_matrix_row_percent_{label}.png'), title)
     viz.classwise_bars(pcd, os.path.join(out_dir, f'classwise_metrics_{label}.png'), f'{title}: class-wise metrics')

@@ -68,7 +68,8 @@ run_1 … run_5/
   training/               run_configuration.json, training_history.csv (loss, lr, val metrics per epoch),
                           training_curves.png, TRAINING_COMPLETE.json
   validation/             val_classwise_metrics_per_epoch.csv, best_epoch_val_*, final_val_evaluation/ (8× TTA)
-  checkpoints/            best_model_ema.pth, final_model(.pth|_ema.pth), epoch_045_model_ema.pth, resume_checkpoint.pth
+  checkpoints/            best_model_ema.pth, final_model(.pth|_ema.pth), epoch_045_model_ema.pth
+                          (resume_checkpoint.pth is deleted once the run is tested; --keep_resume keeps it)
   test_predictions/       full prediction maps (.npz: TTA vote, single pass, vote agreement, confidence),
                           per-patch results (.csv), sample_predictions_*.png
   test_evaluation/        best_val_ema/ and final_epoch_ema/: confusion matrices (counts, row %, column %; .csv/.npy/.png),
@@ -76,9 +77,15 @@ run_1 … run_5/
   intermediate_features/  encoder/decoder activations of 3 test patches (.npz + .png), dimensions .json
 99_comparison/            per_run_overall_metrics_test.csv, overall_metrics_mean_std_test.csv,
                           classwise_metrics_mean_std_test.csv, pooled and mean confusion matrices,
+                          classwise_metrics_19ch_runs.csv (same layout as Test_Evaluation/five_runs/classwise_metrics_5runs.csv),
                           comparison_19ch_vs_11band_baseline.csv, comparison_report.md, figures
 logs/pipeline.log
+MODEL_FOR_SHAP.json       run with the best test macro F1: checkpoint path, in_chans, feature order,
+                          normalisation statistics, z-clip (input for the SHAP step)
 ```
+
+Git: checkpoints (`.pth`), full prediction maps, activations and sample-patch `.npz` files are ignored; reports,
+small confusion-matrix `.npy` files and the logs are committed. Keep the `--cache` folder outside the repository.
 
 ## Run without Colab
 

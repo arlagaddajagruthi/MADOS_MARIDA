@@ -1,0 +1,16 @@
+class,Top 5,Top 10,Top 15
+Dense Sargassum,-0.191,-0.0367,-0.0407
+Foam,0.1833,0.1192,0.0539
+Jellyfish,-0.1527,-0.1323,-0.0774
+Marine Debris,-0.4233,-0.0102,-0.028
+Marine Water,-0.1147,-0.0423,0.0394
+Natural Organic Material,-0.0042,0.0531,-0.0116
+Oil Platform,-0.08,-0.0483,-0.0235
+Oil Spill,-0.013,0.0034,0.037
+Sea snot,-0.0941,-0.0331,-0.019
+Sediment-Laden Water,-0.0188,0.002,0.0003
+Shallow Water,0.1005,0.1533,0.0482
+Ship,-0.0888,-0.0741,-0.0618
+Sparse Floating Algae,-0.1404,-0.0138,-0.106
+Turbid Water,0.0269,-0.0032,-0.0038
+Waves & Wakes,-0.1379,-0.0546,-0.0348

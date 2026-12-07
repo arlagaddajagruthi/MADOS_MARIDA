@@ -1,0 +1,16 @@
+ground_truth \ predicted,Marine Debris,Dense Sargassum,Sparse Floating Algae,Natural Organic Material,Ship,Oil Spill,Marine Water,Sediment-Laden Water,Foam,Turbid Water,Shallow Water,Waves & Wakes,Oil Platform,Jellyfish,Sea snot
+Marine Debris,948,1,92,3,29,2,38,0,0,1,0,15,33,0,0
+Dense Sargassum,0,767,400,0,0,0,0,0,0,0,0,0,0,0,0
+Sparse Floating Algae,7,0,619,0,0,0,1,0,0,0,0,0,0,0,0
+Natural Organic Material,87,3,4,0,0,0,1,0,0,0,0,0,0,0,0
+Ship,88,0,0,17,2081,22,3,0,0,4,0,21,1504,0,0
+Oil Spill,20,0,0,0,73,25670,16065,0,0,0,37,562,29,0,0
+Marine Water,185,0,65,0,115,44,90094,0,0,1248,80,463,0,0,0
+Sediment-Laden Water,0,0,0,0,0,0,0,125554,11,0,0,0,0,0,0
+Foam,4,0,0,0,2,0,1,0,349,12,0,1,0,0,0
+Turbid Water,11,0,0,0,19,0,258,0,0,38561,199,28,0,0,0
+Shallow Water,0,0,0,0,0,327,1531,0,9,186,37964,2,0,0,0
+Waves & Wakes,98,0,0,1,331,417,1530,0,1,61,158,1350,51,0,0
+Oil Platform,15,0,0,0,1007,333,1,0,0,0,8,0,2559,0,0
+Jellyfish,4,0,0,0,0,0,0,0,0,0,0,0,0,924,0
+Sea snot,79,6,35,0,0,290,0,0,0,0,0,0,0,0,2292

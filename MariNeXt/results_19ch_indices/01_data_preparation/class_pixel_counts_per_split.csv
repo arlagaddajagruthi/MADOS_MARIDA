@@ -1,0 +1,16 @@
+class_name,train,val,test
+Marine Debris,2561,1162,973
+Dense Sargassum,1838,1167,1303
+Sparse Floating Algae,2559,627,1786
+Natural Organic Material,1081,95,278
+Ship,5908,3740,3574
+Oil Spill,140584,42456,51528
+Marine Water,264943,92294,139465
+Sediment-Laden Water,157242,125565,93254
+Foam,469,369,387
+Turbid Water,89062,39076,42168
+Shallow Water,70002,40019,12732
+Waves & Wakes,9975,3998,6401
+Oil Platform,6988,3923,4790
+Jellyfish,1339,928,274
+Sea snot,7336,2702,2234

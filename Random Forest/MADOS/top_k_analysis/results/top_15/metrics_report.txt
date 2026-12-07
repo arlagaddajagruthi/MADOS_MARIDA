@@ -1,0 +1,55 @@
+Random Forest (MADOS) - evaluation metrics
+============================================================
+
+Model
+  n_estimators: 125
+  max_depth: 20
+  class_weight: balanced_subsample
+  n_features: 15
+  features: ['NDWI', 'CON', 'NDVI', 'NDMI', 'nm440', 'FDI', 'nm2200', 'FAI', 'NRD', 'BSI', 'nm1600', 'DIS', 'COR', 'nm665', 'nm560']
+  classes: ['Dense Sargassum', 'Foam', 'Jellyfish', 'Marine Debris', 'Marine Water', 'Natural Organic Material', 'Oil Platform', 'Oil Spill', 'Sea snot', 'Sediment-Laden Water', 'Shallow Water', 'Ship', 'Sparse Floating Algae', 'Turbid Water', 'Waves & Wakes']
+  oob_score: 0.9834634269911418
+
+Overall metrics (rows = split)
+       n_pixels  overall_accuracy  balanced_accuracy_mPA  cohen_kappa     mcc  precision_macro  recall_macro  f1_macro  precision_weighted  recall_weighted  f1_weighted    miou  iou_weighted  roc_auc_macro_ovr  average_precision_macro  log_loss
+split                                                                                                                                                                                                                                               
+val    358121.0            0.8488                 0.6766       0.8036  0.8063           0.7227        0.6766    0.6873              0.8775           0.8488       0.8527  0.5618        0.7731             0.9846                   0.7530    0.3769
+test   361147.0            0.7963                 0.6100       0.7329  0.7391           0.6527        0.6100    0.6097              0.8371           0.7963       0.8061  0.4827        0.6998             0.9475                   0.6304    0.8609
+
+Per-class metrics - val split
+                          precision  recall      f1     iou  roc_auc  average_precision  support  predicted
+class                                                                                                      
+Dense Sargassum              0.9887  0.8218  0.8975  0.8141   0.9998             0.9830     1167        970
+Foam                         0.5401  0.4932  0.5156  0.3473   0.9956             0.6349      369        337
+Jellyfish                    0.9324  0.8028  0.8628  0.7587   0.9987             0.9318      928        799
+Marine Debris                0.7176  0.8442  0.7758  0.6337   0.9949             0.8174     1162       1367
+Marine Water                 0.8488  0.9017  0.8745  0.7769   0.9820             0.9409    92294      98042
+Natural Organic Material     0.2323  0.3789  0.2880  0.1682   0.9724             0.3382       95        155
+Oil Platform                 0.7156  0.5554  0.6254  0.4550   0.9819             0.6621     3923       3045
+Oil Spill                    0.5113  0.7070  0.5934  0.4219   0.9325             0.6857    42456      58709
+Sea snot                     0.9468  0.6584  0.7767  0.6349   0.9929             0.8288     2702       1879
+Sediment-Laden Water         0.9988  0.9977  0.9982  0.9965   1.0000             1.0000   125565     125420
+Shallow Water                0.9489  0.5118  0.6650  0.4981   0.9949             0.9569    40019      21585
+Ship                         0.7056  0.6824  0.6938  0.5311   0.9929             0.7944     3740       3617
+Sparse Floating Algae        0.5603  0.5486  0.5544  0.3835   0.9877             0.5118      627        614
+Turbid Water                 0.9867  0.8626  0.9205  0.8527   0.9988             0.9922    39076      34161
+Waves & Wakes                0.2062  0.3827  0.2680  0.1547   0.9437             0.2167     3998       7421
+
+Per-class metrics - test split
+                          precision  recall      f1     iou  roc_auc  average_precision  support  predicted
+class                                                                                                      
+Dense Sargassum              0.9610  0.8327  0.8923  0.8055   0.9998             0.9610     1303       1129
+Foam                         0.5012  0.5452  0.5223  0.3534   0.9924             0.4847      387        421
+Jellyfish                    0.3284  0.0803  0.1290  0.0690   0.8660             0.1337      274         67
+Marine Debris                0.4104  0.7955  0.5414  0.3712   0.9937             0.6574      973       1886
+Marine Water                 0.8857  0.7404  0.8066  0.6758   0.9290             0.9048   139465     116582
+Natural Organic Material     0.1643  0.0827  0.1100  0.0582   0.7398             0.0915      278        140
+Oil Platform                 0.8495  0.8593  0.8544  0.7458   0.9985             0.9214     4790       4845
+Oil Spill                    0.4675  0.7584  0.5785  0.4069   0.8822             0.4028    51528      83586
+Sea snot                     0.8918  0.3836  0.5365  0.3666   0.9860             0.6735     2234        961
+Sediment-Laden Water         0.9866  0.9996  0.9930  0.9862   1.0000             0.9999    93254      94483
+Shallow Water                0.6555  0.7198  0.6861  0.5222   0.9777             0.6435    12732      13981
+Ship                         0.6747  0.6830  0.6788  0.5138   0.9948             0.7791     3574       3618
+Sparse Floating Algae        0.6726  0.5498  0.6051  0.4337   0.9666             0.6040     1786       1460
+Turbid Water                 0.9538  0.7036  0.8098  0.6804   0.9492             0.8664    42168      31106
+Waves & Wakes                0.3877  0.4168  0.4017  0.2513   0.9372             0.3324     6401       6882

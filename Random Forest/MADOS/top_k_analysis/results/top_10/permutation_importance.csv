@@ -1,0 +1,11 @@
+feature,group,f1_macro_drop_mean,f1_macro_drop_std
+CON,GLCM texture,0.15687,0.00317
+NDWI,Spectral index,0.13845,0.00103
+BSI,Spectral index,0.09522,0.00122
+NDVI,Spectral index,0.08963,0.00173
+NDMI,Spectral index,0.07037,0.00138
+nm2200,Sentinel-2 band,0.06457,0.00188
+NRD,Spectral index,0.05801,0.00098
+FDI,Spectral index,0.05747,0.00107
+nm440,Sentinel-2 band,0.02974,0.00166
+FAI,Spectral index,0.01264,0.00049

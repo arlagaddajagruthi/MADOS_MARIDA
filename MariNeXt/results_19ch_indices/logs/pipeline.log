@@ -1,0 +1,34 @@
+[2026-12-07 16:34:01] stages ['prepare', 'features', 'model_summary', 'train', 'test', 'compare']; runs [1]; feature set bands11_indices8; out ../../results_19ch_indices
+[2026-12-07 16:34:27]   stage1 train: 200/1433 patches
+[2026-12-07 16:34:50]   stage1 train: 400/1433 patches
+[2026-12-07 16:35:14]   stage1 train: 600/1433 patches
+[2026-12-07 16:35:40]   stage1 train: 800/1433 patches
+[2026-12-07 16:36:05]   stage1 train: 1000/1433 patches
+[2026-12-07 16:36:32]   stage1 train: 1200/1433 patches
+[2026-12-07 16:36:57]   stage1 train: 1400/1433 patches
+[2026-12-07 16:37:07] stage1 train: 1433 patches loaded in 185s
+[2026-12-07 16:37:32]   stage1 val: 200/642 patches
+[2026-12-07 16:37:57]   stage1 val: 400/642 patches
+[2026-12-07 16:38:24]   stage1 val: 600/642 patches
+[2026-12-07 16:38:46] stage1 val: 642 patches loaded in 97s
+[2026-12-07 16:39:19]   stage1 test: 200/728 patches
+[2026-12-07 16:39:46]   stage1 test: 400/728 patches
+[2026-12-07 16:40:11]   stage1 test: 600/728 patches
+[2026-12-07 16:40:45] stage1 test: 728 patches loaded in 118s
+[2026-12-07 16:40:59] stage1 reports written
+[2026-12-07 16:43:34] stage2 train: 1433 patches -> 19 features in 144s
+[2026-12-07 16:44:15] stage2 val: 642 patches -> 19 features in 41s
+[2026-12-07 16:45:17] stage2 test: 728 patches -> 19 features in 62s
+[2026-12-07 16:45:46] stage2 reports written
+[2026-12-07 16:45:47] device: cuda (NVIDIA GeForce RTX 2050)
+[2026-12-07 16:45:47] model summary: 19 input channels, 4,239,215 parameters; logits (1, 15, 60, 60) at 1/4 resolution
+    [run_1] training run_1 (seed 0)
+[2026-12-08 00:29:23] compare: 1 runs  macro F1 70.5  mIoU 58.5  OA 83.6  -> ../../results_19ch_indices\99_comparison
+[2026-12-08 00:29:23] done
+[2026-12-08 01:10:39] stages ['prepare', 'features', 'model_summary', 'train', 'test', 'compare']; runs [1, 2, 3, 4, 5]; feature set bands11_indices8; out ../../results_19ch_indices
+[2026-12-08 01:10:59] stage1 reports written
+[2026-12-08 01:11:34] stage2 reports written
+[2026-12-08 01:11:35] device: cuda (NVIDIA GeForce RTX 2050)
+[2026-12-08 01:11:35] model summary: 19 input channels, 4,239,215 parameters; logits (1, 15, 60, 60) at 1/4 resolution
+    [run_1] training run_1 (seed 0)
+    [run_2] training run_2 (seed 1)

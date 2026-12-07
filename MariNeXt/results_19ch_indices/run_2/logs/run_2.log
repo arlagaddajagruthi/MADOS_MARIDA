@@ -1,0 +1,4 @@
+[2026-12-08 01:11:35] training run_2 (seed 1)
+[2026-12-08 01:11:38] model: MariNeXt, 19 input channels, 4,239,215 parameters; train 1433 patches (286 batches/epoch), val 642 patches
+[2026-12-08 01:13:32] epoch   1/80  lr 2.0e-04  train loss 2.3286  val loss 1.8401  val F1/mIoU 17.6/14.5  EMA 7.4/5.0  (112s)
+[2026-12-08 01:15:34] epoch   2/80  lr 2.0e-04  train loss 2.0440  val loss 1.4349  val F1/mIoU 13.9/10.3  EMA 18.8/16.2  (122s)

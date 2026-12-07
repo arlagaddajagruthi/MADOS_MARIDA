@@ -1,0 +1,109 @@
+{
+  "mados_root": "C:/PROJECT/marine_pollution_detection/MADOS",
+  "patch_size": 240,
+  "bands": [
+    "B1",
+    "B2",
+    "B3",
+    "B4",
+    "B5",
+    "B6",
+    "B7",
+    "B8",
+    "B8A",
+    "B11",
+    "B12"
+  ],
+  "splits": {
+    "train": {
+      "patches": 1433,
+      "shape_raw": [
+        1433,
+        11,
+        240,
+        240
+      ],
+      "shape_labels": [
+        1433,
+        240,
+        240
+      ],
+      "total_pixels": 82540800,
+      "annotated_pixels": 761887,
+      "classes_present": 15,
+      "nan_pixels_per_band": {
+        "B1": 206928,
+        "B2": 207262,
+        "B3": 206800,
+        "B4": 207462,
+        "B5": 208240,
+        "B6": 207804,
+        "B7": 207520,
+        "B8": 206925,
+        "B8A": 207936,
+        "B11": 208548,
+        "B12": 209660
+      }
+    },
+    "val": {
+      "patches": 642,
+      "shape_raw": [
+        642,
+        11,
+        240,
+        240
+      ],
+      "shape_labels": [
+        642,
+        240,
+        240
+      ],
+      "total_pixels": 36979200,
+      "annotated_pixels": 358121,
+      "classes_present": 15,
+      "nan_pixels_per_band": {
+        "B1": 82512,
+        "B2": 76801,
+        "B3": 78828,
+        "B4": 80462,
+        "B5": 81300,
+        "B6": 82064,
+        "B7": 82740,
+        "B8": 77754,
+        "B8A": 83272,
+        "B11": 85996,
+        "B12": 87576
+      }
+    },
+    "test": {
+      "patches": 728,
+      "shape_raw": [
+        728,
+        11,
+        240,
+        240
+      ],
+      "shape_labels": [
+        728,
+        240,
+        240
+      ],
+      "total_pixels": 41932800,
+      "annotated_pixels": 361147,
+      "classes_present": 15,
+      "nan_pixels_per_band": {
+        "B1": 81324,
+        "B2": 77553,
+        "B3": 78950,
+        "B4": 79861,
+        "B5": 80592,
+        "B6": 81276,
+        "B7": 81648,
+        "B8": 78321,
+        "B8A": 81840,
+        "B11": 83972,
+        "B12": 84788
+      }
+    }
+  }
+}

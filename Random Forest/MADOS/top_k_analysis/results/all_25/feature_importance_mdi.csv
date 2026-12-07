@@ -1,0 +1,26 @@
+feature,group,mdi_importance
+NDWI,Spectral index,0.07521
+nm440,Sentinel-2 band,0.07185
+NDVI,Spectral index,0.07044
+CON,GLCM texture,0.06271
+NRD,Spectral index,0.06076
+BSI,Spectral index,0.05088
+nm2200,Sentinel-2 band,0.04902
+NDMI,Spectral index,0.04888
+FAI,Spectral index,0.04561
+nm1600,Sentinel-2 band,0.04446
+FDI,Spectral index,0.04232
+COR,GLCM texture,0.04004
+nm490,Sentinel-2 band,0.03932
+DIS,GLCM texture,0.03626
+nm560,Sentinel-2 band,0.03467
+nm665,Sentinel-2 band,0.03351
+SI,Spectral index,0.0291
+nm705,Sentinel-2 band,0.02465
+HOMO,GLCM texture,0.02454
+nm842,Sentinel-2 band,0.02077
+nm740,Sentinel-2 band,0.02013
+nm865,Sentinel-2 band,0.01978
+nm783,Sentinel-2 band,0.01854
+ENER,GLCM texture,0.01841
+ASM,GLCM texture,0.01813

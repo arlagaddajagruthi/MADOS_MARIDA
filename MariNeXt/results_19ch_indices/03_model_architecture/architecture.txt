@@ -1,0 +1,204 @@
+MariNeXt(
+  (backbone): MSCAN(
+    (patch_embed1): StemConv(
+      (proj): Sequential(
+        (0): Conv2d(19, 16, kernel_size=(3, 3), stride=(2, 2), padding=(1, 1))
+        (1): BatchNorm2d(16, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+        (2): GELU(approximate='none')
+        (3): Conv2d(16, 32, kernel_size=(3, 3), stride=(2, 2), padding=(1, 1))
+        (4): BatchNorm2d(32, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+      )
+    )
+    (block1): ModuleList(
+      (0): Block(
+        (norm1): BatchNorm2d(32, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+        (attn): SpatialAttention(
+          (proj_1): Conv2d(32, 32, kernel_size=(1, 1), stride=(1, 1))
+          (activation): GELU(approximate='none')
+          (spatial_gating_unit): AttentionModule(
+            (conv0): Conv2d(32, 32, kernel_size=(5, 5), stride=(1, 1), padding=(2, 2), groups=32)
+            (conv0_1): Conv2d(32, 32, kernel_size=(1, 7), stride=(1, 1), padding=(0, 3), groups=32)
+            (conv0_2): Conv2d(32, 32, kernel_size=(7, 1), stride=(1, 1), padding=(3, 0), groups=32)
+            (conv1_1): Conv2d(32, 32, kernel_size=(1, 11), stride=(1, 1), padding=(0, 5), groups=32)
+            (conv1_2): Conv2d(32, 32, kernel_size=(11, 1), stride=(1, 1), padding=(5, 0), groups=32)
+            (conv2_1): Conv2d(32, 32, kernel_size=(1, 21), stride=(1, 1), padding=(0, 10), groups=32)
+            (conv2_2): Conv2d(32, 32, kernel_size=(21, 1), stride=(1, 1), padding=(10, 0), groups=32)
+            (conv3): Conv2d(32, 32, kernel_size=(1, 1), stride=(1, 1))
+          )
+          (proj_2): Conv2d(32, 32, kernel_size=(1, 1), stride=(1, 1))
+        )
+        (drop_path): Identity()
+        (norm2): BatchNorm2d(32, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+        (mlp): Mlp(
+          (fc1): Conv2d(32, 256, kernel_size=(1, 1), stride=(1, 1))
+          (dwconv): DWConv(
+            (dwconv): Conv2d(256, 256, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), groups=256)
+          )
+          (act): GELU(approximate='none')
+          (fc2): Conv2d(256, 32, kernel_size=(1, 1), stride=(1, 1))
+          (drop): Dropout(p=0.0, inplace=False)
+        )
+      )
+      (1-2): 2 x Block(
+        (norm1): BatchNorm2d(32, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+        (attn): SpatialAttention(
+          (proj_1): Conv2d(32, 32, kernel_size=(1, 1), stride=(1, 1))
+          (activation): GELU(approximate='none')
+          (spatial_gating_unit): AttentionModule(
+            (conv0): Conv2d(32, 32, kernel_size=(5, 5), stride=(1, 1), padding=(2, 2), groups=32)
+            (conv0_1): Conv2d(32, 32, kernel_size=(1, 7), stride=(1, 1), padding=(0, 3), groups=32)
+            (conv0_2): Conv2d(32, 32, kernel_size=(7, 1), stride=(1, 1), padding=(3, 0), groups=32)
+            (conv1_1): Conv2d(32, 32, kernel_size=(1, 11), stride=(1, 1), padding=(0, 5), groups=32)
+            (conv1_2): Conv2d(32, 32, kernel_size=(11, 1), stride=(1, 1), padding=(5, 0), groups=32)
+            (conv2_1): Conv2d(32, 32, kernel_size=(1, 21), stride=(1, 1), padding=(0, 10), groups=32)
+            (conv2_2): Conv2d(32, 32, kernel_size=(21, 1), stride=(1, 1), padding=(10, 0), groups=32)
+            (conv3): Conv2d(32, 32, kernel_size=(1, 1), stride=(1, 1))
+          )
+          (proj_2): Conv2d(32, 32, kernel_size=(1, 1), stride=(1, 1))
+        )
+        (drop_path): DropPath()
+        (norm2): BatchNorm2d(32, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+        (mlp): Mlp(
+          (fc1): Conv2d(32, 256, kernel_size=(1, 1), stride=(1, 1))
+          (dwconv): DWConv(
+            (dwconv): Conv2d(256, 256, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), groups=256)
+          )
+          (act): GELU(approximate='none')
+          (fc2): Conv2d(256, 32, kernel_size=(1, 1), stride=(1, 1))
+          (drop): Dropout(p=0.0, inplace=False)
+        )
+      )
+    )
+    (norm1): LayerNorm((32,), eps=1e-05, elementwise_affine=True)
+    (patch_embed2): OverlapPatchEmbed(
+      (proj): Conv2d(32, 64, kernel_size=(3, 3), stride=(2, 2), padding=(1, 1))
+      (norm): BatchNorm2d(64, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+    )
+    (block2): ModuleList(
+      (0-2): 3 x Block(
+        (norm1): BatchNorm2d(64, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+        (attn): SpatialAttention(
+          (proj_1): Conv2d(64, 64, kernel_size=(1, 1), stride=(1, 1))
+          (activation): GELU(approximate='none')
+          (spatial_gating_unit): AttentionModule(
+            (conv0): Conv2d(64, 64, kernel_size=(5, 5), stride=(1, 1), padding=(2, 2), groups=64)
+            (conv0_1): Conv2d(64, 64, kernel_size=(1, 7), stride=(1, 1), padding=(0, 3), groups=64)
+            (conv0_2): Conv2d(64, 64, kernel_size=(7, 1), stride=(1, 1), padding=(3, 0), groups=64)
+            (conv1_1): Conv2d(64, 64, kernel_size=(1, 11), stride=(1, 1), padding=(0, 5), groups=64)
+            (conv1_2): Conv2d(64, 64, kernel_size=(11, 1), stride=(1, 1), padding=(5, 0), groups=64)
+            (conv2_1): Conv2d(64, 64, kernel_size=(1, 21), stride=(1, 1), padding=(0, 10), groups=64)
+            (conv2_2): Conv2d(64, 64, kernel_size=(21, 1), stride=(1, 1), padding=(10, 0), groups=64)
+            (conv3): Conv2d(64, 64, kernel_size=(1, 1), stride=(1, 1))
+          )
+          (proj_2): Conv2d(64, 64, kernel_size=(1, 1), stride=(1, 1))
+        )
+        (drop_path): DropPath()
+        (norm2): BatchNorm2d(64, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+        (mlp): Mlp(
+          (fc1): Conv2d(64, 512, kernel_size=(1, 1), stride=(1, 1))
+          (dwconv): DWConv(
+            (dwconv): Conv2d(512, 512, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), groups=512)
+          )
+          (act): GELU(approximate='none')
+          (fc2): Conv2d(512, 64, kernel_size=(1, 1), stride=(1, 1))
+          (drop): Dropout(p=0.0, inplace=False)
+        )
+      )
+    )
+    (norm2): LayerNorm((64,), eps=1e-05, elementwise_affine=True)
+    (patch_embed3): OverlapPatchEmbed(
+      (proj): Conv2d(64, 160, kernel_size=(3, 3), stride=(2, 2), padding=(1, 1))
+      (norm): BatchNorm2d(160, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+    )
+    (block3): ModuleList(
+      (0-4): 5 x Block(
+        (norm1): BatchNorm2d(160, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+        (attn): SpatialAttention(
+          (proj_1): Conv2d(160, 160, kernel_size=(1, 1), stride=(1, 1))
+          (activation): GELU(approximate='none')
+          (spatial_gating_unit): AttentionModule(
+            (conv0): Conv2d(160, 160, kernel_size=(5, 5), stride=(1, 1), padding=(2, 2), groups=160)
+            (conv0_1): Conv2d(160, 160, kernel_size=(1, 7), stride=(1, 1), padding=(0, 3), groups=160)
+            (conv0_2): Conv2d(160, 160, kernel_size=(7, 1), stride=(1, 1), padding=(3, 0), groups=160)
+            (conv1_1): Conv2d(160, 160, kernel_size=(1, 11), stride=(1, 1), padding=(0, 5), groups=160)
+            (conv1_2): Conv2d(160, 160, kernel_size=(11, 1), stride=(1, 1), padding=(5, 0), groups=160)
+            (conv2_1): Conv2d(160, 160, kernel_size=(1, 21), stride=(1, 1), padding=(0, 10), groups=160)
+            (conv2_2): Conv2d(160, 160, kernel_size=(21, 1), stride=(1, 1), padding=(10, 0), groups=160)
+            (conv3): Conv2d(160, 160, kernel_size=(1, 1), stride=(1, 1))
+          )
+          (proj_2): Conv2d(160, 160, kernel_size=(1, 1), stride=(1, 1))
+        )
+        (drop_path): DropPath()
+        (norm2): BatchNorm2d(160, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+        (mlp): Mlp(
+          (fc1): Conv2d(160, 640, kernel_size=(1, 1), stride=(1, 1))
+          (dwconv): DWConv(
+            (dwconv): Conv2d(640, 640, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), groups=640)
+          )
+          (act): GELU(approximate='none')
+          (fc2): Conv2d(640, 160, kernel_size=(1, 1), stride=(1, 1))
+          (drop): Dropout(p=0.0, inplace=False)
+        )
+      )
+    )
+    (norm3): LayerNorm((160,), eps=1e-05, elementwise_affine=True)
+    (patch_embed4): OverlapPatchEmbed(
+      (proj): Conv2d(160, 256, kernel_size=(3, 3), stride=(2, 2), padding=(1, 1))
+      (norm): BatchNorm2d(256, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+    )
+    (block4): ModuleList(
+      (0-1): 2 x Block(
+        (norm1): BatchNorm2d(256, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+        (attn): SpatialAttention(
+          (proj_1): Conv2d(256, 256, kernel_size=(1, 1), stride=(1, 1))
+          (activation): GELU(approximate='none')
+          (spatial_gating_unit): AttentionModule(
+            (conv0): Conv2d(256, 256, kernel_size=(5, 5), stride=(1, 1), padding=(2, 2), groups=256)
+            (conv0_1): Conv2d(256, 256, kernel_size=(1, 7), stride=(1, 1), padding=(0, 3), groups=256)
+            (conv0_2): Conv2d(256, 256, kernel_size=(7, 1), stride=(1, 1), padding=(3, 0), groups=256)
+            (conv1_1): Conv2d(256, 256, kernel_size=(1, 11), stride=(1, 1), padding=(0, 5), groups=256)
+            (conv1_2): Conv2d(256, 256, kernel_size=(11, 1), stride=(1, 1), padding=(5, 0), groups=256)
+            (conv2_1): Conv2d(256, 256, kernel_size=(1, 21), stride=(1, 1), padding=(0, 10), groups=256)
+            (conv2_2): Conv2d(256, 256, kernel_size=(21, 1), stride=(1, 1), padding=(10, 0), groups=256)
+            (conv3): Conv2d(256, 256, kernel_size=(1, 1), stride=(1, 1))
+          )
+          (proj_2): Conv2d(256, 256, kernel_size=(1, 1), stride=(1, 1))
+        )
+        (drop_path): DropPath()
+        (norm2): BatchNorm2d(256, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+        (mlp): Mlp(
+          (fc1): Conv2d(256, 1024, kernel_size=(1, 1), stride=(1, 1))
+          (dwconv): DWConv(
+            (dwconv): Conv2d(1024, 1024, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), groups=1024)
+          )
+          (act): GELU(approximate='none')
+          (fc2): Conv2d(1024, 256, kernel_size=(1, 1), stride=(1, 1))
+          (drop): Dropout(p=0.0, inplace=False)
+        )
+      )
+    )
+    (norm4): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+  )
+  (decode_head): LightHamHead(
+    (squeeze): ConvModule(
+      (conv): Conv2d(512, 256, kernel_size=(1, 1), stride=(1, 1), bias=False)
+      (gn): GroupNorm(32, 256, eps=1e-05, affine=True)
+    )
+    (hamburger): Hamburger(
+      (ham_in): ConvModule(
+        (conv): Conv2d(256, 256, kernel_size=(1, 1), stride=(1, 1))
+      )
+      (ham): NMF2D()
+      (ham_out): ConvModule(
+        (conv): Conv2d(256, 256, kernel_size=(1, 1), stride=(1, 1), bias=False)
+        (gn): GroupNorm(32, 256, eps=1e-05, affine=True)
+      )
+    )
+    (align): ConvModule(
+      (conv): Conv2d(256, 256, kernel_size=(1, 1), stride=(1, 1), bias=False)
+      (gn): GroupNorm(32, 256, eps=1e-05, affine=True)
+    )
+    (dropout): Dropout2d(p=0.1, inplace=False)
+    (conv_seg): Conv2d(256, 15, kernel_size=(1, 1), stride=(1, 1))
+  )
+)

@@ -70,8 +70,8 @@ def stage1_prepare(mados_root, cache_dir, report_dir, log):
                 if (i + 1) % 200 == 0:
                     log(f'  stage1 {split}: {i + 1}/{len(names)} patches')
             X.flush(); Y.flush(); del X, Y
-            open(os.path.join(cache_dir, f'names_{split}.txt'), 'w').write('\n'.join(names))
-            open(done, 'w').write('ok')
+            open(os.path.join(cache_dir, f'names_{split}.txt'), 'w', encoding='utf-8').write('\n'.join(names))
+            open(done, 'w', encoding='utf-8').write('ok')
             log(f'stage1 {split}: {len(names)} patches loaded in {time.time() - t:.0f}s')
         X = np.load(f_raw, mmap_mode='r'); Y = np.load(f_lab, mmap_mode='r')
         cnt = np.zeros(NUM_CLASSES, np.int64); ann = 0
@@ -88,7 +88,7 @@ def stage1_prepare(mados_root, cache_dir, report_dir, log):
     cdf = pd.DataFrame(count_rows)
     cdf.pivot(index='class_name', columns='split', values='pixels').loc[CLASSES][SPLITS].to_csv(
         os.path.join(report_dir, 'class_pixel_counts_per_split.csv'))
-    json.dump(summary, open(os.path.join(report_dir, 'dataset_summary.json'), 'w'), indent=2)
+    json.dump(summary, open(os.path.join(report_dir, 'dataset_summary.json'), 'w', encoding='utf-8'), indent=2)
 
     # raw band statistics on the training split (all pixels, after NaN imputation)
     X = np.load(os.path.join(cache_dir, 'raw_bands_train.npy'), mmap_mode='r')
@@ -135,7 +135,7 @@ def stage2_features(cache_dir, report_dir, feature_set, log, sample_patches=3):
             ind = compute_indices(impute(np.asarray(X[i]))).reshape(8, -1).astype(np.float64)
             s += ind.sum(1); s2 += (ind ** 2).sum(1); n += ind.shape[1]
         imean = s / n; istd = np.sqrt(np.maximum(s2 / n - imean ** 2, 1e-12))
-        json.dump(dict(index_mean=imean.tolist(), index_std=istd.tolist(), n_pixels=int(n)), open(stats_f, 'w'), indent=2)
+        json.dump(dict(index_mean=imean.tolist(), index_std=istd.tolist(), n_pixels=int(n)), open(stats_f, 'w', encoding='utf-8'), indent=2)
     if use_idx:
         st = json.load(open(stats_f))
         fmean = np.concatenate([BANDS_MEAN, np.array(st['index_mean'], np.float32)]).astype(np.float32)
@@ -145,7 +145,7 @@ def stage2_features(cache_dir, report_dir, feature_set, log, sample_patches=3):
     json.dump(dict(feature_set=feature_set, features=names_f, mean=fmean.tolist(), std=fstd.tolist(),
                    clipping=f'indices clipped to +-{Z_CLIP} after standardisation; bands not clipped (as original)',
                    statistics_source='bands: original MariNeXt values; indices: MADOS training split, all pixels'),
-              open(os.path.join(report_dir, 'feature_normalisation_statistics.json'), 'w'), indent=2)
+              open(os.path.join(report_dir, 'feature_normalisation_statistics.json'), 'w', encoding='utf-8'), indent=2)
 
     rows = []
     for k in INDICES:
@@ -175,7 +175,7 @@ def stage2_features(cache_dir, report_dir, feature_set, log, sample_patches=3):
                 F[i] = z
             F.flush(); del F
             np.save(os.path.join(cache_dir, f'clipped_{feature_set}_{split}.npy'), clipped)
-            open(done, 'w').write('ok')
+            open(done, 'w', encoding='utf-8').write('ok')
             log(f'stage2 {split}: {X.shape[0]} patches -> {C} features in {time.time() - t:.0f}s')
         clipped = np.load(os.path.join(cache_dir, f'clipped_{feature_set}_{split}.npy'))
         F = np.load(f_out, mmap_mode='r')
@@ -184,7 +184,7 @@ def stage2_features(cache_dir, report_dir, feature_set, log, sample_patches=3):
         for c in range(C):
             clip_rows.append(dict(split=split, feature=names_f[c], clipped_pixels=int(clipped[c]),
                                   clipped_fraction=float(clipped[c]) / (X.shape[0] * PATCH * PATCH)))
-    json.dump(dims, open(os.path.join(report_dir, 'feature_dimensions.json'), 'w'), indent=2)
+    json.dump(dims, open(os.path.join(report_dir, 'feature_dimensions.json'), 'w', encoding='utf-8'), indent=2)
     pd.DataFrame(clip_rows).to_csv(os.path.join(report_dir, 'feature_clipping_report.csv'), index=False)
 
     # ---- class-wise feature statistics on annotated training pixels (raw, unstandardised values)

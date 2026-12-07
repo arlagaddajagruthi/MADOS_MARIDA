@@ -1,0 +1,397 @@
+{
+  "model": {
+    "n_estimators": 125,
+    "max_depth": 20,
+    "class_weight": "balanced_subsample",
+    "n_features": 25,
+    "features": [
+      "nm440",
+      "nm490",
+      "nm560",
+      "nm665",
+      "nm705",
+      "nm740",
+      "nm783",
+      "nm842",
+      "nm865",
+      "nm1600",
+      "nm2200",
+      "NDVI",
+      "FAI",
+      "FDI",
+      "SI",
+      "NDWI",
+      "NRD",
+      "NDMI",
+      "BSI",
+      "CON",
+      "DIS",
+      "HOMO",
+      "ENER",
+      "COR",
+      "ASM"
+    ],
+    "classes": [
+      "Dense Sargassum",
+      "Foam",
+      "Jellyfish",
+      "Marine Debris",
+      "Marine Water",
+      "Natural Organic Material",
+      "Oil Platform",
+      "Oil Spill",
+      "Sea snot",
+      "Sediment-Laden Water",
+      "Shallow Water",
+      "Ship",
+      "Sparse Floating Algae",
+      "Turbid Water",
+      "Waves & Wakes"
+    ],
+    "oob_score": 0.9863733073277271
+  },
+  "overall": {
+    "val": {
+      "n_pixels": 358121,
+      "overall_accuracy": 0.8334250155673641,
+      "balanced_accuracy_mPA": 0.6910907658813403,
+      "cohen_kappa": 0.7839588627421663,
+      "mcc": 0.7879848221585508,
+      "precision_macro": 0.732971355238249,
+      "recall_macro": 0.6910907658813403,
+      "f1_macro": 0.6994596219083361,
+      "precision_weighted": 0.8714104732601172,
+      "recall_weighted": 0.8334250155673641,
+      "f1_weighted": 0.8386999031133437,
+      "miou": 0.5770116209801709,
+      "iou_weighted": 0.7555067464657146,
+      "roc_auc_macro_ovr": 0.9851373865895744,
+      "average_precision_macro": 0.7661947948950739,
+      "log_loss": 0.3944723614154866
+    },
+    "test": {
+      "n_pixels": 361147,
+      "overall_accuracy": 0.7983674237914201,
+      "balanced_accuracy_mPA": 0.6364954405462887,
+      "cohen_kappa": 0.7350469631603593,
+      "mcc": 0.7406804370853385,
+      "precision_macro": 0.6945339920378032,
+      "recall_macro": 0.6364954405462887,
+      "f1_macro": 0.6372319716719304,
+      "precision_weighted": 0.8352466048696761,
+      "recall_weighted": 0.7983674237914202,
+      "f1_weighted": 0.8069447663461049,
+      "miou": 0.5080405132819266,
+      "iou_weighted": 0.6986410621265073,
+      "roc_auc_macro_ovr": 0.9552342051739197,
+      "average_precision_macro": 0.6707272269943716,
+      "log_loss": 1.1247362432061723
+    }
+  },
+  "per_class": {
+    "val": {
+      "Dense Sargassum": {
+        "precision": 0.989194,
+        "recall": 0.862896,
+        "f1": 0.921739,
+        "iou": 0.854839,
+        "roc_auc": 0.999381,
+        "average_precision": 0.984806,
+        "support": 1167,
+        "predicted": 1018
+      },
+      "Foam": {
+        "precision": 0.403805,
+        "recall": 0.517615,
+        "f1": 0.453682,
+        "iou": 0.293395,
+        "roc_auc": 0.99452,
+        "average_precision": 0.593356,
+        "support": 369,
+        "predicted": 473
+      },
+      "Jellyfish": {
+        "precision": 0.957245,
+        "recall": 0.868534,
+        "f1": 0.910734,
+        "iou": 0.8361,
+        "roc_auc": 0.9999,
+        "average_precision": 0.972079,
+        "support": 928,
+        "predicted": 842
+      },
+      "Marine Debris": {
+        "precision": 0.750381,
+        "recall": 0.848537,
+        "f1": 0.796446,
+        "iou": 0.661745,
+        "roc_auc": 0.997719,
+        "average_precision": 0.843681,
+        "support": 1162,
+        "predicted": 1314
+      },
+      "Marine Water": {
+        "precision": 0.843249,
+        "recall": 0.854779,
+        "f1": 0.848975,
+        "iou": 0.737582,
+        "roc_auc": 0.977858,
+        "average_precision": 0.927752,
+        "support": 92294,
+        "predicted": 93556
+      },
+      "Natural Organic Material": {
+        "precision": 0.278261,
+        "recall": 0.336842,
+        "f1": 0.304762,
+        "iou": 0.179775,
+        "roc_auc": 0.97823,
+        "average_precision": 0.314214,
+        "support": 95,
+        "predicted": 115
+      },
+      "Oil Platform": {
+        "precision": 0.756997,
+        "recall": 0.565384,
+        "f1": 0.647308,
+        "iou": 0.478533,
+        "roc_auc": 0.982454,
+        "average_precision": 0.69724,
+        "support": 3923,
+        "predicted": 2930
+      },
+      "Oil Spill": {
+        "precision": 0.457041,
+        "recall": 0.70904,
+        "f1": 0.555811,
+        "iou": 0.38486,
+        "roc_auc": 0.922367,
+        "average_precision": 0.671512,
+        "support": 42456,
+        "predicted": 65865
+      },
+      "Sea snot": {
+        "precision": 0.919529,
+        "recall": 0.69356,
+        "f1": 0.790717,
+        "iou": 0.653873,
+        "roc_auc": 0.992836,
+        "average_precision": 0.834277,
+        "support": 2702,
+        "predicted": 2038
+      },
+      "Sediment-Laden Water": {
+        "precision": 0.998271,
+        "recall": 0.997866,
+        "f1": 0.998068,
+        "iou": 0.996144,
+        "roc_auc": 0.99998,
+        "average_precision": 0.999962,
+        "support": 125565,
+        "predicted": 125514
+      },
+      "Shallow Water": {
+        "precision": 0.949791,
+        "recall": 0.460881,
+        "f1": 0.620613,
+        "iou": 0.44992,
+        "roc_auc": 0.993821,
+        "average_precision": 0.948017,
+        "support": 40019,
+        "predicted": 19419
+      },
+      "Ship": {
+        "precision": 0.762693,
+        "recall": 0.727005,
+        "f1": 0.744422,
+        "iou": 0.592891,
+        "roc_auc": 0.995103,
+        "average_precision": 0.817932,
+        "support": 3740,
+        "predicted": 3565
+      },
+      "Sparse Floating Algae": {
+        "precision": 0.685121,
+        "recall": 0.631579,
+        "f1": 0.657261,
+        "iou": 0.489493,
+        "roc_auc": 0.994526,
+        "average_precision": 0.634275,
+        "support": 627,
+        "predicted": 578
+      },
+      "Turbid Water": {
+        "precision": 0.988823,
+        "recall": 0.864879,
+        "f1": 0.922707,
+        "iou": 0.856506,
+        "roc_auc": 0.998289,
+        "average_precision": 0.98951,
+        "support": 39076,
+        "predicted": 34178
+      },
+      "Waves & Wakes": {
+        "precision": 0.254169,
+        "recall": 0.426963,
+        "f1": 0.318648,
+        "iou": 0.189519,
+        "roc_auc": 0.950077,
+        "average_precision": 0.264308,
+        "support": 3998,
+        "predicted": 6716
+      }
+    },
+    "test": {
+      "Dense Sargassum": {
+        "precision": 0.960616,
+        "recall": 0.86109,
+        "f1": 0.908134,
+        "iou": 0.831727,
+        "roc_auc": 0.999832,
+        "average_precision": 0.964552,
+        "support": 1303,
+        "predicted": 1168
+      },
+      "Foam": {
+        "precision": 0.42461,
+        "recall": 0.633075,
+        "f1": 0.508299,
+        "iou": 0.340751,
+        "roc_auc": 0.996195,
+        "average_precision": 0.489713,
+        "support": 387,
+        "predicted": 577
+      },
+      "Jellyfish": {
+        "precision": 0.736842,
+        "recall": 0.153285,
+        "f1": 0.253776,
+        "iou": 0.145329,
+        "roc_auc": 0.955976,
+        "average_precision": 0.35966,
+        "support": 274,
+        "predicted": 57
+      },
+      "Marine Debris": {
+        "precision": 0.43193,
+        "recall": 0.811922,
+        "f1": 0.563883,
+        "iou": 0.392644,
+        "roc_auc": 0.996089,
+        "average_precision": 0.722965,
+        "support": 973,
+        "predicted": 1829
+      },
+      "Marine Water": {
+        "precision": 0.881749,
+        "recall": 0.746223,
+        "f1": 0.808345,
+        "iou": 0.678338,
+        "roc_auc": 0.930835,
+        "average_precision": 0.90485,
+        "support": 139465,
+        "predicted": 118029
+      },
+      "Natural Organic Material": {
+        "precision": 0.147436,
+        "recall": 0.082734,
+        "f1": 0.105991,
+        "iou": 0.055961,
+        "roc_auc": 0.788027,
+        "average_precision": 0.093424,
+        "support": 278,
+        "predicted": 156
+      },
+      "Oil Platform": {
+        "precision": 0.855215,
+        "recall": 0.873069,
+        "f1": 0.86405,
+        "iou": 0.76064,
+        "roc_auc": 0.998789,
+        "average_precision": 0.928955,
+        "support": 4790,
+        "predicted": 4890
+      },
+      "Oil Spill": {
+        "precision": 0.475956,
+        "recall": 0.753746,
+        "f1": 0.583475,
+        "iou": 0.411906,
+        "roc_auc": 0.882595,
+        "average_precision": 0.416536,
+        "support": 51528,
+        "predicted": 81602
+      },
+      "Sea snot": {
+        "precision": 0.930544,
+        "recall": 0.497762,
+        "f1": 0.648586,
+        "iou": 0.479931,
+        "roc_auc": 0.990281,
+        "average_precision": 0.77816,
+        "support": 2234,
+        "predicted": 1195
+      },
+      "Sediment-Laden Water": {
+        "precision": 0.972003,
+        "recall": 0.999603,
+        "f1": 0.98561,
+        "iou": 0.971628,
+        "roc_auc": 0.99997,
+        "average_precision": 0.999938,
+        "support": 93254,
+        "predicted": 95902
+      },
+      "Shallow Water": {
+        "precision": 0.668534,
+        "recall": 0.712535,
+        "f1": 0.689833,
+        "iou": 0.526524,
+        "roc_auc": 0.979983,
+        "average_precision": 0.684715,
+        "support": 12732,
+        "predicted": 13570
+      },
+      "Ship": {
+        "precision": 0.766888,
+        "recall": 0.711528,
+        "f1": 0.738171,
+        "iou": 0.585001,
+        "roc_auc": 0.996783,
+        "average_precision": 0.832476,
+        "support": 3574,
+        "predicted": 3316
+      },
+      "Sparse Floating Algae": {
+        "precision": 0.787997,
+        "recall": 0.566069,
+        "f1": 0.658847,
+        "iou": 0.491254,
+        "roc_auc": 0.977473,
+        "average_precision": 0.683195,
+        "support": 1786,
+        "predicted": 1283
+      },
+      "Turbid Water": {
+        "precision": 0.944232,
+        "recall": 0.691425,
+        "f1": 0.798291,
+        "iou": 0.664297,
+        "roc_auc": 0.886614,
+        "average_precision": 0.822077,
+        "support": 42168,
+        "predicted": 30878
+      },
+      "Waves & Wakes": {
+        "precision": 0.433458,
+        "recall": 0.453367,
+        "f1": 0.443189,
+        "iou": 0.284677,
+        "roc_auc": 0.949071,
+        "average_precision": 0.37969,
+        "support": 6401,
+        "predicted": 6695
+      }
+    }
+  }
+}
