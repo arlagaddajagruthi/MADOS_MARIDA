@@ -1,0 +1,38 @@
+root - INFO - **********
+root - INFO - parsed input parameters:
+root - INFO - {
+  "path": "C:/PROJECT/marine_pollution_detection/MADOS",
+  "eval_set": "test",
+  "predict_masks": true,
+  "save_metrics": true,
+  "gen_masks_path": "C:\\PROJECT\\baseline-shap-analysis\\Random Forest\\MADOS\\outputs\\predicted_rf",
+  "agg_to_water": []
+}
+root - INFO - Number of Input features: 25
+root - INFO - Train: 761887
+root - INFO - Test: 361147
+root - INFO - Started training
+root - INFO - Training finished after 112.27700853347778 seconds
+root - INFO - Classifier is saved at: C:\PROJECT\baseline-shap-analysis\Random Forest\MADOS\random_forest\rf_classifier.joblib
+root - INFO - Confusion Matrix:  
+                         Dense Sargassum   Foam Jellyfish Marine Debris Marine Water Natural Organic Material Oil Platform Oil Spill Sea snot Sediment-Laden Water Shallow Water    Ship Sparse Floating Algae Turbid Water Waves & Wakes        Sum Recall
+Dense Sargassum                   1122.0    0.0       0.0           0.0          0.0                     15.0          0.0      11.0      0.0                  0.0           0.0     0.0                 155.0          0.0           0.0     1303.0   86.1
+Foam                                 0.0  245.0       0.0           0.0          0.0                      0.0          0.0      10.0     12.0                  0.0           0.0    64.0                   0.0          0.0          56.0      387.0   63.3
+Jellyfish                            0.0    0.0      42.0          30.0          0.0                      0.0         24.0      87.0      0.0                  0.0           0.0    86.0                   0.0          0.0           5.0      274.0   15.3
+Marine Debris                        0.0    1.0       0.0         790.0         10.0                      3.0         46.0      10.0     44.0                  0.0           0.0    39.0                   7.0          0.0          23.0      973.0   81.2
+Marine Water                         0.0    0.0       2.0           4.0     104072.0                      0.0          0.0   31949.0      0.0                  0.0         656.0     4.0                  17.0       1201.0        1560.0   139465.0   74.6
+Natural Organic Material             0.0    0.0       0.0          20.0         21.0                     23.0         20.0     184.0      0.0                  0.0           0.0     2.0                   4.0          0.0           4.0      278.0    8.3
+Oil Platform                         0.0    0.0       0.0           5.0          3.0                      0.0       4182.0     228.0      6.0                  0.0           0.0   357.0                   0.0          0.0           9.0     4790.0   87.3
+Oil Spill                            0.0    4.0       0.0          17.0       9687.0                      0.0         54.0   38839.0      0.0                  0.0        1611.0     3.0                   7.0          2.0        1304.0    51528.0   75.4
+Sea snot                             0.0  234.0       0.0         564.0          3.0                      0.0          0.0      28.0   1112.0                  0.0           0.0    86.0                   0.0          0.0         207.0     2234.0   49.8
+Sediment-Laden Water                 0.0    0.0       0.0          12.0          0.0                      0.0          0.0       8.0      0.0              93217.0           0.0    13.0                   0.0          4.0           0.0    93254.0  100.0
+Shallow Water                        0.0    0.0       0.0           0.0       1577.0                      0.0          0.0    1228.0      0.0                  1.0        9072.0     0.0                   8.0        427.0         419.0    12732.0   71.3
+Ship                                 0.0   31.0      12.0          53.0         15.0                      9.0        559.0     214.0      7.0                  3.0           0.0  2543.0                   0.0         10.0         118.0     3574.0   71.2
+Sparse Floating Algae               46.0    0.0       0.0         286.0        139.0                    106.0          0.0     192.0      0.0                  0.0           0.0     0.0                1011.0          1.0           5.0     1786.0   56.6
+Turbid Water                         0.0    0.0       0.0           0.0       1366.0                      0.0          0.0    7033.0      0.0               2681.0        1849.0     0.0                   0.0      29156.0          83.0    42168.0   69.1
+Waves & Wakes                        0.0   62.0       1.0          48.0       1136.0                      0.0          5.0    1581.0     14.0                  0.0         382.0   119.0                  74.0         77.0        2902.0     6401.0   45.3
+Sum                               1168.0  577.0      57.0        1829.0     118029.0                    156.0       4890.0   81602.0   1195.0              95902.0       13570.0  3316.0                1283.0      30878.0        6695.0      mRec:   63.6
+IoU                                 83.2   34.1      14.5          39.3         67.8                      5.6         76.1      41.2     48.0                 97.2          52.7    58.5                  49.1         66.4          28.5      mIoU:   50.8
+Precision                           96.1   42.5      73.7          43.2         88.2                     14.7         85.5      47.6     93.1                 97.2          66.9    76.7                  78.8         94.4          43.3        OA:   79.8
+F1-score                            90.8   50.8      25.4          56.4         80.8                     10.6         86.4      58.3     64.9                 98.6          69.0    73.8                  65.9         79.8          44.3  F1-macro:   63.7
+root - INFO - Metrics and plots saved in: C:\PROJECT\baseline-shap-analysis\Random Forest\MADOS\metrics

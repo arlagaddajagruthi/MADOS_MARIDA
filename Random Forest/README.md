@@ -7,7 +7,7 @@ This trains a pixel-level Random Forest on the MARIDA dataset. It is based on th
 ## 1. Folder layout
 
 ```
-├── baseline-shap-analysis\Random Forest\   <- this folder (code + everything the code generates)
+├── baseline-shap-analysis\Random Forest\MARIDA\   <- this folder (code + everything the code generates)
 │   ├── environment.yml
 │   ├── random_forest\
 │   │   ├── engineering_patches.py   # makes spectral-index / GLCM texture rasters
@@ -33,7 +33,7 @@ This trains a pixel-level Random Forest on the MARIDA dataset. It is based on th
 
 All scripts look for the dataset at `C:/PROJECT/marine_pollution_detection/MARIDA` by default (the `marida_path` variable in each script). If your dataset is somewhere else, either change `marida_path` or pass `--path <your MARIDA folder>` to every command below.
 
-The dataset folder is only **read** (patches and splits). Every generated file goes to `Random Forest\outputs\` (the `out_path` variable in each script).
+The dataset folder is only **read** (patches and splits). Every generated file goes to `Random Forest\MARIDA\outputs\` (the `out_path` variable in each script).
 
 ## 2. Environment setup (one time)
 
@@ -42,7 +42,7 @@ The dataset folder is only **read** (patches and splits). Every generated file g
 3. Create and activate the environment:
 
    ```
-   cd "C:\PROJECT\baseline-shap-analysis\Random Forest"
+   cd "C:\PROJECT\baseline-shap-analysis\Random Forest\MARIDA"
    conda env create -f environment.yml
    conda activate marida
    ```
@@ -57,7 +57,7 @@ Main packages (all from conda-forge): Python 3.13, numpy 2, pandas 2.3, pytables
 
 ## 3. Running the pipeline
 
-Run every command from this folder (`C:\PROJECT\baseline-shap-analysis\Random Forest`) with the `marida` environment active. **Run the steps in this order**, because each step uses files made by the one before it.
+Run every command from this folder (`C:\PROJECT\baseline-shap-analysis\Random Forest\MARIDA`) with the `marida` environment active. **Run the steps in this order**, because each step uses files made by the one before it.
 
 | # | Command | What it does | Writes to (inside `outputs\`) |
 |---|---------|--------------|----------------------------------|
@@ -173,7 +173,7 @@ python shap_analysis/shap_analysis.py
 | Folder | Contents |
 |--------|----------|
 | `Global_Feature_Importance\` | Overall feature ranking (mean \|SHAP\| over all classes): bar chart, chart split by class, CSV |
-| `Class_Wise_Analysis\` | Class × feature importance heatmap + CSV, one bar chart per class |
+| `Class_Wise_Analysis\` | Class × feature importance heatmap + CSV, one bar chart per class; `class_drivers_table.md/.csv`: features that support / oppose each class (mean signed SHAP), with `classwise_mean_signed_shap.csv/_heatmap.png`. Regenerate from saved SHAP values with `python shap_analysis/class_drivers.py` |
 | `Summary_Plots\` | One beeswarm plot per class (how high/low feature values push towards or away from that class) |
 | `Dependence_Plots\` | SHAP value vs. feature value for the top 5 features of each class (55 plots) |
 | `Individual_Predictions\` | Waterfall plot explaining one correctly classified pixel per class + CSV of which pixels |

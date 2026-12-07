@@ -1,0 +1,16 @@
+Scene,Crop,XCoords,YCoords,True,Predicted
+108,41,138,44,Dense Sargassum,Dense Sargassum
+117,5,95,94,Foam,Foam
+123,2,54,144,Jellyfish,Jellyfish
+99,69,98,143,Marine Debris,Marine Debris
+116,1,138,166,Marine Water,Marine Water
+119,1,36,33,Natural Organic Material,Natural Organic Material
+131,7,102,41,Oil Platform,Oil Platform
+97,8,197,194,Oil Spill,Oil Spill
+122,1,48,153,Sea snot,Sea snot
+114,7,231,94,Sediment-Laden Water,Sediment-Laden Water
+97,1,173,118,Shallow Water,Shallow Water
+99,91,36,166,Ship,Ship
+120,15,156,135,Sparse Floating Algae,Sparse Floating Algae
+117,3,115,105,Turbid Water,Turbid Water
+127,22,46,62,Waves & Wakes,Waves & Wakes

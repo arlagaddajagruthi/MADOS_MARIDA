@@ -1,0 +1,175 @@
+SHAP analysis - MADOS Random Forest (val set)
+==================================================
+
+Pixels explained: 13019  (up to 1000 per class, seed 0)
+Accuracy on these pixels: 0.725
+
+Pixels per class:
+Class
+Dense Sargassum             1000
+Marine Water                1000
+Marine Debris               1000
+Oil Platform                1000
+Sediment-Laden Water        1000
+Sea snot                    1000
+Oil Spill                   1000
+Ship                        1000
+Turbid Water                1000
+Waves & Wakes               1000
+Shallow Water               1000
+Jellyfish                    928
+Sparse Floating Algae        627
+Foam                         369
+Natural Organic Material      95
+
+Top 5 features (global mean |SHAP|):
+NDWI     0.015970
+CON      0.014782
+NDVI     0.013951
+NDMI     0.013268
+nm440    0.011739
+
+Top 10 features (global mean |SHAP|):
+NDWI      0.015970
+CON       0.014782
+NDVI      0.013951
+NDMI      0.013268
+nm440     0.011739
+FDI       0.011408
+nm2200    0.010939
+FAI       0.010897
+NRD       0.009995
+BSI       0.009312
+
+Top 15 features (global mean |SHAP|):
+NDWI      0.015970
+CON       0.014782
+NDVI      0.013951
+NDMI      0.013268
+nm440     0.011739
+FDI       0.011408
+nm2200    0.010939
+FAI       0.010897
+NRD       0.009995
+BSI       0.009312
+nm1600    0.008120
+DIS       0.007114
+COR       0.006990
+nm665     0.005789
+nm560     0.005696
+
+Top 5 features per class:
+  Dense Sargassum: NDVI, NDWI, BSI, NDMI, FAI
+  Foam: NRD, CON, NDWI, DIS, NDMI
+  Jellyfish: nm440, CON, NDWI, DIS, BSI
+  Marine Debris: FDI, NDMI, NDWI, NDVI, nm2200
+  Marine Water: FDI, COR, CON, FAI, NDMI
+  Natural Organic Material: NDVI, NDWI, FAI, BSI, NRD
+  Oil Platform: nm2200, CON, nm1600, nm440, BSI
+  Oil Spill: nm440, CON, nm2200, NDMI, NDWI
+  Sea snot: NDMI, BSI, FAI, nm2200, FDI
+  Sediment-Laden Water: NDMI, NRD, CON, nm705, FDI
+  Shallow Water: NDWI, nm560, FDI, CON, nm490
+  Ship: CON, nm1600, COR, nm2200, NDWI
+  Sparse Floating Algae: NDVI, nm665, FAI, BSI, SI
+  Turbid Water: NDWI, NDVI, FAI, NRD, CON
+  Waves & Wakes: NDWI, FDI, CON, FAI, COR
+
+Top 10 features per class:
+  Dense Sargassum: NDVI, NDWI, BSI, NDMI, FAI, FDI, NRD, nm1600, nm842, nm665
+  Foam: NRD, CON, NDWI, DIS, NDMI, nm2200, NDVI, FAI, ASM, FDI
+  Jellyfish: nm440, CON, NDWI, DIS, BSI, nm2200, NDVI, COR, HOMO, NDMI
+  Marine Debris: FDI, NDMI, NDWI, NDVI, nm2200, FAI, NRD, nm440, nm705, BSI
+  Marine Water: FDI, COR, CON, FAI, NDMI, NRD, NDWI, NDVI, nm440, nm560
+  Natural Organic Material: NDVI, NDWI, FAI, BSI, NRD, nm1600, CON, NDMI, nm440, nm490
+  Oil Platform: nm2200, CON, nm1600, nm440, BSI, NDWI, NDMI, NDVI, DIS, NRD
+  Oil Spill: nm440, CON, nm2200, NDMI, NDWI, COR, FDI, FAI, NDVI, nm1600
+  Sea snot: NDMI, BSI, FAI, nm2200, FDI, NDVI, NRD, nm440, nm705, nm1600
+  Sediment-Laden Water: NDMI, NRD, CON, nm705, FDI, nm665, BSI, DIS, NDVI, FAI
+  Shallow Water: NDWI, nm560, FDI, CON, nm490, NDMI, FAI, nm440, NDVI, DIS
+  Ship: CON, nm1600, COR, nm2200, NDWI, NDMI, ASM, DIS, ENER, nm440
+  Sparse Floating Algae: NDVI, nm665, FAI, BSI, SI, nm490, NRD, CON, NDWI, nm1600
+  Turbid Water: NDWI, NDVI, FAI, NRD, CON, FDI, nm440, nm560, nm665, nm705
+  Waves & Wakes: NDWI, FDI, CON, FAI, COR, NDMI, nm440, NDVI, nm705, nm2200
+
+Top 15 features per class:
+  Dense Sargassum: NDVI, NDWI, BSI, NDMI, FAI, FDI, NRD, nm1600, nm842, nm665, nm705, SI, nm783, nm560, nm2200
+  Foam: NRD, CON, NDWI, DIS, NDMI, nm2200, NDVI, FAI, ASM, FDI, HOMO, ENER, nm560, COR, nm440
+  Jellyfish: nm440, CON, NDWI, DIS, BSI, nm2200, NDVI, COR, HOMO, NDMI, NRD, FAI, nm1600, ENER, ASM
+  Marine Debris: FDI, NDMI, NDWI, NDVI, nm2200, FAI, NRD, nm440, nm705, BSI, COR, nm1600, CON, nm665, nm740
+  Marine Water: FDI, COR, CON, FAI, NDMI, NRD, NDWI, NDVI, nm440, nm560, DIS, ENER, nm665, SI, nm705
+  Natural Organic Material: NDVI, NDWI, FAI, BSI, NRD, nm1600, CON, NDMI, nm440, nm490, nm665, nm865, nm560, DIS, FDI
+  Oil Platform: nm2200, CON, nm1600, nm440, BSI, NDWI, NDMI, NDVI, DIS, NRD, COR, FAI, nm665, nm842, HOMO
+  Oil Spill: nm440, CON, nm2200, NDMI, NDWI, COR, FDI, FAI, NDVI, nm1600, nm490, ENER, DIS, BSI, NRD
+  Sea snot: NDMI, BSI, FAI, nm2200, FDI, NDVI, NRD, nm440, nm705, nm1600, NDWI, CON, nm560, nm740, DIS
+  Sediment-Laden Water: NDMI, NRD, CON, nm705, FDI, nm665, BSI, DIS, NDVI, FAI, nm2200, nm1600, HOMO, nm783, nm490
+  Shallow Water: NDWI, nm560, FDI, CON, nm490, NDMI, FAI, nm440, NDVI, DIS, SI, BSI, COR, nm842, NRD
+  Ship: CON, nm1600, COR, nm2200, NDWI, NDMI, ASM, DIS, ENER, nm440, NDVI, BSI, HOMO, FDI, nm665
+  Sparse Floating Algae: NDVI, nm665, FAI, BSI, SI, nm490, NRD, CON, NDWI, nm1600, FDI, nm560, nm440, nm842, DIS
+  Turbid Water: NDWI, NDVI, FAI, NRD, CON, FDI, nm440, nm560, nm665, nm705, nm783, nm2200, BSI, NDMI, DIS
+  Waves & Wakes: NDWI, FDI, CON, FAI, COR, NDMI, nm440, NDVI, nm705, nm2200, DIS, nm560, nm865, nm783, NRD
+
+Features that support / oppose each class (mean signed SHAP, percentage points):
+  Dense Sargassum
+    supports: NDVI (+15.89), NDWI (+11.57), FAI (+7.95), BSI (+7.27)
+    opposes : none
+  Foam
+    supports: NRD (+7.85), CON (+6.20), NDVI (+3.63), DIS (+3.59)
+    opposes : B1 (-1.55), B12 (-1.00), COR (-0.66)
+  Jellyfish
+    supports: B1 (+12.02), CON (+5.49), NDWI (+4.34), NDVI (+3.65)
+    opposes : none
+  Marine Debris
+    supports: FDI (+7.76), NDWI (+5.72), NDVI (+4.84), NDMI (+4.53)
+    opposes : none
+  Marine Water
+    supports: COR (+7.41), FDI (+6.20), NDWI (+5.04), NDMI (+4.90)
+    opposes : none
+  Natural Organic Material
+    supports: NDVI (+5.75), FAI (+3.07), BSI (+2.11), B4 (+2.00)
+    opposes : B8A (-0.72)
+  Oil Platform
+    supports: B12 (+10.13), CON (+5.71), B11 (+5.65), BSI (+3.75)
+    opposes : B1 (-3.24)
+  Oil Spill
+    supports: NDWI (+5.51), CON (+5.05), NDMI (+4.78), B1 (+3.80)
+    opposes : none
+  Sea snot
+    supports: NDMI (+6.70), BSI (+5.53), B12 (+4.50), FDI (+4.37)
+    opposes : none
+  Sediment-Laden Water
+    supports: NRD (+11.81), NDMI (+9.89), CON (+7.20), FDI (+6.47)
+    opposes : none
+  Shallow Water
+    supports: NDWI (+6.00), B3 (+4.90), CON (+3.82), B2 (+3.23)
+    opposes : COR (-1.57)
+  Ship
+    supports: NDWI (+5.79), CON (+5.64), B11 (+5.29), B12 (+4.76)
+    opposes : none
+  Sparse Floating Algae
+    supports: NDVI (+8.70), FAI (+5.89), NRD (+3.77), B4 (+3.64)
+    opposes : none
+  Turbid Water
+    supports: NDWI (+15.74), NDVI (+14.12), FAI (+8.83), NRD (+5.99)
+    opposes : none
+  Waves & Wakes
+    supports: NDWI (+4.10), FDI (+2.18), COR (+1.99), FAI (+1.72)
+    opposes : none
+
+
+Top 15 feature interactions:
+NDVI    NDWI      0.002373
+NDWI    CON       0.002178
+        NDMI      0.001971
+FAI     NDWI      0.001916
+nm440   CON       0.001911
+nm2200  CON       0.001870
+nm440   NDWI      0.001806
+FDI     NDWI      0.001780
+NDVI    FDI       0.001770
+NDMI    BSI       0.001748
+NDVI    CON       0.001697
+NDWI    NRD       0.001673
+nm440   nm2200    0.001672
+nm2200  NDWI      0.001669
+NRD     CON       0.001650
