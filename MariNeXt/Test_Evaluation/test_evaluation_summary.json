@@ -1,0 +1,25 @@
+{
+  "tta": {
+    "macro_f1": 76.39067601376254,
+    "miou": 64.51896553063084,
+    "oa": 89.07259370837913
+  },
+  "single_pass": {
+    "macro_f1": 74.55497236488992,
+    "miou": 61.746452790249464,
+    "oa": 86.0259118862956
+  },
+  "checks": {
+    "test_patches": 728,
+    "total_pixels_in_patches": 41932800,
+    "annotated_test_pixels": 361147,
+    "classes_with_gt_pixels": 15,
+    "classes_absent": [],
+    "max_row_sum_deviation_pct": 2.842170943040401e-14,
+    "oa_check": 0.8907259370837913,
+    "cm_total_equals_annotated": true,
+    "tp_plus_fn_equals_gt": true,
+    "macro_f1_all15_absent_as_zero": 76.39067601376254,
+    "miou_all15_absent_as_zero": 64.51896553063084
+  }
+}
