@@ -1,0 +1,55 @@
+{
+  "patches": [
+    "Scene_160_14",
+    "Scene_142_15",
+    "Scene_157_22"
+  ],
+  "shapes_without_batch": {
+    "backbone_stage1": [
+      32,
+      60,
+      60
+    ],
+    "backbone_stage2": [
+      64,
+      30,
+      30
+    ],
+    "backbone_stage3": [
+      160,
+      15,
+      15
+    ],
+    "backbone_stage4": [
+      256,
+      8,
+      8
+    ],
+    "decoder_concat": [
+      512,
+      60,
+      60
+    ],
+    "decoder_squeeze": [
+      256,
+      60,
+      60
+    ],
+    "decoder_hamburger": [
+      256,
+      60,
+      60
+    ],
+    "decoder_align": [
+      256,
+      60,
+      60
+    ],
+    "logits_quarter_res": [
+      15,
+      60,
+      60
+    ]
+  },
+  "note": "arrays stored as float16; logits_quarter_res is upsampled x4 (bilinear) for the final prediction"
+}

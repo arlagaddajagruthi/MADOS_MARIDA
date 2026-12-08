@@ -1,9 +1,9 @@
 {
-  "run": "run_1",
-  "selection": "highest test macro F1 (8x TTA) among runs run_1",
-  "test_macro_f1": 0.704885664830584,
-  "test_miou": 0.585021995650132,
-  "checkpoint": "C:\\PROJECT\\baseline-shap-analysis\\MariNeXt\\results_19ch_indices\\run_1\\checkpoints\\best_model_ema.pth",
+  "run": "run_3",
+  "selection": "highest test macro F1 (8x TTA) among runs run_1, run_2, run_3, run_4, run_5",
+  "test_macro_f1": 0.7225225463460611,
+  "test_miou": 0.6067995435317426,
+  "checkpoint": "C:\\PROJECT\\baseline-shap-analysis\\MariNeXt\\results_19ch_indices\\run_3\\checkpoints\\best_model_ema.pth",
   "feature_set": "bands11_indices8",
   "in_chans": 19,
   "features": [

@@ -32,3 +32,26 @@
 [2026-12-08 01:11:35] model summary: 19 input channels, 4,239,215 parameters; logits (1, 15, 60, 60) at 1/4 resolution
     [run_1] training run_1 (seed 0)
     [run_2] training run_2 (seed 1)
+    [run_3] training run_3 (seed 2)
+    [run_4] training run_4 (seed 3)
+[2026-12-08 15:52:37] stages ['prepare', 'features', 'model_summary', 'train', 'test', 'compare']; runs [1, 2, 3, 4, 5]; feature set bands11_indices8; out ../../results_19ch_indices
+[2026-12-08 15:53:17] stage1 reports written
+[2026-12-08 15:54:17] stage2 reports written
+[2026-12-08 15:54:18] device: cuda (NVIDIA GeForce RTX 2050)
+[2026-12-08 15:54:20] model summary: 19 input channels, 4,239,215 parameters; logits (1, 15, 60, 60) at 1/4 resolution
+    [run_1] training run_1 (seed 0)
+    [run_2] training run_2 (seed 1)
+    [run_3] training run_3 (seed 2)
+    [run_4] training run_4 (seed 3)
+[2026-12-08 15:57:58] stages ['prepare', 'features', 'model_summary', 'train', 'test', 'compare']; runs [1, 2, 3, 4, 5]; feature set bands11_indices8; out ../../results_19ch_indices
+[2026-12-08 15:58:41] stage1 reports written
+[2026-12-08 15:59:36] stage2 reports written
+[2026-12-08 15:59:38] device: cuda (NVIDIA GeForce RTX 2050)
+[2026-12-08 15:59:38] model summary: 19 input channels, 4,239,215 parameters; logits (1, 15, 60, 60) at 1/4 resolution
+    [run_1] training run_1 (seed 0)
+    [run_2] training run_2 (seed 1)
+    [run_3] training run_3 (seed 2)
+    [run_4] training run_4 (seed 3)
+    [run_5] training run_5 (seed 4)
+[2026-12-08 23:33:45] compare: 5 runs  macro F1 70.0 ± 1.9  mIoU 57.9 ± 2.1  OA 84.9 ± 1.2  -> ../../results_19ch_indices\99_comparison
+[2026-12-08 23:33:45] done

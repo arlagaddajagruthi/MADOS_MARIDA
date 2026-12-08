@@ -1,0 +1,82 @@
+{
+  "run": 4,
+  "seed": 3,
+  "best_epoch": 64,
+  "test_patches": 728,
+  "best_val_ema": {
+    "tta": {
+      "oa": 0.8608987476013922,
+      "macro_precision": 0.7453983461026181,
+      "macro_recall": 0.7100493406091707,
+      "macro_f1": 0.7089520243608002,
+      "miou": 0.5835245191301304,
+      "kappa": 0.8167412654357151,
+      "weighted_precision": 0.8740983100406863,
+      "weighted_recall": 0.8608987476013922,
+      "weighted_f1": 0.8622834989293255,
+      "micro_f1": 0.8608987476013922,
+      "n_pixels": 361147.0,
+      "n_classes_present": 15.0
+    },
+    "single_pass": {
+      "oa": 0.8548402727975035,
+      "macro_precision": 0.7248635677641423,
+      "macro_recall": 0.7161155676241632,
+      "macro_f1": 0.7069465960089382,
+      "miou": 0.5814021948000078,
+      "kappa": 0.809438033032252,
+      "weighted_precision": 0.8714915250411548,
+      "weighted_recall": 0.8548402727975035,
+      "weighted_f1": 0.8572023300364114,
+      "micro_f1": 0.8548402727975035,
+      "n_pixels": 361147.0,
+      "n_classes_present": 15.0
+    },
+    "annotated_pixels": 361147
+  },
+  "validation_best_val_ema_tta": {
+    "oa": 0.9236235797398086,
+    "macro_precision": 0.8503936260314556,
+    "macro_recall": 0.7852646177180486,
+    "macro_f1": 0.7988841121337303,
+    "miou": 0.701175074753168,
+    "kappa": 0.9002097100814391,
+    "weighted_precision": 0.9278657100817529,
+    "weighted_recall": 0.9236235797398089,
+    "weighted_f1": 0.9205631031511655,
+    "micro_f1": 0.9236235797398086,
+    "n_pixels": 358121.0,
+    "n_classes_present": 15.0
+  },
+  "final_epoch_ema": {
+    "tta": {
+      "oa": 0.8626016552816443,
+      "macro_precision": 0.762382465362294,
+      "macro_recall": 0.7170419830300533,
+      "macro_f1": 0.7177145677552382,
+      "miou": 0.5913822579782334,
+      "kappa": 0.8185898590582604,
+      "weighted_precision": 0.8740403215795064,
+      "weighted_recall": 0.8626016552816443,
+      "weighted_f1": 0.8638660446737831,
+      "micro_f1": 0.8626016552816443,
+      "n_pixels": 361147.0,
+      "n_classes_present": 15.0
+    },
+    "single_pass": {
+      "oa": 0.8543418607935273,
+      "macro_precision": 0.736527717345677,
+      "macro_recall": 0.7198129028970238,
+      "macro_f1": 0.7116877823926783,
+      "miou": 0.5865084948281326,
+      "kappa": 0.8084536865993633,
+      "weighted_precision": 0.8696066369072739,
+      "weighted_recall": 0.8543418607935274,
+      "weighted_f1": 0.8566244958366818,
+      "micro_f1": 0.8543418607935273,
+      "n_pixels": 361147.0,
+      "n_classes_present": 15.0
+    },
+    "annotated_pixels": 361147
+  }
+}

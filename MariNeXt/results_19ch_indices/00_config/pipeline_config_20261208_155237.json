@@ -1,0 +1,182 @@
+{
+  "command": "run_pipeline.py --mados C:/PROJECT/marine_pollution_detection/MADOS --cache C:/PROJECT/cache_19ch --out ../../results_19ch_indices --stages all --runs 1 2 3 4 5 --baseline_dir ../../Test_Evaluation/five_runs",
+  "arguments": {
+    "mados": "C:/PROJECT/marine_pollution_detection/MADOS",
+    "cache": "C:/PROJECT/cache_19ch",
+    "out": "../../results_19ch_indices",
+    "stages": [
+      "all"
+    ],
+    "runs": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "feature_set": "bands11_indices8",
+    "epochs": 80,
+    "batch": 5,
+    "lr": 0.0002,
+    "snapshot_epochs": [
+      45
+    ],
+    "num_workers": 2,
+    "amp": false,
+    "baseline_dir": "../../Test_Evaluation/five_runs",
+    "keep_resume": false,
+    "max_patches": 0
+  },
+  "feature_set": "bands11_indices8",
+  "features": [
+    "B1",
+    "B2",
+    "B3",
+    "B4",
+    "B5",
+    "B6",
+    "B7",
+    "B8",
+    "B8A",
+    "B11",
+    "B12",
+    "NDVI",
+    "FAI",
+    "FDI",
+    "SI",
+    "NDWI",
+    "NRD",
+    "NDMI",
+    "BSI"
+  ],
+  "index_definitions": {
+    "NDVI": [
+      "Normalized Difference Vegetation Index",
+      "(B8 - B4) / (B8 + B4)",
+      "Tucker (1979)"
+    ],
+    "FAI": [
+      "Floating Algae Index",
+      "B8 - [B4 + (B11 - B4) * (833 - 665) / (1610 - 665)]",
+      "Hu (2009)"
+    ],
+    "FDI": [
+      "Floating Debris Index",
+      "B8 - [B6 + (B11 - B6) * (833 - 665) / (1610 - 665) * 10]",
+      "Biermann et al. (2020)"
+    ],
+    "SI": [
+      "Shadow Index",
+      "((1 - B2) * (1 - B3) * (1 - B4)) ^ (1/3)",
+      "Rikimaru et al. (2002)"
+    ],
+    "NDWI": [
+      "Normalized Difference Water Index",
+      "(B3 - B8) / (B3 + B8)",
+      "McFeeters (1996)"
+    ],
+    "NRD": [
+      "Normalized Difference Red-Edge (NDRE)",
+      "(B8 - B5) / (B8 + B5)",
+      "Barnes et al. (2000)"
+    ],
+    "NDMI": [
+      "Normalized Difference Moisture Index",
+      "(B8 - B11) / (B8 + B11)",
+      "Gao (1996)"
+    ],
+    "BSI": [
+      "Bare Soil Index",
+      "((B11 + B4) - (B8 + B2)) / ((B11 + B4) + (B8 + B2))",
+      "Rikimaru et al. (2002)"
+    ]
+  },
+  "bands": [
+    "B1",
+    "B2",
+    "B3",
+    "B4",
+    "B5",
+    "B6",
+    "B7",
+    "B8",
+    "B8A",
+    "B11",
+    "B12"
+  ],
+  "wavelengths_nm": [
+    442,
+    492,
+    559,
+    665,
+    704,
+    739,
+    780,
+    833,
+    864,
+    1610,
+    2186
+  ],
+  "classes": [
+    "Marine Debris",
+    "Dense Sargassum",
+    "Sparse Floating Algae",
+    "Natural Organic Material",
+    "Ship",
+    "Oil Spill",
+    "Marine Water",
+    "Sediment-Laden Water",
+    "Foam",
+    "Turbid Water",
+    "Shallow Water",
+    "Waves & Wakes",
+    "Oil Platform",
+    "Jellyfish",
+    "Sea snot"
+  ],
+  "training": {
+    "epochs": 80,
+    "batch": 5,
+    "lr": 0.0002,
+    "weight_decay": 0.0,
+    "lr_steps": [
+      45,
+      65
+    ],
+    "lr_gamma": 0.1,
+    "weight_param": 1.03,
+    "label_smoothing": 0.0,
+    "vscp": true,
+    "ema": true,
+    "ema_decay": 0.999,
+    "clip_grad": null,
+    "eval_every": 1,
+    "selection_metric": "macro_f1",
+    "snapshot_epochs": [
+      45
+    ]
+  },
+  "run_seeds": {
+    "1": 0,
+    "2": 1,
+    "3": 2,
+    "4": 3,
+    "5": 4
+  },
+  "python": "3.13.18",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "torch": "2.11.0+cu128",
+  "cuda": "12.8",
+  "gpu": "NVIDIA GeForce RTX 2050",
+  "code_sha256_16": {
+    "config.py": "76e75f7317268419",
+    "data_prep.py": "d70dd5c7c4aaf03f",
+    "engine.py": "69f1adc8da96824f",
+    "metrics.py": "b95be574cf36f579",
+    "model.py": "baf034d06f7f29d1",
+    "run_pipeline.py": "057d9442eb7ab2a8",
+    "selftest.py": "db58ec0106b3d6bb",
+    "spectral_indices.py": "7832a74faa0460a2",
+    "visualize.py": "6e4144c33a4bae21"
+  }
+}

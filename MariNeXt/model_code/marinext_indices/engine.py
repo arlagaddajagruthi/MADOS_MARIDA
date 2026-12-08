@@ -50,9 +50,10 @@ def rng_state():
 
 
 def set_rng_state(st):
-    torch.set_rng_state(st['torch']); np.random.set_state(st['numpy']); random.setstate(st['python'])
+    # RNG states must be CPU ByteTensors; torch.load(map_location=cuda) may have moved them.
+    torch.set_rng_state(st['torch'].cpu()); np.random.set_state(st['numpy']); random.setstate(st['python'])
     if 'cuda' in st and torch.cuda.is_available():
-        torch.cuda.set_rng_state_all(st['cuda'])
+        torch.cuda.set_rng_state_all([s.cpu() for s in st['cuda']])
 
 
 # ---------------------------------------------------------------- data
@@ -187,7 +188,7 @@ def train_run(run_dir, feature_paths, in_chans, seed, hp, device, log, num_worke
         model.load_state_dict(ck['model']); opt.load_state_dict(ck['optimizer']); sched.load_state_dict(ck['scheduler'])
         if ema is not None:
             ema.ema.load_state_dict(ck['ema'])
-        scaler.load_state_dict(ck['scaler']); g.set_state(ck['loader_generator']); set_rng_state(ck['rng'])
+        scaler.load_state_dict(ck['scaler']); g.set_state(ck['loader_generator'].cpu()); set_rng_state(ck['rng'])
         hist, cls_rows, best = ck['history'], ck['classwise_history'], ck['best']
         start = ck['epoch'] + 1
         log(f'resumed from epoch {ck["epoch"]} (best so far: epoch {best["epoch"]}, {best["score"]:.4f})')
