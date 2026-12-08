@@ -1,0 +1,49 @@
+{
+  "dataset": "MADOS",
+  "stages": {
+    "extract": {
+      "seconds": 1526.7,
+      "calls": 13,
+      "done": true,
+      "start": "2026-12-08T13:24:26",
+      "end": "2026-12-08T13:57:10"
+    },
+    "mapping": {
+      "seconds": 6.8,
+      "calls": 2,
+      "done": true,
+      "start": "2026-12-08T13:53:48",
+      "end": "2026-12-08T13:57:18"
+    },
+    "train": {
+      "seconds": 579.0,
+      "calls": 6,
+      "done": true,
+      "start": "2026-12-08T13:57:20",
+      "end": "2026-12-08T14:59:42"
+    },
+    "topk": {
+      "seconds": 961.1,
+      "calls": 2,
+      "done": true,
+      "start": "2026-12-08T14:59:42",
+      "end": "2026-12-08T15:23:32",
+      "note": "Top-5 forest fitted on the user computer (184.6 s, from rf_consolidated_top5.joblib.json; that call was cut off before timing.json was updated) + 53.5 s recorded there; the device shell then stopped responding, so Top-5 evaluation and Top-10/15/20 (fit + evaluation) ran in Claude's cloud workspace (2 CPUs, 723 s, logs/04_top_k_analysis_cloud.log) on the same feature table and code; results copied back.",
+      "where": "Top-5 fit on user computer (4-CPU VM); Top-5 eval + Top-10/15/20 in Claude cloud workspace (2 CPUs)"
+    },
+    "maps": {
+      "seconds": 1754.6,
+      "calls": 14,
+      "done": true,
+      "start": "2026-12-08T15:22:53",
+      "end": "2026-12-08T15:57:15"
+    }
+  },
+  "machine": {
+    "cpus": 4,
+    "platform": "Linux-6.8.0-149-generic-x86_64-with-glibc2.35",
+    "python": "3.10.12"
+  },
+  "total_seconds": 4828.2,
+  "note": "Seconds are the compute time recorded inside each resumable call. About 6 further calls (~15 min) were cut off by the remote shell time limit or connection drops before they could record their time (2 in extraction, 2 in training, 2 in Top-K); the work they finished was kept through checkpoints, the rest was redone."
+}

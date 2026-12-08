@@ -1,0 +1,7 @@
+,1 Marine Debris,2 Oil Spill,3 Algae,4 Water,5 Sediment-Laden Water,6 Non-Pollutants
+1 Marine Debris,983,8,4,68,0,99
+2 Oil Spill,2,29133,1,13150,0,170
+3 Algae,86,41,1534,47,0,86
+4 Water,23,37303,4,138106,24,296
+5 Sediment-Laden Water,0,0,0,106,124865,594
+6 Non-Pollutants,184,1476,1,651,0,9076

@@ -1,0 +1,32 @@
+{
+  "dataset": "MADOS",
+  "mapping_errors": [],
+  "per_split": {
+    "train": {
+      "labelled_pixels": 761717,
+      "ignored_pixels (mapped to 0)": 0,
+      "unlabelled_pixels (class 0 in _cl)": 81721483,
+      "pixels_used": 761717,
+      "original_classes_absent": [],
+      "consolidated_classes_absent": []
+    },
+    "val": {
+      "labelled_pixels": 358121,
+      "ignored_pixels (mapped to 0)": 0,
+      "unlabelled_pixels (class 0 in _cl)": 36621079,
+      "pixels_used": 358121,
+      "original_classes_absent": [],
+      "consolidated_classes_absent": []
+    },
+    "test": {
+      "labelled_pixels": 361147,
+      "ignored_pixels (mapped to 0)": 0,
+      "unlabelled_pixels (class 0 in _cl)": 41571653,
+      "pixels_used": 361147,
+      "original_classes_absent": [],
+      "consolidated_classes_absent": []
+    }
+  },
+  "every_original_class_mapped": true,
+  "counts_preserved": true
+}

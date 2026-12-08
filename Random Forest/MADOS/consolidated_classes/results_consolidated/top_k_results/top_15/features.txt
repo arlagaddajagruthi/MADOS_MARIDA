@@ -1,0 +1,15 @@
+NRD
+NDVI
+FAI
+FDI
+nm665
+nm440
+NDWI
+CON
+BSI
+nm490
+nm1600
+nm2200
+NDMI
+SI
+nm560

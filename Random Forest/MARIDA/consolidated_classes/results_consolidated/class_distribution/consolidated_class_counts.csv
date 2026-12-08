@@ -1,0 +1,7 @@
+consolidated_id,consolidated_name,original_classes,train,train_%_of_used,val,val_%_of_used,test,test_%_of_used,total
+0,Ignored,Clouds,65295,,19262,,32843,,117400
+1,Marine Debris,Marine Debris,1943,0.534,1075,0.555,381,0.235,3399
+2,Algae,"Dense Sargassum, Sparse Sargassum",1961,0.539,1552,0.801,1641,1.013,5154
+3,Water,"Marine Water, Foam, Turbid Water, Shallow Water, Waves, Cloud Shadows, Wakes, Mixed Water",201866,55.44,64216,33.128,65738,40.574,331820
+4,Sediment-Laden Water,Sediment-Laden Water,154335,42.386,125565,64.778,93037,57.423,372937
+5,Non-Pollutants,"Natural Organic Material, Ship",4012,1.102,1432,0.739,1223,0.755,6667

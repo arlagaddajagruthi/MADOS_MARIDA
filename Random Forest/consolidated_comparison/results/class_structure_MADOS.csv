@@ -1,0 +1,8 @@
+consolidated_id,consolidated_name,original_classes,train,val,test,total
+0,Ignored,,0,0,0,0
+1,Marine Debris,Marine Debris,2561,1162,973,4696
+2,Oil Spill,Oil Spill,140584,42456,51528,234568
+3,Algae,"Dense Sargassum, Sparse Floating Algae",4397,1794,3089,9280
+4,Water,"Marine Water, Foam, Turbid Water, Shallow Water, Waves & Wakes",434281,175756,201153,811190
+5,Sediment-Laden Water,Sediment-Laden Water,157242,125565,93254,376061
+6,Non-Pollutants,"Natural Organic Material, Ship, Oil Platform, Jellyfish, Sea snot",22652,11388,11150,45190

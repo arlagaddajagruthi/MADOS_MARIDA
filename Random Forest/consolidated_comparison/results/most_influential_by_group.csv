@@ -1,0 +1,7 @@
+dataset,group,top3_by_MDI,top3_by_permutation,group_total_MDI
+MARIDA,Spectral band,"nm665 (0.049), nm1600 (0.039), nm842 (0.037)","nm1600, nm865, nm665",0.2887
+MARIDA,Spectral index,"NRD (0.113), NDVI (0.096), FDI (0.087)","BSI, NDVI, NDWI",0.5651
+MARIDA,GLCM texture,"CON (0.066), DIS (0.039), HOMO (0.018)","CON, COR, DIS",0.1462
+MADOS,Spectral band,"nm665 (0.054), nm440 (0.053), nm490 (0.039)","nm1600, nm2200, nm560",0.3581
+MADOS,Spectral index,"NRD (0.093), NDVI (0.092), FAI (0.082)","NDVI, BSI, FDI",0.4977
+MADOS,GLCM texture,"CON (0.049), COR (0.026), DIS (0.022)","CON, COR, DIS",0.1442

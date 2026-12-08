@@ -1,0 +1,10 @@
+{
+  "features": [
+    "NRD",
+    "NDVI",
+    "FDI",
+    "BSI",
+    "CON"
+  ],
+  "train_seconds": 37.7
+}

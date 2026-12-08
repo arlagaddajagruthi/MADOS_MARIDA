@@ -1,0 +1,32 @@
+{
+  "dataset": "MARIDA",
+  "mapping_errors": [],
+  "per_split": {
+    "train": {
+      "labelled_pixels": 429412,
+      "ignored_pixels (mapped to 0)": 65295,
+      "unlabelled_pixels (class 0 in _cl)": 45052572,
+      "pixels_used": 364117,
+      "original_classes_absent": [],
+      "consolidated_classes_absent": []
+    },
+    "val": {
+      "labelled_pixels": 213102,
+      "ignored_pixels (mapped to 0)": 19262,
+      "unlabelled_pixels (class 0 in _cl)": 21282706,
+      "pixels_used": 193840,
+      "original_classes_absent": [],
+      "consolidated_classes_absent": []
+    },
+    "test": {
+      "labelled_pixels": 194863,
+      "ignored_pixels (mapped to 0)": 32843,
+      "unlabelled_pixels (class 0 in _cl)": 23332561,
+      "pixels_used": 162020,
+      "original_classes_absent": [],
+      "consolidated_classes_absent": []
+    }
+  },
+  "every_original_class_mapped": true,
+  "counts_preserved": true
+}

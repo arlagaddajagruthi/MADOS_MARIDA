@@ -1,0 +1,5 @@
+NRD
+NDVI
+FAI
+FDI
+nm665

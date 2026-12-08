@@ -1,0 +1,16 @@
+original_id,original_name,consolidated_id,consolidated_name,train,val,test,total
+1,Marine Debris,1,Marine Debris,2561,1162,973,4696
+2,Dense Sargassum,3,Algae,1838,1167,1303,4308
+3,Sparse Floating Algae,3,Algae,2559,627,1786,4972
+4,Natural Organic Material,6,Non-Pollutants,1081,95,278,1454
+5,Ship,6,Non-Pollutants,5908,3740,3574,13222
+6,Oil Spill,2,Oil Spill,140584,42456,51528,234568
+7,Marine Water,4,Water,264773,92294,139465,496532
+8,Sediment-Laden Water,5,Sediment-Laden Water,157242,125565,93254,376061
+9,Foam,4,Water,469,369,387,1225
+10,Turbid Water,4,Water,89062,39076,42168,170306
+11,Shallow Water,4,Water,70002,40019,12732,122753
+12,Waves & Wakes,4,Water,9975,3998,6401,20374
+13,Oil Platform,6,Non-Pollutants,6988,3923,4790,15701
+14,Jellyfish,6,Non-Pollutants,1339,928,274,2541
+15,Sea snot,6,Non-Pollutants,7336,2702,2234,12272

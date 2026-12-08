@@ -1,0 +1,41 @@
+{
+  "dataset": "MADOS",
+  "test_patches": 728,
+  "maps_written": 728,
+  "pixels_with_invalid_class_id": 0,
+  "valid_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "predicted_pixels_per_class": {
+    "Marine Debris": 23297,
+    "Oil Spill": 4590986,
+    "Algae": 98004,
+    "Water": 34733409,
+    "Sediment-Laden Water": 343872,
+    "Non-Pollutants": 2143232
+  },
+  "labelled_pixels_checked_against_test_evaluation": 361147,
+  "mismatches_with_test_evaluation": 0,
+  "preview_patches": [
+    "Scene_157_28",
+    "Scene_142_15",
+    "Scene_160_14",
+    "Scene_161_13",
+    "Scene_152_17",
+    "Scene_141_19",
+    "Scene_157_22",
+    "Scene_143_2",
+    "Scene_133_1",
+    "Scene_157_4",
+    "Scene_141_14",
+    "Scene_133_3"
+  ],
+  "map_seconds_total": 1658.8,
+  "map_seconds_per_patch_mean": 2.28,
+  "check_and_preview_seconds": 25.2
+}

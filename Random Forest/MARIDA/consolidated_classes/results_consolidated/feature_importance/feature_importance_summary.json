@@ -1,0 +1,46 @@
+{
+  "ranking_method": "MDI (impurity, train split) = primary; permutation (val, drop in macro F1) = validation",
+  "val_sample_pixels": 8059,
+  "perm_repeats": 5,
+  "val_sample_macro_f1": 0.9207958424847889,
+  "spearman_mdi_vs_permutation": 0.7899999999999999,
+  "top5_overlap_mdi_perm": 4,
+  "top10_overlap_mdi_perm": 8,
+  "top5_features_per_class_permutation": {
+    "Marine Debris": {
+      "NDVI": 0.1685,
+      "NDWI": 0.1608,
+      "FDI": 0.1331,
+      "NDMI": 0.0615,
+      "CON": 0.0205
+    },
+    "Algae": {
+      "BSI": 0.4016,
+      "NDVI": 0.2498,
+      "SI": 0.0154,
+      "nm490": 0.013,
+      "nm665": 0.0129
+    },
+    "Water": {
+      "NDWI": 0.0612,
+      "FDI": 0.0607,
+      "CON": 0.0421,
+      "nm1600": 0.0399,
+      "BSI": 0.0377
+    },
+    "Sediment-Laden Water": {
+      "CON": 0.0399,
+      "nm705": 0.003,
+      "nm665": 0.002,
+      "FDI": 0.0019,
+      "NDWI": 0.0015
+    },
+    "Non-Pollutants": {
+      "BSI": 0.2692,
+      "CON": 0.17,
+      "NDVI": 0.1179,
+      "nm1600": 0.0985,
+      "COR": 0.0685
+    }
+  }
+}

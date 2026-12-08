@@ -1,0 +1,11 @@
+dataset,stage,minutes,done,where
+MARIDA,extract,2.69,True,user computer (4-CPU VM)
+MARIDA,mapping,0.11,True,user computer (4-CPU VM)
+MARIDA,train,1.62,True,user computer (4-CPU VM)
+MARIDA,topk,3.79,True,user computer (4-CPU VM)
+MARIDA,maps,14.24,True,user computer (4-CPU VM)
+MADOS,extract,25.45,True,user computer (4-CPU VM)
+MADOS,mapping,0.11,True,user computer (4-CPU VM)
+MADOS,train,9.65,True,user computer (4-CPU VM)
+MADOS,topk,16.02,True,Top-5 fit on user computer (4-CPU VM); Top-5 eval + Top-10/15/20 in Claude cloud workspace (2 CPUs)
+MADOS,maps,29.24,True,user computer (4-CPU VM)

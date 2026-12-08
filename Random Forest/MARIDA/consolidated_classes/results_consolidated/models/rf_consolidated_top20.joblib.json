@@ -1,0 +1,25 @@
+{
+  "features": [
+    "NRD",
+    "NDVI",
+    "FDI",
+    "BSI",
+    "CON",
+    "NDWI",
+    "NDMI",
+    "nm665",
+    "FAI",
+    "nm1600",
+    "DIS",
+    "nm842",
+    "nm2200",
+    "SI",
+    "nm865",
+    "nm783",
+    "nm490",
+    "nm705",
+    "nm560",
+    "HOMO"
+  ],
+  "train_seconds": 54.8
+}

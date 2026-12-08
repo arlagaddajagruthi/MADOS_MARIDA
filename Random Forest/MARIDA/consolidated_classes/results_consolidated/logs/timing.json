@@ -1,0 +1,47 @@
+{
+  "dataset": "MARIDA",
+  "stages": {
+    "extract": {
+      "seconds": 161.5,
+      "calls": 2,
+      "done": true,
+      "start": "2026-12-08T12:52:18",
+      "end": "2026-12-08T12:59:11"
+    },
+    "mapping": {
+      "seconds": 6.5,
+      "calls": 1,
+      "done": true,
+      "start": "2026-12-08T12:59:11",
+      "end": "2026-12-08T12:59:18"
+    },
+    "train": {
+      "seconds": 97.4,
+      "calls": 2,
+      "done": true,
+      "start": "2026-12-08T12:59:18",
+      "end": "2026-12-08T13:01:01"
+    },
+    "topk": {
+      "seconds": 227.2,
+      "calls": 3,
+      "done": true,
+      "start": "2026-12-08T13:01:01",
+      "end": "2026-12-08T13:04:57"
+    },
+    "maps": {
+      "seconds": 854.3,
+      "calls": 7,
+      "done": true,
+      "start": "2026-12-08T13:04:57",
+      "end": "2026-12-08T13:19:35"
+    }
+  },
+  "machine": {
+    "cpus": 4,
+    "platform": "Linux-6.8.0-149-generic-x86_64-with-glibc2.35",
+    "python": "3.10.12"
+  },
+  "total_seconds": 1346.9,
+  "note": "Seconds are the compute time recorded inside each resumable call. 3 calls (~4 min: one stopped when the remote shell ended it, one transient file-read error, one file-permission error) ended before recording their time; their finished work was kept through checkpoints."
+}

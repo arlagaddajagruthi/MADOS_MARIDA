@@ -1,0 +1,16 @@
+original_id,original_name,consolidated_id,consolidated_name,train,val,test,total
+1,Marine Debris,1,Marine Debris,1943,1075,381,3399
+2,Dense Sargassum,2,Algae,870,1167,760,2797
+3,Sparse Sargassum,2,Algae,1091,385,881,2357
+4,Natural Organic Material,5,Non-Pollutants,723,92,49,864
+5,Ship,5,Non-Pollutants,3289,1340,1174,5803
+6,Clouds,0,Ignored,65295,19262,32843,117400
+7,Marine Water,3,Water,86877,18839,23443,129159
+8,Sediment-Laden Water,4,Sediment-Laden Water,154335,125565,93037,372937
+9,Foam,3,Water,469,369,387,1225
+10,Turbid Water,3,Water,86820,38566,32226,157612
+11,Shallow Water,3,Water,13852,1011,2506,17369
+12,Waves,3,Water,2975,987,1865,5827
+13,Cloud Shadows,3,Water,5675,2404,3649,11728
+14,Wakes,3,Water,4974,1946,1570,8490
+15,Mixed Water,3,Water,224,94,92,410
