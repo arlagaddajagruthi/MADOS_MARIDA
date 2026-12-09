@@ -1,0 +1,53 @@
+{
+  "features": [
+    "nm440",
+    "nm490",
+    "nm560",
+    "nm665",
+    "nm705",
+    "nm740",
+    "nm783",
+    "nm842",
+    "nm865",
+    "nm1600",
+    "nm2200",
+    "NDVI",
+    "FAI",
+    "FDI",
+    "SI",
+    "NDWI",
+    "NRD",
+    "NDMI",
+    "BSI",
+    "CON",
+    "DIS",
+    "HOMO",
+    "ENER",
+    "COR",
+    "ASM"
+  ],
+  "classes": {
+    "1": "Marine Debris",
+    "2": "Algae",
+    "3": "Water",
+    "4": "Sediment-Laden Water",
+    "5": "Non-Pollutants"
+  },
+  "kernel": "rbf",
+  "C": 10.0,
+  "gamma": 0.04,
+  "class_weight": "balanced",
+  "sample_weight": "1 / confidence level",
+  "n_support_vectors": 1251,
+  "fit_seconds": 0.4,
+  "train_pixels_total": 364117,
+  "train_sample": 12904,
+  "train_sample_per_class": {
+    "Marine Debris": 1943,
+    "Algae": 1961,
+    "Water": 3000,
+    "Sediment-Laden Water": 3000,
+    "Non-Pollutants": 3000
+  },
+  "val_tuning_sample": 10059
+}

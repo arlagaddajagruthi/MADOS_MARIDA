@@ -1,0 +1,45 @@
+MADOS svm (25 features, test)
+
+                      precision    recall  f1-score   support
+
+       Marine Debris     0.3289    0.8931    0.4808       973
+           Oil Spill     0.5587    0.7762    0.6497     51528
+               Algae     0.7915    0.9268    0.8539      3089
+               Water     0.9335    0.7843    0.8524    201153
+Sediment-Laden Water     0.9459    0.9993    0.9719     93254
+      Non-Pollutants     0.6259    0.8855    0.7334     11150
+
+            accuracy                         0.8433    361147
+           macro avg     0.6974    0.8775    0.7570    361147
+        weighted avg     0.8709    0.8433    0.8497    361147
+
+Per-class metrics incl. IoU:
+ class_id           class_name  precision  recall     f1    iou  support_true  predicted
+        1        Marine Debris     0.3289  0.8931 0.4808 0.3165           973       2642
+        2            Oil Spill     0.5587  0.7762 0.6497 0.4812         51528      71579
+        3                Algae     0.7915  0.9268 0.8539 0.7450          3089       3617
+        4                Water     0.9335  0.7843 0.8524 0.7428        201153     169012
+        5 Sediment-Laden Water     0.9459  0.9993 0.9719 0.9453         93254      98523
+        6       Non-Pollutants     0.6259  0.8855 0.7334 0.5790         11150      15774
+
+n_pixels              : 361147
+overall_accuracy      : 0.8433131107277646
+macro_precision       : 0.6974100924088424
+macro_recall          : 0.8775382751953879
+macro_f1              : 0.7570120348929721
+weighted_precision    : 0.870878486847623
+weighted_recall       : 0.8433131107277646
+weighted_f1           : 0.8496885397495433
+mean_iou              : 0.6349596484910767
+weighted_iou          : 0.7515790556109935
+cohen_kappa           : 0.7548563170282943
+classes_without_support: []
+
+Confusion matrix (rows = true, columns = predicted):
+                        1 Marine Debris  2 Oil Spill  3 Algae  4 Water  5 Sediment-Laden Water  6 Non-Pollutants
+1 Marine Debris                     869            0       10        2                       0                92
+2 Oil Spill                          24        39994       59    11129                       0               322
+3 Algae                              11          114     2863       79                       0                22
+4 Water                             619        31375      655   157771                    5330              5403
+5 Sediment-Laden Water                2            0        0        0                   93190                62
+6 Non-Pollutants                   1117           96       30       31                       3              9873

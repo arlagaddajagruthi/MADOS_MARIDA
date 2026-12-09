@@ -1,0 +1,7 @@
+{
+  "dataset": "MARIDA",
+  "variant": "lgbm_tuned",
+  "per_class": 3,
+  "figures": 15,
+  "seconds_last_call": 18.6
+}

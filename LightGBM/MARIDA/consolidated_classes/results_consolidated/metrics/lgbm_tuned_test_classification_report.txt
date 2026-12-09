@@ -1,0 +1,42 @@
+MARIDA lgbm_tuned (25 features, test)
+
+                      precision    recall  f1-score   support
+
+       Marine Debris     0.7156    0.8058    0.7580       381
+               Algae     0.9670    0.9817    0.9743      1641
+               Water     0.9966    0.9916    0.9941     65738
+Sediment-Laden Water     0.9978    0.9996    0.9987     93037
+      Non-Pollutants     0.7661    0.8168    0.7907      1223
+
+            accuracy                         0.9944    162020
+           macro avg     0.8886    0.9191    0.9032    162020
+        weighted avg     0.9946    0.9944    0.9945    162020
+
+Per-class metrics incl. IoU:
+ class_id           class_name  precision  recall     f1    iou  support_true  predicted
+        1        Marine Debris     0.7156  0.8058 0.7580 0.6103           381        429
+        2                Algae     0.9670  0.9817 0.9743 0.9499          1641       1666
+        3                Water     0.9966  0.9916 0.9941 0.9883         65738      65411
+        4 Sediment-Laden Water     0.9978  0.9996 0.9987 0.9974         93037      93210
+        5       Non-Pollutants     0.7661  0.8168 0.7907 0.6538          1223       1304
+
+n_pixels              : 162020
+overall_accuracy      : 0.9943834094556228
+macro_precision       : 0.8886209633893877
+macro_recall          : 0.9191261075089552
+macro_f1              : 0.9031640896338029
+weighted_precision    : 0.9945851978740035
+weighted_recall       : 0.9943834094556228
+weighted_f1           : 0.9944683171566577
+mean_iou              : 0.8399527523399115
+weighted_iou          : 0.9897482439528803
+cohen_kappa           : 0.988892725258812
+classes_without_support: []
+
+Confusion matrix (rows = true, columns = predicted):
+                        1 Marine Debris  2 Algae  3 Water  4 Sediment-Laden Water  5 Non-Pollutants
+1 Marine Debris                     307        3       58                      10                 3
+2 Algae                               6     1611       19                       1                 4
+3 Water                              65       39    65189                     160               285
+4 Sediment-Laden Water                0        0       20                   93004                13
+5 Non-Pollutants                     51       13      125                      35               999

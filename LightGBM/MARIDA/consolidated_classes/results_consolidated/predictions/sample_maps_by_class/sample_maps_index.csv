@@ -1,0 +1,16 @@
+class,patch,class_pixels,rf_labelled_correct_pct,lgbm_labelled_correct_pct,rf_class_correct_pct,lgbm_class_correct_pct,figure
+Marine Debris,22-12-20_18QYF_0,28,100.0,100.0,100.0,100.0,sample_maps_by_class/Marine_Debris/22-12-20_18QYF_0.png
+Marine Debris,17-7-16_51PTS_0,26,91.67,79.17,100.0,76.92,sample_maps_by_class/Marine_Debris/17-7-16_51PTS_0.png
+Marine Debris,27-1-19_16PCC_28,20,97.75,93.26,95.0,70.0,sample_maps_by_class/Marine_Debris/27-1-19_16PCC_28.png
+Algae,30-8-18_16PCC_23,237,100.0,100.0,100.0,100.0,sample_maps_by_class/Algae/30-8-18_16PCC_23.png
+Algae,27-1-19_16QED_12,169,100.0,100.0,100.0,100.0,sample_maps_by_class/Algae/27-1-19_16QED_12.png
+Algae,27-1-19_16QED_0,164,100.0,100.0,100.0,100.0,sample_maps_by_class/Algae/27-1-19_16QED_0.png
+Water,16-2-18_16PEC_19,15733,100.0,100.0,100.0,100.0,sample_maps_by_class/Water/16-2-18_16PEC_19.png
+Water,19-9-18_16PDC_16,5281,87.28,99.81,87.28,99.81,sample_maps_by_class/Water/19-9-18_16PDC_16.png
+Water,16-2-18_16PEC_6,2570,100.0,100.0,100.0,100.0,sample_maps_by_class/Water/16-2-18_16PEC_6.png
+Sediment-Laden Water,14-9-18_16PCC_18,21776,99.79,99.94,99.79,99.94,sample_maps_by_class/Sediment-Laden_Water/14-9-18_16PCC_18.png
+Sediment-Laden Water,14-9-18_16PCC_9,17216,100.0,100.0,100.0,100.0,sample_maps_by_class/Sediment-Laden_Water/14-9-18_16PCC_9.png
+Sediment-Laden Water,14-9-18_16PCC_17,15620,100.0,100.0,100.0,100.0,sample_maps_by_class/Sediment-Laden_Water/14-9-18_16PCC_17.png
+Non-Pollutants,14-9-18_16PCC_39,165,99.12,99.3,98.18,98.79,sample_maps_by_class/Non-Pollutants/14-9-18_16PCC_39.png
+Non-Pollutants,30-8-18_16PCC_9,84,100.0,100.0,100.0,100.0,sample_maps_by_class/Non-Pollutants/30-8-18_16PCC_9.png
+Non-Pollutants,30-8-18_16PCC_10,80,99.16,100.0,97.5,100.0,sample_maps_by_class/Non-Pollutants/30-8-18_16PCC_10.png

@@ -1,0 +1,16 @@
+{
+  "dataset": "MARIDA",
+  "machine": {
+    "cpus": 2,
+    "platform": "Linux-6.18.44-fc-v1422-x86_64-with-glibc2.39"
+  },
+  "where": "Claude cloud workspace (2 CPUs)",
+  "stages": {
+    "load": 1.0,
+    "train_full": 41.7,
+    "evaluate_and_tune": 14.1,
+    "feature_importance": 3.2,
+    "top_k": 49.9,
+    "total_train_eval": 110.0
+  }
+}

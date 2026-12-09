@@ -1,0 +1,7 @@
+{
+  "dataset": "MARIDA",
+  "svm_variant": "svm_tuned",
+  "per_class": 3,
+  "figures": 15,
+  "seconds_last_call": 100.5
+}

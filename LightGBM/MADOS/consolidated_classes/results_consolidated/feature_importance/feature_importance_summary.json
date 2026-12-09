@@ -1,0 +1,68 @@
+{
+  "ranking_method": "LightGBM gain (train) = primary; permutation on val = validation",
+  "spearman_gain_vs_permutation": 0.5623076923076923,
+  "spearman_gain_vs_rf_mdi_rank": 0.8623076923076922,
+  "top5_gain": [
+    "NDVI",
+    "NRD",
+    "FDI",
+    "CON",
+    "FAI"
+  ],
+  "top10_gain": [
+    "NDVI",
+    "NRD",
+    "FDI",
+    "CON",
+    "FAI",
+    "nm440",
+    "NDMI",
+    "SI",
+    "NDWI",
+    "nm490"
+  ],
+  "top5_per_class_permutation": {
+    "Marine Debris": {
+      "NDWI": 0.159,
+      "nm2200": 0.1542,
+      "NDMI": 0.1075,
+      "NDVI": 0.089,
+      "FDI": 0.0755
+    },
+    "Oil Spill": {
+      "CON": 0.1088,
+      "nm560": 0.1039,
+      "NDMI": 0.0778,
+      "COR": 0.0695,
+      "nm2200": 0.0643
+    },
+    "Algae": {
+      "BSI": 0.2945,
+      "NDVI": 0.044,
+      "NRD": 0.035,
+      "nm490": 0.0321,
+      "nm1600": 0.0232
+    },
+    "Water": {
+      "nm560": 0.0672,
+      "NDWI": 0.065,
+      "FDI": 0.0633,
+      "NDMI": 0.0416,
+      "nm1600": 0.0284
+    },
+    "Sediment-Laden Water": {
+      "CON": 0.1148,
+      "NDMI": 0.0132,
+      "NRD": 0.0068,
+      "nm705": 0.0062,
+      "nm665": 0.0046
+    },
+    "Non-Pollutants": {
+      "CON": 0.2749,
+      "BSI": 0.1714,
+      "NDWI": 0.0681,
+      "COR": 0.0637,
+      "nm440": 0.0313
+    }
+  }
+}

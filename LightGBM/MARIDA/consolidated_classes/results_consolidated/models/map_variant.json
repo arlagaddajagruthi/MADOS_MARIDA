@@ -1,0 +1,4 @@
+{
+  "map_variant": "lgbm_tuned",
+  "chosen_by": "validation macro F1"
+}

@@ -1,0 +1,16 @@
+{
+  "dataset": "MADOS",
+  "machine": {
+    "cpus": 2,
+    "platform": "Linux-6.18.44-fc-v1422-x86_64-with-glibc2.39"
+  },
+  "where": "Claude cloud workspace (2 CPUs)",
+  "stages": {
+    "load": 3.5,
+    "train_full": 176.5,
+    "evaluate_and_tune": 243.5,
+    "feature_importance": 181.2,
+    "top_k": 523.1,
+    "total_train_eval": 1127.9
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "dataset": "MADOS",
+  "svm_variant": "svm_tuned",
+  "per_class": 3,
+  "figures": 18,
+  "seconds_last_call": 0.0
+}

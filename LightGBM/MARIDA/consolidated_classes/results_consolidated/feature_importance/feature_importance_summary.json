@@ -1,0 +1,61 @@
+{
+  "ranking_method": "LightGBM gain (train) = primary; permutation on val = validation",
+  "spearman_gain_vs_permutation": 0.6892307692307692,
+  "spearman_gain_vs_rf_mdi_rank": 0.7861538461538461,
+  "top5_gain": [
+    "FDI",
+    "nm665",
+    "CON",
+    "NDVI",
+    "nm560"
+  ],
+  "top10_gain": [
+    "FDI",
+    "nm665",
+    "CON",
+    "NDVI",
+    "nm560",
+    "nm842",
+    "NRD",
+    "NDWI",
+    "BSI",
+    "DIS"
+  ],
+  "top5_per_class_permutation": {
+    "Marine Debris": {
+      "NDWI": 0.2604,
+      "NDVI": 0.2542,
+      "FDI": 0.1297,
+      "NDMI": 0.1162,
+      "nm665": 0.0504
+    },
+    "Algae": {
+      "NDVI": 0.5959,
+      "BSI": 0.3503,
+      "NRD": 0.1268,
+      "NDWI": 0.0866,
+      "nm490": 0.0273
+    },
+    "Water": {
+      "NDVI": 0.2006,
+      "NDWI": 0.122,
+      "FDI": 0.05,
+      "NDMI": 0.0407,
+      "BSI": 0.0396
+    },
+    "Sediment-Laden Water": {
+      "CON": 0.1378,
+      "NRD": 0.0828,
+      "nm665": 0.039,
+      "NDMI": 0.0191,
+      "BSI": 0.0111
+    },
+    "Non-Pollutants": {
+      "CON": 0.3417,
+      "BSI": 0.184,
+      "NDWI": 0.0535,
+      "NDMI": 0.0383,
+      "nm1600": 0.0362
+    }
+  }
+}

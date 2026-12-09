@@ -1,0 +1,14 @@
+{
+  "balanced": {
+    "best_iteration": 128,
+    "val_macro_f1": 0.869145615477939,
+    "fit_seconds": 28.8
+  },
+  "sqrt": {
+    "best_iteration": 15,
+    "val_macro_f1": 0.9145456176060293,
+    "fit_seconds": 12.8
+  },
+  "chosen": "sqrt",
+  "chosen_by": "validation macro F1"
+}
