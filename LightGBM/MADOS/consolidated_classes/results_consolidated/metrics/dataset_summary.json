@@ -1,0 +1,14 @@
+{
+  "train": {
+    "pixels_used": 761717,
+    "ignored_pixels_excluded": 0
+  },
+  "val": {
+    "pixels_used": 358121,
+    "ignored_pixels_excluded": 0
+  },
+  "test": {
+    "pixels_used": 361147,
+    "ignored_pixels_excluded": 0
+  }
+}

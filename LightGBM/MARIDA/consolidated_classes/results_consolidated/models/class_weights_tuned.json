@@ -1,0 +1,12 @@
+{
+  "class_weights": {
+    "Marine Debris": 0.8672488792828036,
+    "Algae": 0.8672488792828036,
+    "Water": 0.8672488792828036,
+    "Sediment-Laden Water": 1.0546108801097742,
+    "Non-Pollutants": 0.8672488792828036
+  },
+  "val_macro_f1_before": 0.9145456176060293,
+  "val_macro_f1_after": 0.9180831642746584,
+  "tuned_on": "validation split only"
+}

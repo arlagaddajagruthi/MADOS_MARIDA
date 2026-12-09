@@ -1,0 +1,19 @@
+class,patch,class_pixels,rf_labelled_correct_pct,lgbm_labelled_correct_pct,rf_class_correct_pct,lgbm_class_correct_pct,figure
+Marine Debris,Scene_161_8,164,35.8,37.5,31.1,32.93,sample_maps_by_class/Marine_Debris/Scene_161_8.png
+Marine Debris,Scene_167_12,59,82.61,89.86,79.66,88.14,sample_maps_by_class/Marine_Debris/Scene_167_12.png
+Marine Debris,Scene_167_8,50,94.83,94.83,94.0,94.0,sample_maps_by_class/Marine_Debris/Scene_167_8.png
+Oil Spill,Scene_156_8,3931,96.36,98.52,96.36,98.52,sample_maps_by_class/Oil_Spill/Scene_156_8.png
+Oil Spill,Scene_145_17,3893,57.87,55.48,57.87,55.48,sample_maps_by_class/Oil_Spill/Scene_145_17.png
+Oil Spill,Scene_155_6,3845,25.15,19.48,25.15,19.48,sample_maps_by_class/Oil_Spill/Scene_155_6.png
+Algae,Scene_152_27,401,4.49,22.19,4.49,22.19,sample_maps_by_class/Algae/Scene_152_27.png
+Algae,Scene_142_5,304,100.0,100.0,100.0,100.0,sample_maps_by_class/Algae/Scene_142_5.png
+Algae,Scene_141_22,300,99.34,100.0,99.33,100.0,sample_maps_by_class/Algae/Scene_141_22.png
+Water,Scene_153_13,16664,89.76,95.47,89.76,95.47,sample_maps_by_class/Water/Scene_153_13.png
+Water,Scene_165_2,13103,100.0,100.0,100.0,100.0,sample_maps_by_class/Water/Scene_165_2.png
+Water,Scene_156_16,9624,0.02,0.01,0.02,0.01,sample_maps_by_class/Water/Scene_156_16.png
+Sediment-Laden Water,Scene_135_13,44144,100.0,100.0,100.0,100.0,sample_maps_by_class/Sediment-Laden_Water/Scene_135_13.png
+Sediment-Laden Water,Scene_169_13,17407,99.99,100.0,99.99,100.0,sample_maps_by_class/Sediment-Laden_Water/Scene_169_13.png
+Sediment-Laden Water,Scene_135_6,16337,100.0,100.0,100.0,100.0,sample_maps_by_class/Sediment-Laden_Water/Scene_135_6.png
+Non-Pollutants,Scene_150_2,612,50.53,25.72,46.9,20.26,sample_maps_by_class/Non-Pollutants/Scene_150_2.png
+Non-Pollutants,Scene_150_10,337,86.56,95.94,93.18,90.8,sample_maps_by_class/Non-Pollutants/Scene_150_10.png
+Non-Pollutants,Scene_158_2,324,99.07,99.38,99.07,99.38,sample_maps_by_class/Non-Pollutants/Scene_158_2.png

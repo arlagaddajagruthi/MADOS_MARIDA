@@ -1,0 +1,33 @@
+{
+  "dataset": "MARIDA",
+  "model": "LightGBM, 25 features",
+  "variant": "lgbm_tuned",
+  "test_patches": 359,
+  "maps_written": 359,
+  "pixels_with_invalid_class_id": 0,
+  "predicted_pixels_per_class": {
+    "Marine Debris": 15020,
+    "Algae": 126225,
+    "Water": 21354795,
+    "Sediment-Laden Water": 671025,
+    "Non-Pollutants": 1360359
+  },
+  "labelled_pixels_checked_against_test_evaluation": 162020,
+  "mismatches_with_test_evaluation": 0,
+  "preview_patches": [
+    "3-11-16_16PDC_27",
+    "4-3-18_50LLR_7",
+    "14-11-18_48PZC_7",
+    "17-7-16_51PTS_0",
+    "3-11-16_16PDC_4",
+    "30-8-18_16PCC_21",
+    "30-8-18_16PCC_15",
+    "17-7-16_51PTS_1",
+    "28-9-20_16PCC_4",
+    "3-11-16_16PDC_2",
+    "28-9-20_16PCC_8",
+    "28-9-20_16PCC_9"
+  ],
+  "map_seconds_total": 996.8,
+  "map_seconds_per_patch_mean": 2.78
+}

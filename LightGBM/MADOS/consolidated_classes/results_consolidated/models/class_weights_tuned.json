@@ -1,0 +1,13 @@
+{
+  "class_weights": {
+    "Marine Debris": 0.2,
+    "Oil Spill": 0.6467270065773574,
+    "Algae": 0.8672488792828036,
+    "Water": 1.5595138926336356,
+    "Sediment-Laden Water": 10.0,
+    "Non-Pollutants": 0.5318295896944989
+  },
+  "val_macro_f1_before": 0.8456754364548323,
+  "val_macro_f1_after": 0.8602304832248132,
+  "tuned_on": "validation split only"
+}
