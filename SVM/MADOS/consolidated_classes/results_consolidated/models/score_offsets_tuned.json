@@ -1,0 +1,13 @@
+{
+  "score_offsets": {
+    "Marine Debris": -1.9,
+    "Oil Spill": 0.10000000000000009,
+    "Algae": -1.8,
+    "Water": 0.10000000000000009,
+    "Sediment-Laden Water": 0.40000000000000036,
+    "Non-Pollutants": -0.8999999999999999
+  },
+  "val_macro_f1_before": 0.8431944886629216,
+  "val_macro_f1_after": 0.8839694330946172,
+  "tuned_on": "validation split only"
+}

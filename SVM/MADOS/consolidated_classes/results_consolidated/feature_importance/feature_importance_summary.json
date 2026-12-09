@@ -1,0 +1,70 @@
+{
+  "ranking_method": "permutation importance on a class-stratified validation sample (drop in macro F1)",
+  "val_sample_pixels": 10956,
+  "repeats": 3,
+  "spearman_vs_rf_mdi": -0.012307692307692308,
+  "spearman_vs_rf_permutation": 0.1776923076923077,
+  "top5": [
+    "nm2200",
+    "nm865",
+    "NDWI",
+    "nm740",
+    "nm560"
+  ],
+  "top10": [
+    "nm2200",
+    "nm865",
+    "NDWI",
+    "nm740",
+    "nm560",
+    "NDVI",
+    "CON",
+    "nm705",
+    "NDMI",
+    "nm1600"
+  ],
+  "top5_per_class": {
+    "Marine Debris": {
+      "nm2200": 0.335,
+      "NDMI": 0.2785,
+      "NDWI": 0.2757,
+      "nm740": 0.2588,
+      "nm705": 0.2584
+    },
+    "Oil Spill": {
+      "nm2200": 0.254,
+      "nm865": 0.2365,
+      "nm560": 0.2152,
+      "CON": 0.1964,
+      "HOMO": 0.1811
+    },
+    "Algae": {
+      "nm740": 0.3024,
+      "BSI": 0.2635,
+      "NDVI": 0.2452,
+      "NDWI": 0.1571,
+      "nm783": 0.1262
+    },
+    "Water": {
+      "NDWI": 0.224,
+      "nm865": 0.2081,
+      "nm705": 0.2018,
+      "nm2200": 0.1849,
+      "HOMO": 0.1757
+    },
+    "Sediment-Laden Water": {
+      "nm2200": 0.0426,
+      "nm1600": 0.0398,
+      "FAI": 0.0373,
+      "CON": 0.0365,
+      "DIS": 0.0298
+    },
+    "Non-Pollutants": {
+      "nm865": 0.3009,
+      "CON": 0.2705,
+      "nm2200": 0.1994,
+      "NDVI": 0.1902,
+      "BSI": 0.181
+    }
+  }
+}

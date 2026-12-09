@@ -1,0 +1,19 @@
+class,patch,class_pixels,rf_labelled_correct_pct,rf_class_correct_pct,lgbm_labelled_correct_pct,lgbm_class_correct_pct,svm_labelled_correct_pct,svm_class_correct_pct,figure
+Marine Debris,Scene_161_8,164,35.8,31.1,37.5,32.93,33.52,28.66,sample_maps_by_class/Marine_Debris/Scene_161_8.png
+Marine Debris,Scene_167_12,59,82.61,79.66,89.86,88.14,91.3,89.83,sample_maps_by_class/Marine_Debris/Scene_167_12.png
+Marine Debris,Scene_167_8,50,94.83,94.0,94.83,94.0,100.0,100.0,sample_maps_by_class/Marine_Debris/Scene_167_8.png
+Oil Spill,Scene_156_8,3931,96.36,96.36,98.52,98.52,100.0,100.0,sample_maps_by_class/Oil_Spill/Scene_156_8.png
+Oil Spill,Scene_145_17,3893,57.87,57.87,55.48,55.48,54.51,54.51,sample_maps_by_class/Oil_Spill/Scene_145_17.png
+Oil Spill,Scene_155_6,3845,25.15,25.15,19.48,19.48,14.88,14.88,sample_maps_by_class/Oil_Spill/Scene_155_6.png
+Algae,Scene_152_27,401,4.49,4.49,22.19,22.19,77.81,77.81,sample_maps_by_class/Algae/Scene_152_27.png
+Algae,Scene_142_5,304,100.0,100.0,100.0,100.0,98.58,100.0,sample_maps_by_class/Algae/Scene_142_5.png
+Algae,Scene_141_22,300,99.34,99.33,100.0,100.0,98.03,99.33,sample_maps_by_class/Algae/Scene_141_22.png
+Water,Scene_153_13,16664,89.76,89.76,95.47,95.47,100.0,100.0,sample_maps_by_class/Water/Scene_153_13.png
+Water,Scene_165_2,13103,100.0,100.0,100.0,100.0,99.99,99.99,sample_maps_by_class/Water/Scene_165_2.png
+Water,Scene_156_16,9624,0.02,0.02,0.01,0.01,0.0,0.0,sample_maps_by_class/Water/Scene_156_16.png
+Sediment-Laden Water,Scene_135_13,44144,100.0,100.0,100.0,100.0,100.0,100.0,sample_maps_by_class/Sediment-Laden_Water/Scene_135_13.png
+Sediment-Laden Water,Scene_169_13,17407,99.99,99.99,100.0,100.0,100.0,100.0,sample_maps_by_class/Sediment-Laden_Water/Scene_169_13.png
+Sediment-Laden Water,Scene_135_6,16337,100.0,100.0,100.0,100.0,100.0,100.0,sample_maps_by_class/Sediment-Laden_Water/Scene_135_6.png
+Non-Pollutants,Scene_150_2,612,50.53,46.9,25.72,20.26,30.44,25.33,sample_maps_by_class/Non-Pollutants/Scene_150_2.png
+Non-Pollutants,Scene_150_10,337,86.56,93.18,95.94,90.8,92.7,99.7,sample_maps_by_class/Non-Pollutants/Scene_150_10.png
+Non-Pollutants,Scene_158_2,324,99.07,99.07,99.38,99.38,100.0,100.0,sample_maps_by_class/Non-Pollutants/Scene_158_2.png
