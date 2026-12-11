@@ -38,6 +38,9 @@ MariNeXt/results_19ch_indices/**/test_predictions/**/*.npz
 MariNeXt/results_19ch_indices/**/intermediate_features/*.npz
 # sample patch previews: ~34 MB of PNGs redrawn on every pipeline invocation (regenerable from the cache)
 MariNeXt/results_19ch_indices/02_feature_extraction/sample_processed_patches/
+# consolidated-class (6 classes) MariNeXt output: same rules
+MariNeXt/results_consolidated_19ch/**/test_predictions/**/*.npz
+MariNeXt/results_consolidated_19ch/**/intermediate_features/*.npz
 # the .npy memory-map cache (~20 GB) must live outside the repo; this catches one created inside it
 **/cache_19ch/
 **/smoke_cache/
@@ -60,6 +63,8 @@ wandb/
 # keep the 19-channel MariNeXt training / pipeline logs (per-epoch losses and metrics)
 !MariNeXt/results_19ch_indices/logs/pipeline.log
 !MariNeXt/results_19ch_indices/run_*/logs/run_*.log
+!MariNeXt/results_consolidated_19ch/logs/pipeline.log
+!MariNeXt/results_consolidated_19ch/run_*/logs/run_*.log
 
 # ---------- Archives ----------
 *.zip
