@@ -1,0 +1,60 @@
+MariNeXt 19ch on MARIDA, 11 classes run_1 - val (8x TTA)
+
+                          precision    recall  f1-score   support
+
+           Marine Debris     0.5010    0.8930    0.6419      1075
+         Dense Sargassum     0.9949    0.8278    0.9036      1167
+        Sparse Sargassum     0.5712    0.8234    0.6745       385
+Natural Organic Material     0.0000    0.0000    0.0000        92
+                    Ship     0.7663    0.8664    0.8133      1340
+                  Clouds     0.9874    0.8472    0.9120     19262
+            Marine Water     0.7620    0.9478    0.8448     24270
+    Sediment-Laden Water     1.0000    0.9999    1.0000    125565
+                    Foam     0.9663    0.8537    0.9065       369
+            Turbid Water     0.9855    0.8900    0.9353     38566
+           Shallow Water     0.9040    0.6429    0.7514      1011
+
+                accuracy                         0.9553    213102
+               macro avg     0.7671    0.7811    0.7621    213102
+            weighted avg     0.9634    0.9553    0.9568    213102
+
+Per-class metrics incl. IoU:
+ class_id               class_name  precision  recall     f1    iou  support_true  predicted
+        1            Marine Debris     0.5010  0.8930 0.6419 0.4727          1075       1916
+        2          Dense Sargassum     0.9949  0.8278 0.9036 0.8242          1167        971
+        3         Sparse Sargassum     0.5712  0.8234 0.6745 0.5088           385        555
+        4 Natural Organic Material     0.0000  0.0000 0.0000 0.0000            92          4
+        5                     Ship     0.7663  0.8664 0.8133 0.6854          1340       1515
+        6                   Clouds     0.9874  0.8472 0.9120 0.8382         19262      16527
+        7             Marine Water     0.7620  0.9478 0.8448 0.7313         24270      30187
+        8     Sediment-Laden Water     1.0000  0.9999 1.0000 0.9999        125565     125554
+        9                     Foam     0.9663  0.8537 0.9065 0.8289           369        326
+       10             Turbid Water     0.9855  0.8900 0.9353 0.8785         38566      34828
+       11            Shallow Water     0.9040  0.6429 0.7514 0.6019          1011        719
+
+n_pixels              : 213102
+overall_accuracy      : 0.955256168407617
+macro_precision       : 0.7671447004906717
+macro_recall          : 0.7810933983233492
+macro_f1              : 0.762115370997871
+weighted_precision    : 0.9633961807062356
+weighted_recall       : 0.955256168407617
+weighted_f1           : 0.9567613280442799
+mean_iou              : 0.6699737644595946
+weighted_iou          : 0.9236164689528853
+cohen_kappa           : 0.9254251807488639
+classes_without_support: []
+
+Confusion matrix (rows = true, columns = predicted):
+                            1 Marine Debris  2 Dense Sargassum  3 Sparse Sargassum  4 Natural Organic Material  5 Ship  6 Clouds  7 Marine Water  8 Sediment-Laden Water  9 Foam  10 Turbid Water  11 Shallow Water
+1 Marine Debris                         960                  0                   4                           2      56         2              51                       0       0                0                 0
+2 Dense Sargassum                         0                966                 201                           0       0         0               0                       0       0                0                 0
+3 Sparse Sargassum                       61                  5                 317                           0       0         0               2                       0       0                0                 0
+4 Natural Organic Material               91                  0                   0                           0       0         0               1                       0       0                0                 0
+5 Ship                                  155                  0                   0                           2    1161         0              18                       0       0                4                 0
+6 Clouds                                 48                  0                   0                           0      75     16319            2741                       0       0               34                45
+7 Marine Water                          545                  0                  33                           0     188       195           23002                       0       0              283                24
+8 Sediment-Laden Water                    0                  0                   0                           0       0         0               0                  125554      11                0                 0
+9 Foam                                   12                  0                   0                           0      28         1               6                       0     315                7                 0
+10 Turbid Water                          44                  0                   0                           0       7        10            4182                       0       0            34323                 0
+11 Shallow Water                          0                  0                   0                           0       0         0             184                       0       0              177               650

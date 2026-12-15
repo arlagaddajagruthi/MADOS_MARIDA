@@ -1,0 +1,36 @@
+{
+  "dataset": "MADOS",
+  "mados_root": "C:\\PROJECT\\marine_pollution_detection\\MADOS",
+  "mapping_errors": [],
+  "per_split": {
+    "train": {
+      "patches": 1433,
+      "labelled_pixels": 761887,
+      "ignored_pixels (mapped to 0)": 0,
+      "unlabelled_pixels (class 0 in _cl)": 81778913,
+      "pixels_used": 761887,
+      "original_classes_absent": [],
+      "consolidated_classes_absent": []
+    },
+    "val": {
+      "patches": 642,
+      "labelled_pixels": 358121,
+      "ignored_pixels (mapped to 0)": 0,
+      "unlabelled_pixels (class 0 in _cl)": 36621079,
+      "pixels_used": 358121,
+      "original_classes_absent": [],
+      "consolidated_classes_absent": []
+    },
+    "test": {
+      "patches": 728,
+      "labelled_pixels": 361147,
+      "ignored_pixels (mapped to 0)": 0,
+      "unlabelled_pixels (class 0 in _cl)": 41571653,
+      "pixels_used": 361147,
+      "original_classes_absent": [],
+      "consolidated_classes_absent": []
+    }
+  },
+  "every_original_class_mapped": true,
+  "counts_preserved": true
+}

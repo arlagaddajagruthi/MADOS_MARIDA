@@ -1,0 +1,141 @@
+{
+  "command": "run_pipeline.py --cache C:/PROJECT/cache_19ch --out ../../results_consolidated_19ch --runs 1",
+  "arguments": {
+    "cache": "C:/PROJECT/cache_19ch",
+    "labels_cache": "C:/PROJECT/cache_19ch\\consolidated_6class",
+    "out": "../../results_consolidated_19ch",
+    "stages": [
+      "all"
+    ],
+    "runs": [
+      1
+    ],
+    "feature_set": "bands11_indices8",
+    "epochs": 80,
+    "batch": 5,
+    "lr": 0.0002,
+    "snapshot_epochs": [
+      45
+    ],
+    "num_workers": 2,
+    "amp": false,
+    "keep_resume": false,
+    "baseline_19ch": "C:\\PROJECT\\baseline-shap-analysis\\MariNeXt\\results_19ch_indices",
+    "baseline_11band": "C:\\PROJECT\\baseline-shap-analysis\\MariNeXt\\Test_Evaluation\\five_runs",
+    "rf_results": "C:\\PROJECT\\baseline-shap-analysis\\Random Forest\\MADOS\\consolidated_classes\\results_consolidated"
+  },
+  "feature_set": "bands11_indices8",
+  "features": [
+    "B1",
+    "B2",
+    "B3",
+    "B4",
+    "B5",
+    "B6",
+    "B7",
+    "B8",
+    "B8A",
+    "B11",
+    "B12",
+    "NDVI",
+    "FAI",
+    "FDI",
+    "SI",
+    "NDWI",
+    "NRD",
+    "NDMI",
+    "BSI"
+  ],
+  "classes": [
+    "Marine Debris",
+    "Oil Spill",
+    "Algae",
+    "Water",
+    "Sediment-Laden Water",
+    "Non-Pollutants"
+  ],
+  "original_classes": {
+    "1": "Marine Debris",
+    "2": "Dense Sargassum",
+    "3": "Sparse Floating Algae",
+    "4": "Natural Organic Material",
+    "5": "Ship",
+    "6": "Oil Spill",
+    "7": "Marine Water",
+    "8": "Sediment-Laden Water",
+    "9": "Foam",
+    "10": "Turbid Water",
+    "11": "Shallow Water",
+    "12": "Waves & Wakes",
+    "13": "Oil Platform",
+    "14": "Jellyfish",
+    "15": "Sea snot"
+  },
+  "mapping_original_to_consolidated": {
+    "1": 1,
+    "6": 2,
+    "2": 3,
+    "3": 3,
+    "7": 4,
+    "10": 4,
+    "11": 4,
+    "9": 4,
+    "12": 4,
+    "8": 5,
+    "4": 6,
+    "5": 6,
+    "13": 6,
+    "14": 6,
+    "15": 6
+  },
+  "class_distribution_for_loss": [
+    0.0033599999733269215,
+    0.18452000617980957,
+    0.005769999697804451,
+    0.5702400207519531,
+    0.2063799947500229,
+    0.029729999601840973
+  ],
+  "training": {
+    "epochs": 80,
+    "batch": 5,
+    "lr": 0.0002,
+    "weight_decay": 0.0,
+    "lr_steps": [
+      45,
+      65
+    ],
+    "lr_gamma": 0.1,
+    "weight_param": 1.03,
+    "label_smoothing": 0.0,
+    "vscp": true,
+    "ema": true,
+    "ema_decay": 0.999,
+    "clip_grad": null,
+    "eval_every": 1,
+    "selection_metric": "macro_f1",
+    "snapshot_epochs": [
+      45
+    ]
+  },
+  "run_seeds": {
+    "1": 0
+  },
+  "python": "3.13.18",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "torch": "2.11.0+cu128",
+  "cuda": "12.8",
+  "gpu": "NVIDIA GeForce RTX 2050",
+  "code_sha256_16": {
+    "class_mapping.py": "070dd46419740b7a",
+    "config.py": "c6e51ec695de9711",
+    "eval_utils.py": "9caf2bf2bab76720",
+    "run_pipeline.py": "6befe00ac24cfaa5",
+    "visualize.py": "82f0551b18267e9e",
+    "marinext_indices_engine.py": "6c6e0b0de901e57c",
+    "marinext_indices_model.py": "baf034d06f7f29d1",
+    "marinext_indices_metrics.py": "b95be574cf36f579",
+    "marinext_indices_data_prep.py": "d70dd5c7c4aaf03f",
+    "marinext_indices_spectral_indices.py": "7832a74faa0460a2"
+  }
+}

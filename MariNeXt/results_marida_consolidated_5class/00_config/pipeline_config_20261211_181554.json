@@ -1,0 +1,148 @@
+{
+  "command": "run_pipeline.py",
+  "arguments": {
+    "runs": [
+      1
+    ],
+    "stages": [
+      "all"
+    ],
+    "out": "C:\\PROJECT\\baseline-shap-analysis\\MariNeXt\\results_marida_consolidated_5class",
+    "epochs": 80,
+    "max_patches": 0,
+    "keep_resume": false
+  },
+  "experiment": "MariNeXt on MARIDA, 5 consolidated classes",
+  "data_root": "C:/PROJECT/marine_pollution_detection/MARIDA",
+  "features": [
+    "B1",
+    "B2",
+    "B3",
+    "B4",
+    "B5",
+    "B6",
+    "B7",
+    "B8",
+    "B8A",
+    "B11",
+    "B12"
+  ],
+  "in_chans": 11,
+  "patch": 256,
+  "normalisation": "(reflectance - BANDS_MEAN) / BANDS_STD, NaN -> band mean; statistics of the MARIDA training split",
+  "bands_mean": [
+    0.0519758015871048,
+    0.04783983156085014,
+    0.040568020194768906,
+    0.03163570910692215,
+    0.029726069420576096,
+    0.034574419260025024,
+    0.03875049948692322,
+    0.034364379942417145,
+    0.039211321622133255,
+    0.023581240326166153,
+    0.01588815078139305
+  ],
+  "bands_std": [
+    0.04725893959403038,
+    0.04743809998035431,
+    0.046990398317575455,
+    0.049673788249492645,
+    0.04946785047650337,
+    0.06458354741334915,
+    0.07594911009073257,
+    0.07120245695114136,
+    0.08251053839921951,
+    0.051114700734615326,
+    0.035244181752204895
+  ],
+  "classes": [
+    "Marine Debris",
+    "Algae",
+    "Water",
+    "Sediment-Laden Water",
+    "Non-Pollutants"
+  ],
+  "original_classes": {
+    "1": "Marine Debris",
+    "2": "Dense Sargassum",
+    "3": "Sparse Sargassum",
+    "4": "Natural Organic Material",
+    "5": "Ship",
+    "6": "Clouds",
+    "7": "Marine Water",
+    "8": "Sediment-Laden Water",
+    "9": "Foam",
+    "10": "Turbid Water",
+    "11": "Shallow Water",
+    "12": "Waves",
+    "13": "Cloud Shadows",
+    "14": "Wakes",
+    "15": "Mixed Water"
+  },
+  "mapping_original_to_target": {
+    "1": 1,
+    "2": 2,
+    "3": 2,
+    "7": 3,
+    "10": 3,
+    "11": 3,
+    "15": 3,
+    "9": 3,
+    "12": 3,
+    "14": 3,
+    "13": 3,
+    "8": 4,
+    "4": 5,
+    "5": 5,
+    "6": 0
+  },
+  "class_distribution_for_loss": [
+    0.005336197093129158,
+    0.005385631695389748,
+    0.5543987154960632,
+    0.42386099696159363,
+    0.011018436402082443
+  ],
+  "training": {
+    "epochs": 80,
+    "batch": 5,
+    "lr": 0.0002,
+    "weight_decay": 0.0,
+    "lr_steps": [
+      45,
+      65
+    ],
+    "lr_gamma": 0.1,
+    "weight_param": 1.03,
+    "label_smoothing": 0.0,
+    "vscp": true,
+    "ema": true,
+    "ema_decay": 0.999,
+    "clip_grad": null,
+    "eval_every": 1,
+    "selection_metric": "macro_f1",
+    "snapshot_epochs": [
+      45
+    ]
+  },
+  "run_seeds": {
+    "1": 0
+  },
+  "num_workers": 0,
+  "python": "3.13.18",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "torch": "2.11.0+cu128",
+  "cuda": "12.8",
+  "gpu": "NVIDIA GeForce RTX 2050",
+  "code_sha256_16": {
+    "config.py": "98fcec2299a6a9a3",
+    "data.py": "925716f74abb7317",
+    "engine.py": "5144d1080a4e199e",
+    "eval_utils.py": "9caf2bf2bab76720",
+    "metrics.py": "b95be574cf36f579",
+    "model.py": "baf034d06f7f29d1",
+    "run_pipeline.py": "ba206693f93ccb94",
+    "visualize.py": "0716c49f2f3a8606"
+  }
+}

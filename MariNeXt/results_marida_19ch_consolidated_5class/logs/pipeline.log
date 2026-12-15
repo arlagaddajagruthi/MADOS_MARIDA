@@ -1,0 +1,43 @@
+[2026-12-11 20:36:38] MariNeXt 19ch on MARIDA, 5 consolidated classes: stages ['labels', 'model_summary', 'train', 'test', 'compare']; runs [1]; data C:/PROJECT/marine_pollution_detection/MARIDA; out C:\PROJECT\baseline-shap-analysis\MariNeXt\results_marida_19ch_consolidated_5class
+[2026-12-11 20:36:38] mapping:
+ original_id            original_name  target_id          target_name                use
+           1            Marine Debris          1        Marine Debris   train + evaluate
+           2          Dense Sargassum          2                Algae   train + evaluate
+           3         Sparse Sargassum          2                Algae   train + evaluate
+           4 Natural Organic Material          5       Non-Pollutants   train + evaluate
+           5                     Ship          5       Non-Pollutants   train + evaluate
+           6                   Clouds          0              Ignored excluded (ignored)
+           7             Marine Water          3                Water   train + evaluate
+           8     Sediment-Laden Water          4 Sediment-Laden Water   train + evaluate
+           9                     Foam          3                Water   train + evaluate
+          10             Turbid Water          3                Water   train + evaluate
+          11            Shallow Water          3                Water   train + evaluate
+          12                    Waves          3                Water   train + evaluate
+          13            Cloud Shadows          3                Water   train + evaluate
+          14                    Wakes          3                Water   train + evaluate
+          15              Mixed Water          3                Water   train + evaluate
+[2026-12-11 20:36:58] labels train: 694 patches, 364,117 pixels used (65,295 ignored), 616 NaN band values
+[2026-12-11 20:37:07] labels val: 328 patches, 193,840 pixels used (19,262 ignored), 767,784 NaN band values
+[2026-12-11 20:37:18] labels test: 359 patches, 162,020 pixels used (32,843 ignored), 211,068 NaN band values
+[2026-12-11 20:37:18] config.py training-split statistics (band and index mean/std, class pixel counts) verified against the data
+[2026-12-11 20:37:18] class counts:
+ target_id          target_name                                                                          original_classes  train  train_%    val  val_%  test  test_%  total
+         1        Marine Debris                                                                             Marine Debris   1943    0.534   1075  0.555   381   0.235   3399
+         2                Algae                                                         Dense Sargassum, Sparse Sargassum   1961    0.539   1552  0.801  1641   1.013   5154
+         3                Water Marine Water, Foam, Turbid Water, Shallow Water, Waves, Cloud Shadows, Wakes, Mixed Water 201866   55.440  64216 33.128 65738  40.574 331820
+         4 Sediment-Laden Water                                                                      Sediment-Laden Water 154335   42.386 125565 64.778 93037  57.423 372937
+         5       Non-Pollutants                                                            Natural Organic Material, Ship   4012    1.102   1432  0.739  1223   0.755   6667
+[2026-12-11 20:37:18] class distribution report written to C:\PROJECT\baseline-shap-analysis\MariNeXt\results_marida_19ch_consolidated_5class\class_distribution
+[2026-12-11 20:37:18] device: cuda (NVIDIA GeForce RTX 2050)
+[2026-12-11 20:37:18] model summary: 19 input channels, 5 classes, 4,236,645 parameters
+[2026-12-11 20:37:22]   train: 200/694 patches
+[2026-12-11 20:37:27]   train: 400/694 patches
+[2026-12-11 20:37:33]   train: 600/694 patches
+[2026-12-11 20:37:35] train: 694 patches loaded from the MARIDA GeoTIFFs in 17s (3.46 GB in memory)
+[2026-12-11 20:37:41]   val: 200/328 patches
+[2026-12-11 20:37:44] val: 328 patches loaded from the MARIDA GeoTIFFs in 9s (1.63 GB in memory)
+[2026-12-12 02:07:54]   test: 200/359 patches
+[2026-12-12 02:08:01] test: 359 patches loaded from the MARIDA GeoTIFFs in 20s (1.79 GB in memory)
+[2026-12-12 02:12:07] compare: reference MariNeXt 11-band (same classes): 1 run(s) from C:\PROJECT\baseline-shap-analysis\MariNeXt\results_marida_consolidated_5class
+[2026-12-12 02:12:08] compare: MariNeXt (1 run(s)) test macro F1 82.9  -> C:\PROJECT\baseline-shap-analysis\MariNeXt\results_marida_19ch_consolidated_5class\99_comparison
+[2026-12-12 02:12:08] done

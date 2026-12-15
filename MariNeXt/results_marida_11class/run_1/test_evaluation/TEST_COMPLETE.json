@@ -1,0 +1,95 @@
+{
+  "run": 1,
+  "seed": 0,
+  "best_epoch": 53,
+  "test_patches": 359,
+  "classes": [
+    "Marine Debris",
+    "Dense Sargassum",
+    "Sparse Sargassum",
+    "Natural Organic Material",
+    "Ship",
+    "Clouds",
+    "Marine Water",
+    "Sediment-Laden Water",
+    "Foam",
+    "Turbid Water",
+    "Shallow Water"
+  ],
+  "best_val_ema": {
+    "tta": {
+      "oa": 0.9166645284122691,
+      "macro_precision": 0.7159997971534867,
+      "macro_recall": 0.7300893652111498,
+      "macro_f1": 0.708091898665299,
+      "miou": 0.6101151636769152,
+      "kappa": 0.879644738279371,
+      "weighted_precision": 0.9348693373547848,
+      "weighted_recall": 0.9166645284122692,
+      "weighted_f1": 0.9178110370599617,
+      "micro_f1": 0.9166645284122691,
+      "n_pixels": 194863.0,
+      "n_classes_present": 11.0
+    },
+    "single_pass": {
+      "oa": 0.9132364789621427,
+      "macro_precision": 0.719012904891218,
+      "macro_recall": 0.7219827552733015,
+      "macro_f1": 0.7056833320691696,
+      "miou": 0.6040637437103888,
+      "kappa": 0.8746838836329248,
+      "weighted_precision": 0.9322869949278023,
+      "weighted_recall": 0.9132364789621426,
+      "weighted_f1": 0.9137662138086069,
+      "micro_f1": 0.9132364789621427,
+      "n_pixels": 194863.0,
+      "n_classes_present": 11.0
+    },
+    "annotated_pixels": 194863
+  },
+  "validation_best_val_ema_tta": {
+    "oa": 0.9617225553960076,
+    "macro_precision": 0.7418611162660391,
+    "macro_recall": 0.7646334009285358,
+    "macro_f1": 0.7473171110821472,
+    "miou": 0.6622145115068059,
+    "kappa": 0.93620027803866,
+    "weighted_precision": 0.9674097004948452,
+    "weighted_recall": 0.9617225553960076,
+    "weighted_f1": 0.9630398291206681,
+    "micro_f1": 0.9617225553960076,
+    "n_pixels": 213102.0,
+    "n_classes_present": 11.0
+  },
+  "final_epoch_ema": {
+    "tta": {
+      "oa": 0.9151557761093692,
+      "macro_precision": 0.6989324880828947,
+      "macro_recall": 0.709252899235124,
+      "macro_f1": 0.6906700347083766,
+      "miou": 0.5868809232196823,
+      "kappa": 0.8774224422305195,
+      "weighted_precision": 0.933313548565587,
+      "weighted_recall": 0.9151557761093692,
+      "weighted_f1": 0.916069685038836,
+      "micro_f1": 0.9151557761093692,
+      "n_pixels": 194863.0,
+      "n_classes_present": 11.0
+    },
+    "single_pass": {
+      "oa": 0.912061294345258,
+      "macro_precision": 0.7135902581184956,
+      "macro_recall": 0.7124929469712025,
+      "macro_f1": 0.6994534237248818,
+      "miou": 0.595552168025631,
+      "kappa": 0.873026074452452,
+      "weighted_precision": 0.9323438040433869,
+      "weighted_recall": 0.9120612943452581,
+      "weighted_f1": 0.912508602666969,
+      "micro_f1": 0.912061294345258,
+      "n_pixels": 194863.0,
+      "n_classes_present": 11.0
+    },
+    "annotated_pixels": 194863
+  }
+}

@@ -1,0 +1,71 @@
+[2026-12-09 01:02:02] stages ['labels', 'model_summary', 'train', 'test', 'compare']; runs [1]; feature set bands11_indices8; classes 6; out ../../results_consolidated_19ch
+[2026-12-09 01:02:02] mapping:
+ original_id            original_name  consolidated_id    consolidated_name              use
+           1            Marine Debris                1        Marine Debris train + evaluate
+           2          Dense Sargassum                3                Algae train + evaluate
+           3    Sparse Floating Algae                3                Algae train + evaluate
+           4 Natural Organic Material                6       Non-Pollutants train + evaluate
+           5                     Ship                6       Non-Pollutants train + evaluate
+           6                Oil Spill                2            Oil Spill train + evaluate
+           7             Marine Water                4                Water train + evaluate
+           8     Sediment-Laden Water                5 Sediment-Laden Water train + evaluate
+           9                     Foam                4                Water train + evaluate
+          10             Turbid Water                4                Water train + evaluate
+          11            Shallow Water                4                Water train + evaluate
+          12            Waves & Wakes                4                Water train + evaluate
+          13             Oil Platform                6       Non-Pollutants train + evaluate
+          14                Jellyfish                6       Non-Pollutants train + evaluate
+          15                 Sea snot                6       Non-Pollutants train + evaluate
+[2026-12-09 01:02:03] labels train: 761,887 annotated pixels mapped 15 -> 6 classes -> C:/PROJECT/cache_19ch\consolidated_6class\labels_train.npy
+[2026-12-09 01:02:03] labels val: 358,121 annotated pixels mapped 15 -> 6 classes -> C:/PROJECT/cache_19ch\consolidated_6class\labels_val.npy
+[2026-12-09 01:02:04] labels test: 361,147 annotated pixels mapped 15 -> 6 classes -> C:/PROJECT/cache_19ch\consolidated_6class\labels_test.npy
+[2026-12-09 01:02:04] consolidated counts:
+ consolidated_id    consolidated_name                                                  original_classes  train  train_%_of_used    val  val_%_of_used   test  test_%_of_used  total
+               0              Ignored                                                                        0              NaN      0            NaN      0             NaN      0
+               1        Marine Debris                                                     Marine Debris   2561            0.336   1162          0.324    973           0.269   4696
+               2            Oil Spill                                                         Oil Spill 140584           18.452  42456         11.855  51528          14.268 234568
+               3                Algae                            Dense Sargassum, Sparse Floating Algae   4397            0.577   1794          0.501   3089           0.855   9280
+               4                Water    Marine Water, Foam, Turbid Water, Shallow Water, Waves & Wakes 434451           57.023 175756         49.077 201153          55.698 811360
+               5 Sediment-Laden Water                                              Sediment-Laden Water 157242           20.638 125565         35.062  93254          25.822 376061
+               6       Non-Pollutants Natural Organic Material, Ship, Oil Platform, Jellyfish, Sea snot  22652            2.973  11388          3.180  11150           3.087  45190
+[2026-12-09 01:02:04] class distribution report written to ../../results_consolidated_19ch\class_distribution
+[2026-12-09 01:02:04] device: cuda (NVIDIA GeForce RTX 2050)
+[2026-12-09 01:02:05] model summary: 19 input channels, 6 classes, 4,236,902 parameters
+[2026-12-09 01:57:12] stages ['labels', 'model_summary', 'train', 'test', 'compare']; runs [1]; feature set bands11_indices8; classes 6; out ../../results_consolidated_19ch
+[2026-12-09 01:57:12] mapping:
+ original_id            original_name  consolidated_id    consolidated_name              use
+           1            Marine Debris                1        Marine Debris train + evaluate
+           2          Dense Sargassum                3                Algae train + evaluate
+           3    Sparse Floating Algae                3                Algae train + evaluate
+           4 Natural Organic Material                6       Non-Pollutants train + evaluate
+           5                     Ship                6       Non-Pollutants train + evaluate
+           6                Oil Spill                2            Oil Spill train + evaluate
+           7             Marine Water                4                Water train + evaluate
+           8     Sediment-Laden Water                5 Sediment-Laden Water train + evaluate
+           9                     Foam                4                Water train + evaluate
+          10             Turbid Water                4                Water train + evaluate
+          11            Shallow Water                4                Water train + evaluate
+          12            Waves & Wakes                4                Water train + evaluate
+          13             Oil Platform                6       Non-Pollutants train + evaluate
+          14                Jellyfish                6       Non-Pollutants train + evaluate
+          15                 Sea snot                6       Non-Pollutants train + evaluate
+[2026-12-09 01:57:12] labels train: 761,887 annotated pixels mapped 15 -> 6 classes -> C:/PROJECT/cache_19ch\consolidated_6class\labels_train.npy
+[2026-12-09 01:57:13] labels val: 358,121 annotated pixels mapped 15 -> 6 classes -> C:/PROJECT/cache_19ch\consolidated_6class\labels_val.npy
+[2026-12-09 01:57:13] labels test: 361,147 annotated pixels mapped 15 -> 6 classes -> C:/PROJECT/cache_19ch\consolidated_6class\labels_test.npy
+[2026-12-09 01:57:14] consolidated counts:
+ consolidated_id    consolidated_name                                                  original_classes  train  train_%_of_used    val  val_%_of_used   test  test_%_of_used  total
+               0              Ignored                                                                        0              NaN      0            NaN      0             NaN      0
+               1        Marine Debris                                                     Marine Debris   2561            0.336   1162          0.324    973           0.269   4696
+               2            Oil Spill                                                         Oil Spill 140584           18.452  42456         11.855  51528          14.268 234568
+               3                Algae                            Dense Sargassum, Sparse Floating Algae   4397            0.577   1794          0.501   3089           0.855   9280
+               4                Water    Marine Water, Foam, Turbid Water, Shallow Water, Waves & Wakes 434451           57.023 175756         49.077 201153          55.698 811360
+               5 Sediment-Laden Water                                              Sediment-Laden Water 157242           20.638 125565         35.062  93254          25.822 376061
+               6       Non-Pollutants Natural Organic Material, Ship, Oil Platform, Jellyfish, Sea snot  22652            2.973  11388          3.180  11150           3.087  45190
+[2026-12-09 01:57:14] class distribution report written to ../../results_consolidated_19ch\class_distribution
+[2026-12-09 01:57:14] device: cuda (NVIDIA GeForce RTX 2050)
+[2026-12-09 01:57:14] model summary: 19 input channels, 6 classes, 4,236,902 parameters
+[2026-12-09 05:42:36] compare: reference 19ch_15class: 5 confusion matrices
+[2026-12-09 05:42:36] compare: reference 11band_15class: 5 confusion matrices
+[2026-12-09 05:42:36] compare: reference rf_consolidated: 1 confusion matrices
+[2026-12-09 05:42:37] compare: consolidated MariNeXt (1 run(s)) test macro F1 82.5  -> ../../results_consolidated_19ch\99_comparison
+[2026-12-09 05:42:37] done

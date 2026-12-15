@@ -1,0 +1,158 @@
+{
+  "command": "run_pipeline.py --mados C:/PROJECT/marine_pollution_detection/MADOS --out ../../results_consolidated_11band --runs 1",
+  "arguments": {
+    "mados": "C:/PROJECT/marine_pollution_detection/MADOS",
+    "out": "../../results_consolidated_11band",
+    "stages": [
+      "all"
+    ],
+    "runs": [
+      1
+    ],
+    "epochs": 80,
+    "batch": 5,
+    "lr": 0.0002,
+    "snapshot_epochs": [
+      45
+    ],
+    "num_workers": 0,
+    "amp": false,
+    "keep_resume": false,
+    "max_patches": 0,
+    "consolidated_19ch": "C:\\PROJECT\\baseline-shap-analysis\\MariNeXt\\results_consolidated_19ch",
+    "baseline_11band": "C:\\PROJECT\\baseline-shap-analysis\\MariNeXt\\Test_Evaluation\\five_runs",
+    "baseline_19ch": "C:\\PROJECT\\baseline-shap-analysis\\MariNeXt\\results_19ch_indices",
+    "rf_results": "C:\\PROJECT\\baseline-shap-analysis\\Random Forest\\MADOS\\consolidated_classes\\results_consolidated"
+  },
+  "features": [
+    "B1",
+    "B2",
+    "B3",
+    "B4",
+    "B5",
+    "B6",
+    "B7",
+    "B8",
+    "B8A",
+    "B11",
+    "B12"
+  ],
+  "in_chans": 11,
+  "normalisation": "(reflectance - BANDS_MEAN) / BANDS_STD, NaN -> band mean (original MariNeXt)",
+  "bands_mean": [
+    0.05826760083436966,
+    0.05223385989665985,
+    0.04381474107503891,
+    0.03570830076932907,
+    0.03412901982665062,
+    0.03680400922894478,
+    0.039991069585084915,
+    0.03566642105579376,
+    0.039650809019804,
+    0.02679930068552494,
+    0.01978944055736065
+  ],
+  "bands_std": [
+    0.0324062705039978,
+    0.034322530031204224,
+    0.035481199622154236,
+    0.03757689893245697,
+    0.03785412013530731,
+    0.04992322996258736,
+    0.05884481966495514,
+    0.05545856058597565,
+    0.06423746049404144,
+    0.042111869901418686,
+    0.030191149562597275
+  ],
+  "classes": [
+    "Marine Debris",
+    "Oil Spill",
+    "Algae",
+    "Water",
+    "Sediment-Laden Water",
+    "Non-Pollutants"
+  ],
+  "original_classes": {
+    "1": "Marine Debris",
+    "2": "Dense Sargassum",
+    "3": "Sparse Floating Algae",
+    "4": "Natural Organic Material",
+    "5": "Ship",
+    "6": "Oil Spill",
+    "7": "Marine Water",
+    "8": "Sediment-Laden Water",
+    "9": "Foam",
+    "10": "Turbid Water",
+    "11": "Shallow Water",
+    "12": "Waves & Wakes",
+    "13": "Oil Platform",
+    "14": "Jellyfish",
+    "15": "Sea snot"
+  },
+  "mapping_original_to_consolidated": {
+    "1": 1,
+    "6": 2,
+    "2": 3,
+    "3": 3,
+    "7": 4,
+    "10": 4,
+    "11": 4,
+    "9": 4,
+    "12": 4,
+    "8": 5,
+    "4": 6,
+    "5": 6,
+    "13": 6,
+    "14": 6,
+    "15": 6
+  },
+  "class_distribution_for_loss": [
+    0.0033599999733269215,
+    0.18452000617980957,
+    0.005769999697804451,
+    0.5702400207519531,
+    0.2063799947500229,
+    0.029729999601840973
+  ],
+  "training": {
+    "epochs": 80,
+    "batch": 5,
+    "lr": 0.0002,
+    "weight_decay": 0.0,
+    "lr_steps": [
+      45,
+      65
+    ],
+    "lr_gamma": 0.1,
+    "weight_param": 1.03,
+    "label_smoothing": 0.0,
+    "vscp": true,
+    "ema": true,
+    "ema_decay": 0.999,
+    "clip_grad": null,
+    "eval_every": 1,
+    "selection_metric": "macro_f1",
+    "snapshot_epochs": [
+      45
+    ]
+  },
+  "run_seeds": {
+    "1": 0
+  },
+  "python": "3.13.18",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "torch": "2.11.0+cu128",
+  "cuda": "12.8",
+  "gpu": "NVIDIA GeForce RTX 2050",
+  "code_sha256_16": {
+    "config.py": "72ccc99469a0150d",
+    "data.py": "b9d6b7bc3b1a8937",
+    "engine.py": "b53f4dd736b0783a",
+    "eval_utils.py": "9caf2bf2bab76720",
+    "metrics.py": "b95be574cf36f579",
+    "model.py": "baf034d06f7f29d1",
+    "run_pipeline.py": "831e374e0f118cfb",
+    "visualize.py": "5c5e32a2227d31f2"
+  }
+}

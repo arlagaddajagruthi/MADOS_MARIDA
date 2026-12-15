@@ -1,0 +1,6 @@
+ground_truth \ predicted,Marine Debris,Algae,Water,Sediment-Laden Water,Non-Pollutants
+Marine Debris,346,5,26,0,4
+Algae,10,1626,0,0,5
+Water,891,67,64412,84,284
+Sediment-Laden Water,3,0,29,93005,0
+Non-Pollutants,146,5,30,6,1036

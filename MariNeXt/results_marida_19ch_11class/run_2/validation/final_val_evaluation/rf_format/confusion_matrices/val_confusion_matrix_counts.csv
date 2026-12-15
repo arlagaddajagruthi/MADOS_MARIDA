@@ -1,0 +1,12 @@
+,1 Marine Debris,2 Dense Sargassum,3 Sparse Sargassum,4 Natural Organic Material,5 Ship,6 Clouds,7 Marine Water,8 Sediment-Laden Water,9 Foam,10 Turbid Water,11 Shallow Water
+1 Marine Debris,862,0,71,3,73,2,64,0,0,0,0
+2 Dense Sargassum,1,1012,151,3,0,0,0,0,0,0,0
+3 Sparse Sargassum,44,2,323,12,0,0,4,0,0,0,0
+4 Natural Organic Material,71,0,0,20,0,0,1,0,0,0,0
+5 Ship,109,0,0,26,1194,0,7,0,0,4,0
+6 Clouds,46,0,0,0,74,17946,1141,0,0,0,55
+7 Marine Water,390,0,24,3,275,277,23013,0,0,274,14
+8 Sediment-Laden Water,0,0,0,0,0,0,0,125560,5,0,0
+9 Foam,25,0,0,0,99,11,12,0,205,17,0
+10 Turbid Water,11,0,0,0,22,6,3392,0,0,35135,0
+11 Shallow Water,0,0,0,0,2,8,176,0,3,127,695

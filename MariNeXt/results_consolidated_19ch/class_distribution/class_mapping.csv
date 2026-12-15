@@ -1,0 +1,16 @@
+original_id,original_name,consolidated_id,consolidated_name,use
+1,Marine Debris,1,Marine Debris,train + evaluate
+2,Dense Sargassum,3,Algae,train + evaluate
+3,Sparse Floating Algae,3,Algae,train + evaluate
+4,Natural Organic Material,6,Non-Pollutants,train + evaluate
+5,Ship,6,Non-Pollutants,train + evaluate
+6,Oil Spill,2,Oil Spill,train + evaluate
+7,Marine Water,4,Water,train + evaluate
+8,Sediment-Laden Water,5,Sediment-Laden Water,train + evaluate
+9,Foam,4,Water,train + evaluate
+10,Turbid Water,4,Water,train + evaluate
+11,Shallow Water,4,Water,train + evaluate
+12,Waves & Wakes,4,Water,train + evaluate
+13,Oil Platform,6,Non-Pollutants,train + evaluate
+14,Jellyfish,6,Non-Pollutants,train + evaluate
+15,Sea snot,6,Non-Pollutants,train + evaluate

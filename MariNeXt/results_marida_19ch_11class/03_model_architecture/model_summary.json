@@ -1,0 +1,50 @@
+{
+  "input_channels": 19,
+  "features": [
+    "B1",
+    "B2",
+    "B3",
+    "B4",
+    "B5",
+    "B6",
+    "B7",
+    "B8",
+    "B8A",
+    "B11",
+    "B12",
+    "NDVI",
+    "FAI",
+    "FDI",
+    "SI",
+    "NDWI",
+    "NRD",
+    "NDMI",
+    "BSI"
+  ],
+  "input_size": [
+    256,
+    256
+  ],
+  "num_classes": 11,
+  "classes": [
+    "Marine Debris",
+    "Dense Sargassum",
+    "Sparse Sargassum",
+    "Natural Organic Material",
+    "Ship",
+    "Clouds",
+    "Marine Water",
+    "Sediment-Laden Water",
+    "Foam",
+    "Turbid Water",
+    "Shallow Water"
+  ],
+  "n_parameters": 4238187,
+  "classifier": "decode_head.cls_seg: Conv2d(256 -> 11, 1x1)",
+  "logits_shape": [
+    1,
+    11,
+    64,
+    64
+  ]
+}

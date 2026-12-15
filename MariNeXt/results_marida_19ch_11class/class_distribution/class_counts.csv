@@ -1,0 +1,12 @@
+target_id,target_name,original_classes,train,train_%,val,val_%,test,test_%,total
+1,Marine Debris,Marine Debris,1943,0.452,1075,0.504,381,0.196,3399
+2,Dense Sargassum,Dense Sargassum,870,0.203,1167,0.548,760,0.39,2797
+3,Sparse Sargassum,Sparse Sargassum,1091,0.254,385,0.181,881,0.452,2357
+4,Natural Organic Material,Natural Organic Material,723,0.168,92,0.043,49,0.025,864
+5,Ship,Ship,3289,0.766,1340,0.629,1174,0.602,5803
+6,Clouds,Clouds,65295,15.206,19262,9.039,32843,16.854,117400
+7,Marine Water,"Marine Water, Waves, Cloud Shadows, Wakes, Mixed Water",100725,23.456,24270,11.389,30619,15.713,155614
+8,Sediment-Laden Water,Sediment-Laden Water,154335,35.941,125565,58.922,93037,47.745,372937
+9,Foam,Foam,469,0.109,369,0.173,387,0.199,1225
+10,Turbid Water,Turbid Water,86820,20.218,38566,18.097,32226,16.538,157612
+11,Shallow Water,Shallow Water,13852,3.226,1011,0.474,2506,1.286,17369

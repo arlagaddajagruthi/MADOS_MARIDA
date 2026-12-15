@@ -1,0 +1,22 @@
+model,key,runs,metric,mean,std,n_pixels
+"MariNeXt 19ch, 11 bands + 8 indices (11 classes)",marinext,5,macro_f1,0.735607778364286,0.0296638801062551,194863
+"MariNeXt 19ch, 11 bands + 8 indices (11 classes)",marinext,5,miou,0.6433533745098229,0.03575986040870123,194863
+"MariNeXt 19ch, 11 bands + 8 indices (11 classes)",marinext,5,oa,0.9316802060935119,0.00390799925031023,194863
+"MariNeXt 19ch, 11 bands + 8 indices (11 classes)",marinext,5,macro_precision,0.745571994317339,0.02058920138165903,194863
+"MariNeXt 19ch, 11 bands + 8 indices (11 classes)",marinext,5,macro_recall,0.7675717313137653,0.02384616533523971,194863
+"MariNeXt 19ch, 11 bands + 8 indices (11 classes)",marinext,5,kappa,0.9012286796115794,0.0056477452308567565,194863
+"MariNeXt 19ch, 11 bands + 8 indices (11 classes)",marinext,5,weighted_f1,0.9328228915558615,0.004114606284537646,194863
+MariNeXt 11-band (same classes),ref_results_marida_11class,5,macro_f1,0.7161624415145329,0.018239655142290305,194863
+MariNeXt 11-band (same classes),ref_results_marida_11class,5,miou,0.6199457371100261,0.022315693615058644,194863
+MariNeXt 11-band (same classes),ref_results_marida_11class,5,oa,0.922286940055321,0.00863046243071279,194863
+MariNeXt 11-band (same classes),ref_results_marida_11class,5,macro_precision,0.7256477828830621,0.014418473564557027,194863
+MariNeXt 11-band (same classes),ref_results_marida_11class,5,macro_recall,0.7360397554139221,0.022699632467498104,194863
+MariNeXt 11-band (same classes),ref_results_marida_11class,5,kappa,0.8878085718314189,0.012446296558414454,194863
+MariNeXt 11-band (same classes),ref_results_marida_11class,5,weighted_f1,0.9235854521253355,0.008640620178021086,194863
+"Random Forest (MARIDA, 11 classes)",rf,1,macro_f1,0.7947721599083993,,194863
+"Random Forest (MARIDA, 11 classes)",rf,1,miou,0.6963410127174522,,194863
+"Random Forest (MARIDA, 11 classes)",rf,1,oa,0.942949662070275,,194863
+"Random Forest (MARIDA, 11 classes)",rf,1,macro_precision,0.808875374737254,,194863
+"Random Forest (MARIDA, 11 classes)",rf,1,macro_recall,0.7918740329060882,,194863
+"Random Forest (MARIDA, 11 classes)",rf,1,kappa,0.9173713738653856,,194863
+"Random Forest (MARIDA, 11 classes)",rf,1,weighted_f1,0.9427497917642333,,194863

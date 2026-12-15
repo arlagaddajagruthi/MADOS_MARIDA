@@ -1,0 +1,55 @@
+{
+  "patches": [
+    "4-3-18_50LLR_7",
+    "30-8-18_16PCC_22",
+    "30-8-18_16PCC_21"
+  ],
+  "shapes_without_batch": {
+    "backbone_stage1": [
+      32,
+      64,
+      64
+    ],
+    "backbone_stage2": [
+      64,
+      32,
+      32
+    ],
+    "backbone_stage3": [
+      160,
+      16,
+      16
+    ],
+    "backbone_stage4": [
+      256,
+      8,
+      8
+    ],
+    "decoder_concat": [
+      512,
+      64,
+      64
+    ],
+    "decoder_squeeze": [
+      256,
+      64,
+      64
+    ],
+    "decoder_hamburger": [
+      256,
+      64,
+      64
+    ],
+    "decoder_align": [
+      256,
+      64,
+      64
+    ],
+    "logits_quarter_res": [
+      11,
+      64,
+      64
+    ]
+  },
+  "note": "arrays stored as float16; logits_quarter_res is upsampled x4 (bilinear) for the final prediction"
+}

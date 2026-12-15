@@ -1,0 +1,36 @@
+model,key,runs,metric,mean,std,n_pixels
+"MariNeXt 19ch, trained on 6 classes",consolidated,1,macro_f1,0.8254027171628268,,361147
+"MariNeXt 19ch, trained on 6 classes",consolidated,1,miou,0.7405239424740772,,361147
+"MariNeXt 19ch, trained on 6 classes",consolidated,1,oa,0.9221840414014238,,361147
+"MariNeXt 19ch, trained on 6 classes",consolidated,1,macro_precision,0.7873287491387368,,361147
+"MariNeXt 19ch, trained on 6 classes",consolidated,1,macro_recall,0.9062956252567846,,361147
+"MariNeXt 19ch, trained on 6 classes",consolidated,1,kappa,0.8740164228174934,,361147
+"MariNeXt 19ch, trained on 6 classes",consolidated,1,weighted_f1,0.9253064252970674,,361147
+"MariNeXt 19ch, trained on 15 classes, merged to 6",19ch_15class,5,macro_f1,0.8481391430632538,0.009063397968977255,361147
+"MariNeXt 19ch, trained on 15 classes, merged to 6",19ch_15class,5,miou,0.7649708141263728,0.011388453596857546,361147
+"MariNeXt 19ch, trained on 15 classes, merged to 6",19ch_15class,5,oa,0.9057957009195702,0.010453284178567347,361147
+"MariNeXt 19ch, trained on 15 classes, merged to 6",19ch_15class,5,macro_precision,0.8244740590338638,0.014682748223474453,361147
+"MariNeXt 19ch, trained on 15 classes, merged to 6",19ch_15class,5,macro_recall,0.8909591672036494,0.00407288301066094,361147
+"MariNeXt 19ch, trained on 15 classes, merged to 6",19ch_15class,5,kappa,0.8482473400209065,0.01606347276585889,361147
+"MariNeXt 19ch, trained on 15 classes, merged to 6",19ch_15class,5,weighted_f1,0.9098128408406655,0.009421183848684074,361147
+"MariNeXt 19ch, trained on 15 classes, merged to 6 (run_1, same seed)",19ch_15class_run1,1,macro_f1,0.8475431084645092,,361147
+"MariNeXt 19ch, trained on 15 classes, merged to 6 (run_1, same seed)",19ch_15class_run1,1,miou,0.764747140803018,,361147
+"MariNeXt 19ch, trained on 15 classes, merged to 6 (run_1, same seed)",19ch_15class_run1,1,oa,0.8957543604127959,,361147
+"MariNeXt 19ch, trained on 15 classes, merged to 6 (run_1, same seed)",19ch_15class_run1,1,macro_precision,0.8210758492948386,,361147
+"MariNeXt 19ch, trained on 15 classes, merged to 6 (run_1, same seed)",19ch_15class_run1,1,macro_recall,0.8976907897996105,,361147
+"MariNeXt 19ch, trained on 15 classes, merged to 6 (run_1, same seed)",19ch_15class_run1,1,kappa,0.8338246791235199,,361147
+"MariNeXt 19ch, trained on 15 classes, merged to 6 (run_1, same seed)",19ch_15class_run1,1,weighted_f1,0.9017725362416757,,361147
+"MariNeXt 11-band (published), 15 classes, merged to 6",11band_15class,5,macro_f1,0.8535137049403734,0.009307472336514097,361147
+"MariNeXt 11-band (published), 15 classes, merged to 6",11band_15class,5,miou,0.7773927064003064,0.011175999847547021,361147
+"MariNeXt 11-band (published), 15 classes, merged to 6",11band_15class,5,oa,0.9361528684995306,0.004572571700709492,361147
+"MariNeXt 11-band (published), 15 classes, merged to 6",11band_15class,5,macro_precision,0.8584247881902382,0.010256037437465776,361147
+"MariNeXt 11-band (published), 15 classes, merged to 6",11band_15class,5,macro_recall,0.8684258524857984,0.0073110111550191426,361147
+"MariNeXt 11-band (published), 15 classes, merged to 6",11band_15class,5,kappa,0.8916728476512426,0.006964005338110863,361147
+"MariNeXt 11-band (published), 15 classes, merged to 6",11band_15class,5,weighted_f1,0.9342799678299596,0.0036488471963703212,361147
+"Random Forest 25 features, trained on 6 classes",rf_consolidated,1,macro_f1,0.7833873679129311,,361147
+"Random Forest 25 features, trained on 6 classes",rf_consolidated,1,miou,0.6720607688539482,,361147
+"Random Forest 25 features, trained on 6 classes",rf_consolidated,1,oa,0.8340924886542045,,361147
+"Random Forest 25 features, trained on 6 classes",rf_consolidated,1,macro_precision,0.7845564859687508,,361147
+"Random Forest 25 features, trained on 6 classes",rf_consolidated,1,macro_recall,0.8149788628166604,,361147
+"Random Forest 25 features, trained on 6 classes",rf_consolidated,1,kappa,0.7376462635446103,,361147
+"Random Forest 25 features, trained on 6 classes",rf_consolidated,1,weighted_f1,0.8444811660369645,,361147

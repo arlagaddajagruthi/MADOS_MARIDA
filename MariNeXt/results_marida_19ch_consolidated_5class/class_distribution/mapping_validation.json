@@ -1,0 +1,75 @@
+{
+  "dataset": "MARIDA",
+  "experiment": "MariNeXt 19ch on MARIDA, 5 consolidated classes",
+  "data_root": "C:\\PROJECT\\marine_pollution_detection\\MARIDA",
+  "mapping_errors": [],
+  "per_split": {
+    "train": {
+      "patches": 694,
+      "labelled_pixels": 429412,
+      "ignored_pixels (mapped to 0)": 65295,
+      "unlabelled_pixels (0 in _cl)": 45052572,
+      "pixels_used": 364117,
+      "nan_values_per_band (imputed with the band mean)": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        260,
+        356
+      ],
+      "original_classes_absent": [],
+      "classes_absent": []
+    },
+    "val": {
+      "patches": 328,
+      "labelled_pixels": 213102,
+      "ignored_pixels (mapped to 0)": 19262,
+      "unlabelled_pixels (0 in _cl)": 21282706,
+      "pixels_used": 193840,
+      "nan_values_per_band (imputed with the band mean)": [
+        69710,
+        65929,
+        67551,
+        69067,
+        69572,
+        70024,
+        70604,
+        66571,
+        71188,
+        73052,
+        74516
+      ],
+      "original_classes_absent": [],
+      "classes_absent": []
+    },
+    "test": {
+      "patches": 359,
+      "labelled_pixels": 194863,
+      "ignored_pixels (mapped to 0)": 32843,
+      "unlabelled_pixels (0 in _cl)": 23332561,
+      "pixels_used": 162020,
+      "nan_values_per_band (imputed with the band mean)": [
+        18738,
+        16291,
+        17320,
+        18345,
+        19056,
+        19540,
+        19780,
+        16850,
+        20040,
+        22112,
+        22996
+      ],
+      "original_classes_absent": [],
+      "classes_absent": []
+    }
+  },
+  "counts_preserved": true
+}

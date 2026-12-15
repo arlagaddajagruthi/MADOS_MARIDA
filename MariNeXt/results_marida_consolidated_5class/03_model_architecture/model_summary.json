@@ -1,0 +1,36 @@
+{
+  "input_channels": 11,
+  "features": [
+    "B1",
+    "B2",
+    "B3",
+    "B4",
+    "B5",
+    "B6",
+    "B7",
+    "B8",
+    "B8A",
+    "B11",
+    "B12"
+  ],
+  "input_size": [
+    256,
+    256
+  ],
+  "num_classes": 5,
+  "classes": [
+    "Marine Debris",
+    "Algae",
+    "Water",
+    "Sediment-Laden Water",
+    "Non-Pollutants"
+  ],
+  "n_parameters": 4235493,
+  "classifier": "decode_head.cls_seg: Conv2d(256 -> 5, 1x1)",
+  "logits_shape": [
+    1,
+    5,
+    64,
+    64
+  ]
+}

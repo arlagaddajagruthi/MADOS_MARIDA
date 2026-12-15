@@ -1,0 +1,15 @@
+model,key,runs,metric,mean,std,n_pixels
+MariNeXt 11-band (5 classes),marinext,1,macro_f1,0.8213496453014635,,162020
+MariNeXt 11-band (5 classes),marinext,1,miou,0.7610364754291136,,162020
+MariNeXt 11-band (5 classes),marinext,1,oa,0.9911430687569436,,162020
+MariNeXt 11-band (5 classes),marinext,1,macro_precision,0.7954479550819717,,162020
+MariNeXt 11-band (5 classes),marinext,1,macro_recall,0.9043430271645245,,162020
+MariNeXt 11-band (5 classes),marinext,1,kappa,0.9825572992896888,,162020
+MariNeXt 11-band (5 classes),marinext,1,weighted_f1,0.9929290755152669,,162020
+"Random Forest (MARIDA, 5 consolidated classes)",rf,1,macro_f1,0.9099168506922448,,162020
+"Random Forest (MARIDA, 5 consolidated classes)",rf,1,miou,0.849083681640861,,162020
+"Random Forest (MARIDA, 5 consolidated classes)",rf,1,oa,0.9914516726330083,,162020
+"Random Forest (MARIDA, 5 consolidated classes)",rf,1,macro_precision,0.8920176464147167,,162020
+"Random Forest (MARIDA, 5 consolidated classes)",rf,1,macro_recall,0.934999019927347,,162020
+"Random Forest (MARIDA, 5 consolidated classes)",rf,1,kappa,0.9830742288189532,,162020
+"Random Forest (MARIDA, 5 consolidated classes)",rf,1,weighted_f1,0.9915326097233748,,162020

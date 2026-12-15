@@ -1,0 +1,100 @@
+[2026-12-09 15:25:44] stages ['labels', 'model_summary', 'train', 'test', 'compare']; runs [1]; input 11 bands; classes 6; MADOS C:/PROJECT/marine_pollution_detection/MADOS; out ../../results_consolidated_11band
+[2026-12-09 15:25:44] mapping:
+ original_id            original_name  consolidated_id    consolidated_name              use
+           1            Marine Debris                1        Marine Debris train + evaluate
+           2          Dense Sargassum                3                Algae train + evaluate
+           3    Sparse Floating Algae                3                Algae train + evaluate
+           4 Natural Organic Material                6       Non-Pollutants train + evaluate
+           5                     Ship                6       Non-Pollutants train + evaluate
+           6                Oil Spill                2            Oil Spill train + evaluate
+           7             Marine Water                4                Water train + evaluate
+           8     Sediment-Laden Water                5 Sediment-Laden Water train + evaluate
+           9                     Foam                4                Water train + evaluate
+          10             Turbid Water                4                Water train + evaluate
+          11            Shallow Water                4                Water train + evaluate
+          12            Waves & Wakes                4                Water train + evaluate
+          13             Oil Platform                6       Non-Pollutants train + evaluate
+          14                Jellyfish                6       Non-Pollutants train + evaluate
+          15                 Sea snot                6       Non-Pollutants train + evaluate
+[2026-12-09 15:26:08] labels train: 1433 patches, 761,887 annotated pixels mapped 15 -> 6 classes
+[2026-12-09 15:26:19] labels val: 642 patches, 358,121 annotated pixels mapped 15 -> 6 classes
+[2026-12-09 15:26:31] labels test: 728 patches, 361,147 annotated pixels mapped 15 -> 6 classes
+[2026-12-09 15:26:32] consolidated counts:
+ consolidated_id    consolidated_name                                                  original_classes  train  train_%_of_used    val  val_%_of_used   test  test_%_of_used  total
+               0              Ignored                                                                        0              NaN      0            NaN      0             NaN      0
+               1        Marine Debris                                                     Marine Debris   2561            0.336   1162          0.324    973           0.269   4696
+               2            Oil Spill                                                         Oil Spill 140584           18.452  42456         11.855  51528          14.268 234568
+               3                Algae                            Dense Sargassum, Sparse Floating Algae   4397            0.577   1794          0.501   3089           0.855   9280
+               4                Water    Marine Water, Foam, Turbid Water, Shallow Water, Waves & Wakes 434451           57.023 175756         49.077 201153          55.698 811360
+               5 Sediment-Laden Water                                              Sediment-Laden Water 157242           20.638 125565         35.062  93254          25.822 376061
+               6       Non-Pollutants Natural Organic Material, Ship, Oil Platform, Jellyfish, Sea snot  22652            2.973  11388          3.180  11150           3.087  45190
+[2026-12-09 15:26:32] class distribution report written to ../../results_consolidated_11band\class_distribution
+[2026-12-09 15:26:32] device: cuda (NVIDIA GeForce RTX 2050)
+[2026-12-09 15:26:32] model summary: 11 input channels, 6 classes, 4,235,750 parameters
+[2026-12-09 15:27:12]   train: 200/1433 patches
+[2026-12-09 15:27:51]   train: 400/1433 patches
+[2026-12-09 15:28:31]   train: 600/1433 patches
+[2026-12-09 15:29:12]   train: 800/1433 patches
+[2026-12-09 15:29:53]   train: 1000/1433 patches
+[2026-12-09 15:30:34]   train: 1200/1433 patches
+[2026-12-09 15:31:15]   train: 1400/1433 patches
+[2026-12-09 15:31:21] train: 1433 patches loaded from the MADOS GeoTIFFs in 289s (3.63 GB in memory)
+[2026-12-09 15:32:02]   val: 200/642 patches
+[2026-12-09 15:32:46]   val: 400/642 patches
+[2026-12-09 15:33:32]   val: 600/642 patches
+[2026-12-09 15:33:42] val: 642 patches loaded from the MADOS GeoTIFFs in 140s (1.63 GB in memory)
+[2026-12-09 18:00:48] stages ['labels', 'model_summary', 'train', 'test', 'compare']; runs [1]; input 11 bands; classes 6; MADOS C:/PROJECT/marine_pollution_detection/MADOS; out ../../results_consolidated_11band
+[2026-12-09 18:00:48] mapping:
+ original_id            original_name  consolidated_id    consolidated_name              use
+           1            Marine Debris                1        Marine Debris train + evaluate
+           2          Dense Sargassum                3                Algae train + evaluate
+           3    Sparse Floating Algae                3                Algae train + evaluate
+           4 Natural Organic Material                6       Non-Pollutants train + evaluate
+           5                     Ship                6       Non-Pollutants train + evaluate
+           6                Oil Spill                2            Oil Spill train + evaluate
+           7             Marine Water                4                Water train + evaluate
+           8     Sediment-Laden Water                5 Sediment-Laden Water train + evaluate
+           9                     Foam                4                Water train + evaluate
+          10             Turbid Water                4                Water train + evaluate
+          11            Shallow Water                4                Water train + evaluate
+          12            Waves & Wakes                4                Water train + evaluate
+          13             Oil Platform                6       Non-Pollutants train + evaluate
+          14                Jellyfish                6       Non-Pollutants train + evaluate
+          15                 Sea snot                6       Non-Pollutants train + evaluate
+[2026-12-09 18:01:01] labels train: 1433 patches, 761,887 annotated pixels mapped 15 -> 6 classes
+[2026-12-09 18:01:04] labels val: 642 patches, 358,121 annotated pixels mapped 15 -> 6 classes
+[2026-12-09 18:01:11] labels test: 728 patches, 361,147 annotated pixels mapped 15 -> 6 classes
+[2026-12-09 18:01:12] consolidated counts:
+ consolidated_id    consolidated_name                                                  original_classes  train  train_%_of_used    val  val_%_of_used   test  test_%_of_used  total
+               0              Ignored                                                                        0              NaN      0            NaN      0             NaN      0
+               1        Marine Debris                                                     Marine Debris   2561            0.336   1162          0.324    973           0.269   4696
+               2            Oil Spill                                                         Oil Spill 140584           18.452  42456         11.855  51528          14.268 234568
+               3                Algae                            Dense Sargassum, Sparse Floating Algae   4397            0.577   1794          0.501   3089           0.855   9280
+               4                Water    Marine Water, Foam, Turbid Water, Shallow Water, Waves & Wakes 434451           57.023 175756         49.077 201153          55.698 811360
+               5 Sediment-Laden Water                                              Sediment-Laden Water 157242           20.638 125565         35.062  93254          25.822 376061
+               6       Non-Pollutants Natural Organic Material, Ship, Oil Platform, Jellyfish, Sea snot  22652            2.973  11388          3.180  11150           3.087  45190
+[2026-12-09 18:01:12] class distribution report written to ../../results_consolidated_11band\class_distribution
+[2026-12-09 18:01:12] device: cuda (NVIDIA GeForce RTX 2050)
+[2026-12-09 18:01:12] model summary: 11 input channels, 6 classes, 4,235,750 parameters
+[2026-12-09 18:01:35]   train: 200/1433 patches
+[2026-12-09 18:01:59]   train: 400/1433 patches
+[2026-12-09 18:02:36]   train: 600/1433 patches
+[2026-12-09 18:03:19]   train: 800/1433 patches
+[2026-12-09 18:04:01]   train: 1000/1433 patches
+[2026-12-09 18:04:44]   train: 1200/1433 patches
+[2026-12-09 18:05:25]   train: 1400/1433 patches
+[2026-12-09 18:05:32] train: 1433 patches loaded from the MADOS GeoTIFFs in 260s (3.63 GB in memory)
+[2026-12-09 18:06:18]   val: 200/642 patches
+[2026-12-09 18:07:03]   val: 400/642 patches
+[2026-12-09 18:07:49]   val: 600/642 patches
+[2026-12-09 18:07:59] val: 642 patches loaded from the MADOS GeoTIFFs in 146s (1.63 GB in memory)
+[2026-12-09 23:05:53]   test: 200/728 patches
+[2026-12-09 23:06:32]   test: 400/728 patches
+[2026-12-09 23:07:13]   test: 600/728 patches
+[2026-12-09 23:07:37] test: 728 patches loaded from the MADOS GeoTIFFs in 146s (1.85 GB in memory)
+[2026-12-09 23:16:17] compare: reference 19ch_6class: 1 confusion matrices
+[2026-12-09 23:16:17] compare: reference 11band_15class: 5 confusion matrices
+[2026-12-09 23:16:17] compare: reference 19ch_15class: 5 confusion matrices
+[2026-12-09 23:16:17] compare: reference rf_consolidated: 1 confusion matrices
+[2026-12-09 23:16:19] compare: 11-band consolidated MariNeXt (1 run(s)) test macro F1 81.8  -> ../../results_consolidated_11band\99_comparison
+[2026-12-09 23:16:19] done

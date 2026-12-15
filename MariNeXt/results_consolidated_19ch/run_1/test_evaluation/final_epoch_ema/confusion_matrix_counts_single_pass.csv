@@ -1,0 +1,7 @@
+ground_truth \ predicted,Marine Debris,Oil Spill,Algae,Water,Sediment-Laden Water,Non-Pollutants
+Marine Debris,791,0,4,29,0,149
+Oil Spill,118,44190,0,7133,58,29
+Algae,8,0,3005,71,0,5
+Water,707,9656,43,185554,80,5113
+Sediment-Laden Water,0,0,0,0,93254,0
+Non-Pollutants,777,97,1,65,233,9977

@@ -1,0 +1,6 @@
+class,abbr,train_pixel_distribution_p,loss_weight_1/ln(1.03+p)
+Marine Debris,MD,0.005336197,28.79669932392072
+Algae,Algae,0.0053856317,28.757160114118346
+Water,Water,0.5543987,2.1729447790682612
+Sediment-Laden Water,SLWater,0.423861,2.672205085323801
+Non-Pollutants,NonPoll,0.011018436,24.87593144330563

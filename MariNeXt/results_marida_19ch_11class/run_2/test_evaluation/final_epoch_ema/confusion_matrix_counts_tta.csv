@@ -1,0 +1,12 @@
+ground_truth \ predicted,Marine Debris,Dense Sargassum,Sparse Sargassum,Natural Organic Material,Ship,Clouds,Marine Water,Sediment-Laden Water,Foam,Turbid Water,Shallow Water
+Marine Debris,314,0,6,4,1,0,55,0,0,1,0
+Dense Sargassum,5,672,83,0,0,0,0,0,0,0,0
+Sparse Sargassum,22,54,805,0,0,0,0,0,0,0,0
+Natural Organic Material,43,0,1,0,0,0,5,0,0,0,0
+Ship,103,0,0,14,1027,0,15,6,0,9,0
+Clouds,68,0,11,3,51,28233,4408,0,0,0,69
+Marine Water,552,0,8,4,207,369,24973,0,0,4504,2
+Sediment-Laden Water,0,0,0,0,0,0,0,93037,0,0,0
+Foam,5,0,0,0,47,28,0,3,304,0,0
+Turbid Water,2,0,0,0,25,0,1779,73,0,30345,2
+Shallow Water,0,0,0,0,0,17,177,0,0,155,2157

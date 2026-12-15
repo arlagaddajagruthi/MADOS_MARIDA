@@ -1,0 +1,49 @@
+{
+  "seed": 1,
+  "in_chans": 19,
+  "n_parameters": 4238187,
+  "hyper_parameters": {
+    "epochs": 80,
+    "batch": 5,
+    "lr": 0.0002,
+    "weight_decay": 0.0,
+    "lr_steps": [
+      45,
+      65
+    ],
+    "lr_gamma": 0.1,
+    "weight_param": 1.03,
+    "label_smoothing": 0.0,
+    "vscp": true,
+    "ema": true,
+    "ema_decay": 0.999,
+    "clip_grad": null,
+    "eval_every": 1,
+    "selection_metric": "macro_f1",
+    "snapshot_epochs": [
+      45
+    ]
+  },
+  "train_patches": 694,
+  "val_patches": 328,
+  "batches_per_epoch": 138,
+  "effective_batch_with_vscp": 7,
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 2050",
+  "torch": "2.11.0+cu128",
+  "amp": false,
+  "num_workers": 0,
+  "class_weights": [
+    29.46185874938965,
+    31.72195053100586,
+    31.228097915649414,
+    32.05938720703125,
+    27.05079460144043,
+    5.978860378265381,
+    4.26024866104126,
+    3.0406301021575928,
+    32.659889221191406,
+    4.789552688598633,
+    16.557159423828125
+  ]
+}

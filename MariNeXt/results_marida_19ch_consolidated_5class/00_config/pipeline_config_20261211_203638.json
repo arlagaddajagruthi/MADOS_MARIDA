@@ -1,0 +1,220 @@
+{
+  "command": "run_pipeline.py",
+  "arguments": {
+    "runs": [
+      1
+    ],
+    "stages": [
+      "all"
+    ],
+    "out": "C:\\PROJECT\\baseline-shap-analysis\\MariNeXt\\results_marida_19ch_consolidated_5class",
+    "epochs": 80,
+    "max_patches": 0,
+    "keep_resume": false
+  },
+  "experiment": "MariNeXt 19ch on MARIDA, 5 consolidated classes",
+  "data_root": "C:/PROJECT/marine_pollution_detection/MARIDA",
+  "features": [
+    "B1",
+    "B2",
+    "B3",
+    "B4",
+    "B5",
+    "B6",
+    "B7",
+    "B8",
+    "B8A",
+    "B11",
+    "B12",
+    "NDVI",
+    "FAI",
+    "FDI",
+    "SI",
+    "NDWI",
+    "NRD",
+    "NDMI",
+    "BSI"
+  ],
+  "in_chans": 19,
+  "patch": 256,
+  "normalisation": "NaN -> band mean; 8 indices from the imputed reflectance; (x - FEATURE_MEAN) / FEATURE_STD, indices clipped to +-Z_CLIP; statistics of the MARIDA training split",
+  "indices": {
+    "NDVI": [
+      "Normalized Difference Vegetation Index",
+      "(B8 - B4) / (B8 + B4)",
+      "Tucker (1979)"
+    ],
+    "FAI": [
+      "Floating Algae Index",
+      "B8 - [B4 + (B11 - B4) * (833 - 665) / (1610 - 665)]",
+      "Hu (2009)"
+    ],
+    "FDI": [
+      "Floating Debris Index",
+      "B8 - [B6 + (B11 - B6) * (833 - 665) / (1610 - 665) * 10]",
+      "Biermann et al. (2020)"
+    ],
+    "SI": [
+      "Shadow Index",
+      "((1 - B2) * (1 - B3) * (1 - B4)) ^ (1/3)",
+      "Rikimaru et al. (2002)"
+    ],
+    "NDWI": [
+      "Normalized Difference Water Index",
+      "(B3 - B8) / (B3 + B8)",
+      "McFeeters (1996)"
+    ],
+    "NRD": [
+      "Normalized Difference Red-Edge (NDRE)",
+      "(B8 - B5) / (B8 + B5)",
+      "Barnes et al. (2000)"
+    ],
+    "NDMI": [
+      "Normalized Difference Moisture Index",
+      "(B8 - B11) / (B8 + B11)",
+      "Gao (1996)"
+    ],
+    "BSI": [
+      "Bare Soil Index",
+      "((B11 + B4) - (B8 + B2)) / ((B11 + B4) + (B8 + B2))",
+      "Rikimaru et al. (2002)"
+    ]
+  },
+  "index_mean": [
+    -0.13732436299324036,
+    0.004160569980740547,
+    0.019333379343152046,
+    0.9599392414093018,
+    0.3063419461250305,
+    -0.06287222355604172,
+    0.25033268332481384,
+    -0.2951126992702484
+  ],
+  "index_std": [
+    0.21133093535900116,
+    0.04649993032217026,
+    0.04665113985538483,
+    0.047738898545503616,
+    0.264989972114563,
+    0.15571235120296478,
+    0.18254481256008148,
+    0.1610143631696701
+  ],
+  "z_clip": 10.0,
+  "bands_mean": [
+    0.0519758015871048,
+    0.04783983156085014,
+    0.040568020194768906,
+    0.03163570910692215,
+    0.029726069420576096,
+    0.034574419260025024,
+    0.03875049948692322,
+    0.034364379942417145,
+    0.039211321622133255,
+    0.023581240326166153,
+    0.01588815078139305
+  ],
+  "bands_std": [
+    0.04725893959403038,
+    0.04743809998035431,
+    0.046990398317575455,
+    0.049673788249492645,
+    0.04946785047650337,
+    0.06458354741334915,
+    0.07594911009073257,
+    0.07120245695114136,
+    0.08251053839921951,
+    0.051114700734615326,
+    0.035244181752204895
+  ],
+  "classes": [
+    "Marine Debris",
+    "Algae",
+    "Water",
+    "Sediment-Laden Water",
+    "Non-Pollutants"
+  ],
+  "original_classes": {
+    "1": "Marine Debris",
+    "2": "Dense Sargassum",
+    "3": "Sparse Sargassum",
+    "4": "Natural Organic Material",
+    "5": "Ship",
+    "6": "Clouds",
+    "7": "Marine Water",
+    "8": "Sediment-Laden Water",
+    "9": "Foam",
+    "10": "Turbid Water",
+    "11": "Shallow Water",
+    "12": "Waves",
+    "13": "Cloud Shadows",
+    "14": "Wakes",
+    "15": "Mixed Water"
+  },
+  "mapping_original_to_target": {
+    "1": 1,
+    "2": 2,
+    "3": 2,
+    "7": 3,
+    "10": 3,
+    "11": 3,
+    "15": 3,
+    "9": 3,
+    "12": 3,
+    "14": 3,
+    "13": 3,
+    "8": 4,
+    "4": 5,
+    "5": 5,
+    "6": 0
+  },
+  "class_distribution_for_loss": [
+    0.005336197093129158,
+    0.005385631695389748,
+    0.5543987154960632,
+    0.42386099696159363,
+    0.011018436402082443
+  ],
+  "training": {
+    "epochs": 80,
+    "batch": 5,
+    "lr": 0.0002,
+    "weight_decay": 0.0,
+    "lr_steps": [
+      45,
+      65
+    ],
+    "lr_gamma": 0.1,
+    "weight_param": 1.03,
+    "label_smoothing": 0.0,
+    "vscp": true,
+    "ema": true,
+    "ema_decay": 0.999,
+    "clip_grad": null,
+    "eval_every": 1,
+    "selection_metric": "macro_f1",
+    "snapshot_epochs": [
+      45
+    ]
+  },
+  "run_seeds": {
+    "1": 0
+  },
+  "num_workers": 0,
+  "python": "3.13.18",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "torch": "2.11.0+cu128",
+  "cuda": "12.8",
+  "gpu": "NVIDIA GeForce RTX 2050",
+  "code_sha256_16": {
+    "config.py": "1e41c71a2fa2b79f",
+    "data.py": "f03e0c60df8bcf9d",
+    "engine.py": "5144d1080a4e199e",
+    "eval_utils.py": "9caf2bf2bab76720",
+    "metrics.py": "b95be574cf36f579",
+    "model.py": "baf034d06f7f29d1",
+    "run_pipeline.py": "94364dd851a3818f",
+    "spectral_indices.py": "9f958aa0676de578",
+    "visualize.py": "0716c49f2f3a8606"
+  }
+}

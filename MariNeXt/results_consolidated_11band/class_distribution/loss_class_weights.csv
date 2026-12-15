@@ -1,0 +1,7 @@
+class,abbr,pixel_distribution_p,loss_weight_1/ln(1.03+p)
+Marine Debris,MD,0.00336,30.473284621956
+Oil Spill,Oil,0.18452,5.145384323787391
+Algae,Algae,0.0057699997,28.45345957187565
+Water,Water,0.57024,2.126964324294853
+Sediment-Laden Water,SLWater,0.20638,4.712807387514144
+Non-Pollutants,NonPoll,0.02973,17.237171561856037
