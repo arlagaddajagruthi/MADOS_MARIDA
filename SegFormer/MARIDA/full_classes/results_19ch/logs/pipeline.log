@@ -1,0 +1,51 @@
+[2026-12-17 03:34:26] SegFormer-B0 on MARIDA, 11 classes: SegFormer-B0, bands11_indices8 (19 channels); stages ['labels', 'model_summary', 'train', 'test', 'compare']; runs [1]; out C:\PROJECT\baseline-shap-analysis\SegFormer\MARIDA\full_classes\results_19ch
+[2026-12-17 03:34:26] mapping:
+ original_id            original_name  target_id              target_name              use
+           1            Marine Debris          1            Marine Debris train + evaluate
+           2          Dense Sargassum          2          Dense Sargassum train + evaluate
+           3         Sparse Sargassum          3         Sparse Sargassum train + evaluate
+           4 Natural Organic Material          4 Natural Organic Material train + evaluate
+           5                     Ship          5                     Ship train + evaluate
+           6                   Clouds          6                   Clouds train + evaluate
+           7             Marine Water          7             Marine Water train + evaluate
+           8     Sediment-Laden Water          8     Sediment-Laden Water train + evaluate
+           9                     Foam          9                     Foam train + evaluate
+          10             Turbid Water         10             Turbid Water train + evaluate
+          11            Shallow Water         11            Shallow Water train + evaluate
+          12                    Waves          7             Marine Water train + evaluate
+          13            Cloud Shadows          7             Marine Water train + evaluate
+          14                    Wakes          7             Marine Water train + evaluate
+          15              Mixed Water          7             Marine Water train + evaluate
+[2026-12-17 03:34:29] labels train: 694 patches, 429,412 pixels used (0 ignored)
+[2026-12-17 03:34:30] labels val: 328 patches, 213,102 pixels used (0 ignored)
+[2026-12-17 03:34:31] labels test: 359 patches, 194,863 pixels used (0 ignored)
+[2026-12-17 03:34:31] training-split pixel counts of dataset_info.py verified against the labels
+[2026-12-17 03:34:32] class counts:
+ target_id              target_name                                       original_classes  train  train_%    val  val_%  test  test_%  total
+         1            Marine Debris                                          Marine Debris   1943    0.452   1075  0.504   381   0.196   3399
+         2          Dense Sargassum                                        Dense Sargassum    870    0.203   1167  0.548   760   0.390   2797
+         3         Sparse Sargassum                                       Sparse Sargassum   1091    0.254    385  0.181   881   0.452   2357
+         4 Natural Organic Material                               Natural Organic Material    723    0.168     92  0.043    49   0.025    864
+         5                     Ship                                                   Ship   3289    0.766   1340  0.629  1174   0.602   5803
+         6                   Clouds                                                 Clouds  65295   15.206  19262  9.039 32843  16.854 117400
+         7             Marine Water Marine Water, Waves, Cloud Shadows, Wakes, Mixed Water 100725   23.456  24270 11.389 30619  15.713 155614
+         8     Sediment-Laden Water                                   Sediment-Laden Water 154335   35.941 125565 58.922 93037  47.745 372937
+         9                     Foam                                                   Foam    469    0.109    369  0.173   387   0.199   1225
+        10             Turbid Water                                           Turbid Water  86820   20.218  38566 18.097 32226  16.538 157612
+        11            Shallow Water                                          Shallow Water  13852    3.226   1011  0.474  2506   1.286  17369
+[2026-12-17 03:34:32] device: cuda (NVIDIA GeForce RTX 2050)
+[2026-12-17 03:34:37] model summary: SegFormer-B0, 19 input channels, 11 classes, 3,742,059 parameters
+[2026-12-17 03:34:41]   train: 200/694 patches
+[2026-12-17 03:34:45]   train: 400/694 patches
+[2026-12-17 03:34:49]   train: 600/694 patches
+[2026-12-17 03:34:52] train: 694 patches loaded from the MARIDA GeoTIFFs in 15s (3.46 GB in memory, 19 channels)
+[2026-12-17 03:34:57]   val: 200/328 patches
+[2026-12-17 03:35:00] val: 328 patches loaded from the MARIDA GeoTIFFs in 8s (1.63 GB in memory, 19 channels)
+[2026-12-17 05:42:53]   test: 200/359 patches
+[2026-12-17 05:42:57] test: 359 patches loaded from the MARIDA GeoTIFFs in 9s (1.79 GB in memory, 19 channels)
+[2026-12-17 05:47:26] compare: reference "SegFormer-B0, 11 Sentinel-2 bands (11 classes)": no results yet - skipped
+[2026-12-17 05:47:26] compare: reference "MariNeXt 19ch, 11 classes": 5 run(s)
+[2026-12-17 05:47:26] compare: reference "MariNeXt 11-band, 11 classes": 5 run(s)
+[2026-12-17 05:47:26] compare: reference "Random Forest 25 features, 11 classes": 1 run(s)
+[2026-12-17 05:47:27] compare: SegFormer (1 run(s)) test macro F1 75.5  -> C:\PROJECT\baseline-shap-analysis\SegFormer\MARIDA\full_classes\results_19ch\99_comparison
+[2026-12-17 05:47:27] done

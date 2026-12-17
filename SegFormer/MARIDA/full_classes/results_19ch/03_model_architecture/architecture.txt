@@ -1,0 +1,257 @@
+SegFormer(
+  (net): SegformerForSemanticSegmentation(
+    (segformer): SegformerModel(
+      (stages): ModuleList(
+        (0): SegformerStage(
+          (patch_embeddings): SegformerOverlapPatchEmbeddings(
+            (proj): Conv2d(19, 32, kernel_size=(7, 7), stride=(4, 4), padding=(3, 3))
+            (layer_norm): LayerNorm((32,), eps=1e-05, elementwise_affine=True)
+          )
+          (blocks): ModuleList(
+            (0): SegformerLayer(
+              (layernorm_before): LayerNorm((32,), eps=1e-05, elementwise_affine=True)
+              (attention): SegformerAttention(
+                (q_proj): Linear(in_features=32, out_features=32, bias=True)
+                (k_proj): Linear(in_features=32, out_features=32, bias=True)
+                (v_proj): Linear(in_features=32, out_features=32, bias=True)
+                (o_proj): Linear(in_features=32, out_features=32, bias=True)
+                (sequence_reduction): SegformerSequenceReduction(
+                  (sequence_reduction): Conv2d(32, 32, kernel_size=(8, 8), stride=(8, 8))
+                  (layer_norm): LayerNorm((32,), eps=1e-05, elementwise_affine=True)
+                )
+              )
+              (drop_path): Identity()
+              (layernorm_after): LayerNorm((32,), eps=1e-05, elementwise_affine=True)
+              (mlp): SegformerMixMLP(
+                (fc1): Linear(in_features=32, out_features=128, bias=True)
+                (dwconv): SegformerDepthWiseConv(
+                  (dwconv): Conv2d(128, 128, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), groups=128)
+                )
+                (activation_fn): GELUActivation()
+                (fc2): Linear(in_features=128, out_features=32, bias=True)
+                (dropout): Dropout(p=0.0, inplace=False)
+              )
+              (hidden_dropout): Dropout(p=0.0, inplace=False)
+            )
+            (1): SegformerLayer(
+              (layernorm_before): LayerNorm((32,), eps=1e-05, elementwise_affine=True)
+              (attention): SegformerAttention(
+                (q_proj): Linear(in_features=32, out_features=32, bias=True)
+                (k_proj): Linear(in_features=32, out_features=32, bias=True)
+                (v_proj): Linear(in_features=32, out_features=32, bias=True)
+                (o_proj): Linear(in_features=32, out_features=32, bias=True)
+                (sequence_reduction): SegformerSequenceReduction(
+                  (sequence_reduction): Conv2d(32, 32, kernel_size=(8, 8), stride=(8, 8))
+                  (layer_norm): LayerNorm((32,), eps=1e-05, elementwise_affine=True)
+                )
+              )
+              (drop_path): SegformerDropPath(p=0.014285714285714287)
+              (layernorm_after): LayerNorm((32,), eps=1e-05, elementwise_affine=True)
+              (mlp): SegformerMixMLP(
+                (fc1): Linear(in_features=32, out_features=128, bias=True)
+                (dwconv): SegformerDepthWiseConv(
+                  (dwconv): Conv2d(128, 128, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), groups=128)
+                )
+                (activation_fn): GELUActivation()
+                (fc2): Linear(in_features=128, out_features=32, bias=True)
+                (dropout): Dropout(p=0.0, inplace=False)
+              )
+              (hidden_dropout): Dropout(p=0.0, inplace=False)
+            )
+          )
+          (layer_norm): LayerNorm((32,), eps=1e-05, elementwise_affine=True)
+        )
+        (1): SegformerStage(
+          (patch_embeddings): SegformerOverlapPatchEmbeddings(
+            (proj): Conv2d(32, 64, kernel_size=(3, 3), stride=(2, 2), padding=(1, 1))
+            (layer_norm): LayerNorm((64,), eps=1e-05, elementwise_affine=True)
+          )
+          (blocks): ModuleList(
+            (0): SegformerLayer(
+              (layernorm_before): LayerNorm((64,), eps=1e-05, elementwise_affine=True)
+              (attention): SegformerAttention(
+                (q_proj): Linear(in_features=64, out_features=64, bias=True)
+                (k_proj): Linear(in_features=64, out_features=64, bias=True)
+                (v_proj): Linear(in_features=64, out_features=64, bias=True)
+                (o_proj): Linear(in_features=64, out_features=64, bias=True)
+                (sequence_reduction): SegformerSequenceReduction(
+                  (sequence_reduction): Conv2d(64, 64, kernel_size=(4, 4), stride=(4, 4))
+                  (layer_norm): LayerNorm((64,), eps=1e-05, elementwise_affine=True)
+                )
+              )
+              (drop_path): SegformerDropPath(p=0.028571428571428574)
+              (layernorm_after): LayerNorm((64,), eps=1e-05, elementwise_affine=True)
+              (mlp): SegformerMixMLP(
+                (fc1): Linear(in_features=64, out_features=256, bias=True)
+                (dwconv): SegformerDepthWiseConv(
+                  (dwconv): Conv2d(256, 256, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), groups=256)
+                )
+                (activation_fn): GELUActivation()
+                (fc2): Linear(in_features=256, out_features=64, bias=True)
+                (dropout): Dropout(p=0.0, inplace=False)
+              )
+              (hidden_dropout): Dropout(p=0.0, inplace=False)
+            )
+            (1): SegformerLayer(
+              (layernorm_before): LayerNorm((64,), eps=1e-05, elementwise_affine=True)
+              (attention): SegformerAttention(
+                (q_proj): Linear(in_features=64, out_features=64, bias=True)
+                (k_proj): Linear(in_features=64, out_features=64, bias=True)
+                (v_proj): Linear(in_features=64, out_features=64, bias=True)
+                (o_proj): Linear(in_features=64, out_features=64, bias=True)
+                (sequence_reduction): SegformerSequenceReduction(
+                  (sequence_reduction): Conv2d(64, 64, kernel_size=(4, 4), stride=(4, 4))
+                  (layer_norm): LayerNorm((64,), eps=1e-05, elementwise_affine=True)
+                )
+              )
+              (drop_path): SegformerDropPath(p=0.042857142857142864)
+              (layernorm_after): LayerNorm((64,), eps=1e-05, elementwise_affine=True)
+              (mlp): SegformerMixMLP(
+                (fc1): Linear(in_features=64, out_features=256, bias=True)
+                (dwconv): SegformerDepthWiseConv(
+                  (dwconv): Conv2d(256, 256, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), groups=256)
+                )
+                (activation_fn): GELUActivation()
+                (fc2): Linear(in_features=256, out_features=64, bias=True)
+                (dropout): Dropout(p=0.0, inplace=False)
+              )
+              (hidden_dropout): Dropout(p=0.0, inplace=False)
+            )
+          )
+          (layer_norm): LayerNorm((64,), eps=1e-05, elementwise_affine=True)
+        )
+        (2): SegformerStage(
+          (patch_embeddings): SegformerOverlapPatchEmbeddings(
+            (proj): Conv2d(64, 160, kernel_size=(3, 3), stride=(2, 2), padding=(1, 1))
+            (layer_norm): LayerNorm((160,), eps=1e-05, elementwise_affine=True)
+          )
+          (blocks): ModuleList(
+            (0): SegformerLayer(
+              (layernorm_before): LayerNorm((160,), eps=1e-05, elementwise_affine=True)
+              (attention): SegformerAttention(
+                (q_proj): Linear(in_features=160, out_features=160, bias=True)
+                (k_proj): Linear(in_features=160, out_features=160, bias=True)
+                (v_proj): Linear(in_features=160, out_features=160, bias=True)
+                (o_proj): Linear(in_features=160, out_features=160, bias=True)
+                (sequence_reduction): SegformerSequenceReduction(
+                  (sequence_reduction): Conv2d(160, 160, kernel_size=(2, 2), stride=(2, 2))
+                  (layer_norm): LayerNorm((160,), eps=1e-05, elementwise_affine=True)
+                )
+              )
+              (drop_path): SegformerDropPath(p=0.05714285714285715)
+              (layernorm_after): LayerNorm((160,), eps=1e-05, elementwise_affine=True)
+              (mlp): SegformerMixMLP(
+                (fc1): Linear(in_features=160, out_features=640, bias=True)
+                (dwconv): SegformerDepthWiseConv(
+                  (dwconv): Conv2d(640, 640, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), groups=640)
+                )
+                (activation_fn): GELUActivation()
+                (fc2): Linear(in_features=640, out_features=160, bias=True)
+                (dropout): Dropout(p=0.0, inplace=False)
+              )
+              (hidden_dropout): Dropout(p=0.0, inplace=False)
+            )
+            (1): SegformerLayer(
+              (layernorm_before): LayerNorm((160,), eps=1e-05, elementwise_affine=True)
+              (attention): SegformerAttention(
+                (q_proj): Linear(in_features=160, out_features=160, bias=True)
+                (k_proj): Linear(in_features=160, out_features=160, bias=True)
+                (v_proj): Linear(in_features=160, out_features=160, bias=True)
+                (o_proj): Linear(in_features=160, out_features=160, bias=True)
+                (sequence_reduction): SegformerSequenceReduction(
+                  (sequence_reduction): Conv2d(160, 160, kernel_size=(2, 2), stride=(2, 2))
+                  (layer_norm): LayerNorm((160,), eps=1e-05, elementwise_affine=True)
+                )
+              )
+              (drop_path): SegformerDropPath(p=0.07142857142857142)
+              (layernorm_after): LayerNorm((160,), eps=1e-05, elementwise_affine=True)
+              (mlp): SegformerMixMLP(
+                (fc1): Linear(in_features=160, out_features=640, bias=True)
+                (dwconv): SegformerDepthWiseConv(
+                  (dwconv): Conv2d(640, 640, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), groups=640)
+                )
+                (activation_fn): GELUActivation()
+                (fc2): Linear(in_features=640, out_features=160, bias=True)
+                (dropout): Dropout(p=0.0, inplace=False)
+              )
+              (hidden_dropout): Dropout(p=0.0, inplace=False)
+            )
+          )
+          (layer_norm): LayerNorm((160,), eps=1e-05, elementwise_affine=True)
+        )
+        (3): SegformerStage(
+          (patch_embeddings): SegformerOverlapPatchEmbeddings(
+            (proj): Conv2d(160, 256, kernel_size=(3, 3), stride=(2, 2), padding=(1, 1))
+            (layer_norm): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+          )
+          (blocks): ModuleList(
+            (0): SegformerLayer(
+              (layernorm_before): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+              (attention): SegformerAttention(
+                (q_proj): Linear(in_features=256, out_features=256, bias=True)
+                (k_proj): Linear(in_features=256, out_features=256, bias=True)
+                (v_proj): Linear(in_features=256, out_features=256, bias=True)
+                (o_proj): Linear(in_features=256, out_features=256, bias=True)
+              )
+              (drop_path): SegformerDropPath(p=0.08571428571428573)
+              (layernorm_after): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+              (mlp): SegformerMixMLP(
+                (fc1): Linear(in_features=256, out_features=1024, bias=True)
+                (dwconv): SegformerDepthWiseConv(
+                  (dwconv): Conv2d(1024, 1024, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), groups=1024)
+                )
+                (activation_fn): GELUActivation()
+                (fc2): Linear(in_features=1024, out_features=256, bias=True)
+                (dropout): Dropout(p=0.0, inplace=False)
+              )
+              (hidden_dropout): Dropout(p=0.0, inplace=False)
+            )
+            (1): SegformerLayer(
+              (layernorm_before): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+              (attention): SegformerAttention(
+                (q_proj): Linear(in_features=256, out_features=256, bias=True)
+                (k_proj): Linear(in_features=256, out_features=256, bias=True)
+                (v_proj): Linear(in_features=256, out_features=256, bias=True)
+                (o_proj): Linear(in_features=256, out_features=256, bias=True)
+              )
+              (drop_path): SegformerDropPath(p=0.1)
+              (layernorm_after): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+              (mlp): SegformerMixMLP(
+                (fc1): Linear(in_features=256, out_features=1024, bias=True)
+                (dwconv): SegformerDepthWiseConv(
+                  (dwconv): Conv2d(1024, 1024, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), groups=1024)
+                )
+                (activation_fn): GELUActivation()
+                (fc2): Linear(in_features=1024, out_features=256, bias=True)
+                (dropout): Dropout(p=0.0, inplace=False)
+              )
+              (hidden_dropout): Dropout(p=0.0, inplace=False)
+            )
+          )
+          (layer_norm): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+        )
+      )
+    )
+    (decode_head): SegformerDecodeHead(
+      (linear_projections): ModuleList(
+        (0): SegformerMLP(
+          (proj): Linear(in_features=32, out_features=256, bias=True)
+        )
+        (1): SegformerMLP(
+          (proj): Linear(in_features=64, out_features=256, bias=True)
+        )
+        (2): SegformerMLP(
+          (proj): Linear(in_features=160, out_features=256, bias=True)
+        )
+        (3): SegformerMLP(
+          (proj): Linear(in_features=256, out_features=256, bias=True)
+        )
+      )
+      (linear_fuse): Conv2d(1024, 256, kernel_size=(1, 1), stride=(1, 1), bias=False)
+      (batch_norm): BatchNorm2d(256, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+      (activation): ReLU()
+      (dropout): Dropout(p=0.1, inplace=False)
+      (classifier): Conv2d(256, 11, kernel_size=(1, 1), stride=(1, 1))
+    )
+  )
+)

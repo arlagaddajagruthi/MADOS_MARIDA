@@ -1,0 +1,31 @@
+{
+  "dataset": "MARIDA",
+  "experiment": "SegFormer-B0 on MARIDA, 11 classes",
+  "per_split": {
+    "train": {
+      "patches": 694,
+      "labelled_pixels": 429412,
+      "ignored_pixels": 0,
+      "unlabelled_pixels": 45052572,
+      "pixels_used": 429412,
+      "classes_absent": []
+    },
+    "val": {
+      "patches": 328,
+      "labelled_pixels": 213102,
+      "ignored_pixels": 0,
+      "unlabelled_pixels": 21282706,
+      "pixels_used": 213102,
+      "classes_absent": []
+    },
+    "test": {
+      "patches": 359,
+      "labelled_pixels": 194863,
+      "ignored_pixels": 0,
+      "unlabelled_pixels": 23332561,
+      "pixels_used": 194863,
+      "classes_absent": []
+    }
+  },
+  "counts_preserved": true
+}

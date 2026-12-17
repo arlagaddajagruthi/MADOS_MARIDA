@@ -1,0 +1,4 @@
+module,parameters
+encoder (MiT-B0),3344480
+decode_head (all-MLP),397579
+TOTAL,3742059
