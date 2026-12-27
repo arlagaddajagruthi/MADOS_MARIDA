@@ -1,0 +1,16 @@
+original_id,original_name,target_id,target_name,train,val,test,total
+1,Marine Debris,1,Marine Debris,1943,1075,381,3399
+2,Dense Sargassum,2,Dense Sargassum,870,1167,760,2797
+3,Sparse Sargassum,3,Sparse Sargassum,1091,385,881,2357
+4,Natural Organic Material,4,Natural Organic Material,723,92,49,864
+5,Ship,5,Ship,3289,1340,1174,5803
+6,Clouds,6,Clouds,65295,19262,32843,117400
+7,Marine Water,7,Marine Water,86877,18839,23443,129159
+8,Sediment-Laden Water,8,Sediment-Laden Water,154335,125565,93037,372937
+9,Foam,9,Foam,469,369,387,1225
+10,Turbid Water,10,Turbid Water,86820,38566,32226,157612
+11,Shallow Water,11,Shallow Water,13852,1011,2506,17369
+12,Waves,7,Marine Water,2975,987,1865,5827
+13,Cloud Shadows,7,Marine Water,5675,2404,3649,11728
+14,Wakes,7,Marine Water,4974,1946,1570,8490
+15,Mixed Water,7,Marine Water,224,94,92,410

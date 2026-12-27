@@ -1,0 +1,69 @@
+{
+  "patches": [
+    "4-3-18_50LLR_7",
+    "30-8-18_16PCC_22",
+    "30-8-18_16PCC_21"
+  ],
+  "shapes_without_batch": {
+    "encoder_stage1": [
+      32,
+      64,
+      64
+    ],
+    "encoder_stage2": [
+      64,
+      32,
+      32
+    ],
+    "encoder_stage3": [
+      160,
+      16,
+      16
+    ],
+    "encoder_stage4": [
+      256,
+      8,
+      8
+    ],
+    "logits_quarter_res": [
+      11,
+      64,
+      64
+    ]
+  },
+  "attention_shapes": {
+    "stage1_block1": [
+      4096,
+      64
+    ],
+    "stage1_block2": [
+      4096,
+      64
+    ],
+    "stage2_block1": [
+      1024,
+      64
+    ],
+    "stage2_block2": [
+      1024,
+      64
+    ],
+    "stage3_block1": [
+      256,
+      64
+    ],
+    "stage3_block2": [
+      256,
+      64
+    ],
+    "stage4_block1": [
+      64,
+      64
+    ],
+    "stage4_block2": [
+      64,
+      64
+    ]
+  },
+  "note": "arrays stored as float16; logits_quarter_res is upsampled x4 (bilinear) for the final prediction; attention maps are averaged over heads, shape (query tokens, key tokens after spatial reduction)"
+}

@@ -1,0 +1,16 @@
+original_id,original_name,target_id,target_name,use
+1,Marine Debris,1,Marine Debris,train + evaluate
+2,Dense Sargassum,2,Dense Sargassum,train + evaluate
+3,Sparse Sargassum,3,Sparse Sargassum,train + evaluate
+4,Natural Organic Material,4,Natural Organic Material,train + evaluate
+5,Ship,5,Ship,train + evaluate
+6,Clouds,6,Clouds,train + evaluate
+7,Marine Water,7,Marine Water,train + evaluate
+8,Sediment-Laden Water,8,Sediment-Laden Water,train + evaluate
+9,Foam,9,Foam,train + evaluate
+10,Turbid Water,10,Turbid Water,train + evaluate
+11,Shallow Water,11,Shallow Water,train + evaluate
+12,Waves,7,Marine Water,train + evaluate
+13,Cloud Shadows,7,Marine Water,train + evaluate
+14,Wakes,7,Marine Water,train + evaluate
+15,Mixed Water,7,Marine Water,train + evaluate
