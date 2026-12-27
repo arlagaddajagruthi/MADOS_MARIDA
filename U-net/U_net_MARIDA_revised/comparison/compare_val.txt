@@ -1,0 +1,151 @@
+               configuration  MD_precision  MD_recall   MD_f1  macro_precision  macro_recall  macro_f1  weighted_f1  mean_iou  overall_accuracy   kappa  MD_false_positives  MD_missed
+0                   Baseline        0.6890     0.8223  0.7498           0.9143        0.9100    0.9101       0.9952    0.8494            0.9952  0.9897                 399        191
+1           A threshold 0.60        0.7735     0.7721  0.7728           0.9244        0.9075    0.9157       0.9954    0.8570            0.9954  0.9903                 243        245
+2           D hard negatives        0.7972     0.8484  0.8220           0.9089        0.9409    0.9235       0.9959    0.8683            0.9958  0.9911                 232        163
+3  D hard negatives + T 0.50        0.8406     0.8288  0.8347           0.9143        0.9390    0.9252       0.9960    0.8709            0.9959  0.9912                 169        184
+4                C CE + Dice        0.7428     0.7684  0.7554           0.9069        0.9069    0.9066       0.9933    0.8436            0.9933  0.9858                 286        249
+5                    B focal        0.7464     0.7749  0.7604           0.8799        0.9137    0.8955       0.9836    0.8242            0.9834  0.9650                 283        242
+
+                configuration                 class  precision  recall      f1     iou  support
+0                    Baseline         Marine Debris     0.6890  0.8223  0.7498  0.5997     1075
+1                    Baseline                 Algae     0.9885  0.9420  0.9647  0.9318     1552
+2                    Baseline                 Water     0.9942  0.9956  0.9949  0.9898    64216
+3                    Baseline  Sediment-Laden Water     0.9998  0.9994  0.9996  0.9992   125565
+4                    Baseline        Non-Pollutants     0.8998  0.7905  0.8416  0.7266     1432
+5            A threshold 0.60         Marine Debris     0.7735  0.7721  0.7728  0.6297     1075
+6            A threshold 0.60                 Algae     0.9820  0.9504  0.9659  0.9341     1552
+7            A threshold 0.60                 Water     0.9934  0.9964  0.9949  0.9899    64216
+8            A threshold 0.60  Sediment-Laden Water     0.9998  0.9994  0.9996  0.9992   125565
+9            A threshold 0.60        Non-Pollutants     0.8734  0.8191  0.8454  0.7322     1432
+10           D hard negatives         Marine Debris     0.7972  0.8484  0.8220  0.6978     1075
+11           D hard negatives                 Algae     0.9855  0.9607  0.9729  0.9473     1552
+12           D hard negatives                 Water     0.9978  0.9934  0.9956  0.9913    64216
+13           D hard negatives  Sediment-Laden Water     0.9998  0.9998  0.9998  0.9996   125565
+14           D hard negatives        Non-Pollutants     0.7640  0.9022  0.8274  0.7056     1432
+15  D hard negatives + T 0.50         Marine Debris     0.8406  0.8288  0.8347  0.7162     1075
+16  D hard negatives + T 0.50                 Algae     0.9823  0.9671  0.9747  0.9506     1552
+17  D hard negatives + T 0.50                 Water     0.9976  0.9936  0.9956  0.9913    64216
+18  D hard negatives + T 0.50  Sediment-Laden Water     0.9998  0.9998  0.9998  0.9996   125565
+19  D hard negatives + T 0.50        Non-Pollutants     0.7514  0.9057  0.8214  0.6969     1432
+20                C CE + Dice         Marine Debris     0.7428  0.7684  0.7554  0.6069     1075
+21                C CE + Dice                 Algae     0.9938  0.9356  0.9638  0.9302     1552
+22                C CE + Dice                 Water     0.9889  0.9952  0.9920  0.9842    64216
+23                C CE + Dice  Sediment-Laden Water     1.0000  0.9967  0.9983  0.9967   125565
+24                C CE + Dice        Non-Pollutants     0.8088  0.8387  0.8234  0.6999     1432
+25                    B focal         Marine Debris     0.7464  0.7749  0.7604  0.6134     1075
+26                    B focal                 Algae     0.9526  0.9459  0.9492  0.9034     1552
+27                    B focal                 Water     0.9634  0.9923  0.9776  0.9563    64216
+28                    B focal  Sediment-Laden Water     1.0000  0.9823  0.9911  0.9823   125565
+29                    B focal        Non-Pollutants     0.7370  0.8729  0.7992  0.6656     1432
+
+                          labelled_pixels  Baseline  A threshold 0.60  D hard negatives  D hard negatives + T 0.50  C CE + Dice  B focal
+Dense Sargassum                      1167         2                 0                 3                          3            6        3
+Sparse Sargassum                      385        18                 6                21                         10           29       19
+Natural Organic Material               92        86                70                76                         76           87       81
+Ship                                 1340        98                64                32                         27           72       54
+Marine Water                        18839         0                 0                 3                          0            3        5
+Sediment-Laden Water               125565         6                 2                 5                          2            0        6
+Foam                                  369       144                81                42                         23           28       34
+Turbid Water                        38566         1                 0                 0                          0            0        4
+Shallow Water                        1011         0                 0                 0                          0            0        0
+Waves                                 987         4                 1                 2                          0            6       21
+Cloud Shadows                        2404         0                 0                 5                          1            0        5
+Wakes                                1946        11                 6                11                          6           23       19
+Mixed Water                            94        29                13                32                         21           32       32
+Total                              192765       399               243               232                        169          286      283
+
+          MD_precision  MD_recall   MD_f1  macro_f1  NonPoll_precision  NonPoll_f1
+Baseline        0.6132     0.8385  0.7072    0.8997             0.8872      0.8364
+D               0.7535     0.8374  0.7931    0.9182             0.8064      0.8363
+C               0.5611     0.7950  0.6562    0.8858             0.9025      0.8307
+B               0.6196     0.8631  0.7212    0.8898             0.8112      0.7835
+
+              model  average_precision  precision_at_recall_0.75  precision_at_recall_0.8  precision_at_recall_0.82  precision_at_recall_0.85
+0          Baseline             0.8203                    0.7877                   0.7319                    0.6961                    0.6478
+1  D hard negatives             0.8607                    0.8849                   0.8661                    0.8481                    0.8110
+2       C CE + Dice             0.7748                    0.7792                   0.7125                    0.5544                    0.4405
+3           B focal             0.8244                    0.7980                   0.7472                    0.7153                    0.6595
+
+                configuration           against             metric  ci95_low  ci95_high  share_improved
+0            A threshold 0.60          Baseline       MD precision    0.0478     0.1348          1.0000
+1            A threshold 0.60          Baseline          MD recall   -0.0888    -0.0183          0.0000
+2            A threshold 0.60          Baseline              MD F1   -0.0061     0.0914          0.9220
+3            A threshold 0.60          Baseline           macro F1   -0.0053     0.0218          0.8930
+4            A threshold 0.60          Baseline  Non-Pollutants F1   -0.0218     0.0286          0.6625
+5            D hard negatives          Baseline       MD precision    0.0371     0.1671          0.9995
+6            D hard negatives          Baseline          MD recall   -0.0093     0.0447          0.9150
+7            D hard negatives          Baseline              MD F1    0.0279     0.1285          0.9995
+8            D hard negatives          Baseline           macro F1   -0.0176     0.0260          0.8415
+9            D hard negatives          Baseline  Non-Pollutants F1   -0.1511     0.0360          0.3460
+10  D hard negatives + T 0.50          Baseline       MD precision    0.0713     0.2415          1.0000
+11  D hard negatives + T 0.50          Baseline          MD recall   -0.0177     0.0196          0.7175
+12  D hard negatives + T 0.50          Baseline              MD F1    0.0373     0.1751          1.0000
+13  D hard negatives + T 0.50          Baseline           macro F1   -0.0145     0.0310          0.8890
+14  D hard negatives + T 0.50          Baseline  Non-Pollutants F1   -0.1597     0.0307          0.2885
+15                C CE + Dice          Baseline       MD precision   -0.0074     0.1266          0.9555
+16                C CE + Dice          Baseline          MD recall   -0.0731    -0.0259          0.0000
+17                C CE + Dice          Baseline              MD F1   -0.0330     0.0784          0.5810
+18                C CE + Dice          Baseline           macro F1   -0.0219     0.0085          0.1910
+19                C CE + Dice          Baseline  Non-Pollutants F1   -0.1204     0.0239          0.3120
+20                    B focal          Baseline       MD precision    0.0059     0.1095          0.9860
+21                    B focal          Baseline          MD recall   -0.1349     0.0291          0.1170
+22                    B focal          Baseline              MD F1   -0.0492     0.0730          0.6410
+23                    B focal          Baseline           macro F1   -0.0681     0.0034          0.0605
+24                    B focal          Baseline  Non-Pollutants F1   -0.1993     0.0127          0.0895
+25           D hard negatives  A threshold 0.60       MD precision   -0.0367     0.0641          0.8130
+26           D hard negatives  A threshold 0.60          MD recall    0.0218     0.1157          0.9970
+27           D hard negatives  A threshold 0.60              MD F1    0.0014     0.0834          0.9750
+28           D hard negatives  A threshold 0.60           macro F1   -0.0264     0.0213          0.6850
+29           D hard negatives  A threshold 0.60  Non-Pollutants F1   -0.1422     0.0276          0.2760
+30  D hard negatives + T 0.50  A threshold 0.60       MD precision    0.0120     0.1262          0.9905
+31  D hard negatives + T 0.50  A threshold 0.60          MD recall    0.0142     0.0916          0.9960
+32  D hard negatives + T 0.50  A threshold 0.60              MD F1    0.0236     0.1041          1.0000
+33  D hard negatives + T 0.50  A threshold 0.60           macro F1   -0.0208     0.0224          0.7695
+34  D hard negatives + T 0.50  A threshold 0.60  Non-Pollutants F1   -0.1514     0.0221          0.2225
+35                C CE + Dice  A threshold 0.60       MD precision   -0.0895     0.0139          0.0865
+36                C CE + Dice  A threshold 0.60          MD recall   -0.0461     0.0415          0.3725
+37                C CE + Dice  A threshold 0.60              MD F1   -0.0566     0.0126          0.1035
+38                C CE + Dice  A threshold 0.60           macro F1   -0.0337     0.0025          0.0490
+39                C CE + Dice  A threshold 0.60  Non-Pollutants F1   -0.1151     0.0231          0.2085
+40                    B focal  A threshold 0.60       MD precision   -0.0764     0.0050          0.0515
+41                    B focal  A threshold 0.60          MD recall   -0.1013     0.0955          0.4945
+42                    B focal  A threshold 0.60              MD F1   -0.0788     0.0453          0.3355
+43                    B focal  A threshold 0.60           macro F1   -0.0718    -0.0020          0.0120
+44                    B focal  A threshold 0.60  Non-Pollutants F1   -0.1962     0.0040          0.0435
+
+Baseline
+[[   884      1    118      0     72]
+ [    20   1462     70      0      0]
+ [   189     16  63935     22     54]
+ [     6      0     71 125488      0]
+ [   184      0    116      0   1132]]
+A threshold 0.60
+[[   830     10    153      0     82]
+ [     6   1475     71      0      0]
+ [   101     17  63987     23     88]
+ [     2      0     73 125490      0]
+ [   134      0    125      0   1173]]
+D hard negatives
+[[   912      0     77      0     86]
+ [    24   1491     12     25      0]
+ [    95     17  63791      0    313]
+ [     5      5     17 125538      0]
+ [   108      0     32      0   1292]]
+D hard negatives + T 0.50
+[[   891      2     91      0     91]
+ [    13   1501     13     25      0]
+ [    51     20  63807      0    338]
+ [     2      5     18 125540      0]
+ [   103      0     32      0   1297]]
+C CE + Dice
+[[   826      1    170      0     78]
+ [    35   1452     65      0      0]
+ [    92      8  63906      4    206]
+ [     0      0    411 125154      0]
+ [   159      0     72      0   1201]]
+B focal
+[[   833     10     97      0    135]
+ [    22   1468     62      0      0]
+ [   120     63  63721      1    311]
+ [     6      0   2214 123345      0]
+ [   135      0     47      0   1250]]

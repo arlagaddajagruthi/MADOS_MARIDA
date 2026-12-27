@@ -1,0 +1,95 @@
+{
+  "train": {
+    "labelled_pixels": 429412,
+    "pixels_per_original_class": [
+      1943,
+      870,
+      1091,
+      723,
+      3289,
+      65295,
+      86877,
+      154335,
+      469,
+      86820,
+      13852,
+      2975,
+      5675,
+      4974,
+      224
+    ],
+    "identical_to_RF_and_MariNeXt": true
+  },
+  "val": {
+    "labelled_pixels": 213102,
+    "pixels_per_original_class": [
+      1075,
+      1167,
+      385,
+      92,
+      1340,
+      19262,
+      18839,
+      125565,
+      369,
+      38566,
+      1011,
+      987,
+      2404,
+      1946,
+      94
+    ],
+    "identical_to_RF_and_MariNeXt": true
+  },
+  "test": {
+    "labelled_pixels": 194863,
+    "pixels_per_original_class": [
+      381,
+      760,
+      881,
+      49,
+      1174,
+      32843,
+      23443,
+      93037,
+      387,
+      32226,
+      2506,
+      1865,
+      3649,
+      1570,
+      92
+    ],
+    "identical_to_RF_and_MariNeXt": true
+  },
+  "pixels_touched_by_two_classes_of_one_old_group": [
+    {
+      "split": "train",
+      "patch": "22-3-20_18QWF_3",
+      "row": 33,
+      "col": 34,
+      "assigned_id": 7
+    },
+    {
+      "split": "val",
+      "patch": "11-6-18_16PCC_21",
+      "row": 134,
+      "col": 16,
+      "assigned_id": 7
+    },
+    {
+      "split": "test",
+      "patch": "30-8-18_16PCC_35",
+      "row": 172,
+      "col": 60,
+      "assigned_id": 7
+    },
+    {
+      "split": "test",
+      "patch": "30-8-18_16PCC_35",
+      "row": 174,
+      "col": 61,
+      "assigned_id": 7
+    }
+  ]
+}

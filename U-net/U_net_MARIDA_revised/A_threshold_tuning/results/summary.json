@@ -1,0 +1,129 @@
+{
+  "split": "validation only",
+  "pixels": 193840,
+  "baseline_checkpoint_sha256": "3cb37562afb630544ec433ae5274cb2fba0161110b92ec231e026bdaa05a7fb6",
+  "recall_floor": 0.77,
+  "grid": [
+    0.5,
+    0.55,
+    0.6,
+    0.65,
+    0.7,
+    0.75,
+    0.8,
+    0.85,
+    0.9,
+    0.95
+  ],
+  "selected_threshold": 0.6,
+  "relabelled_at_0.6": {
+    "relabelled": 210,
+    "now_correct": 108,
+    "true_debris_lost": 54,
+    "still_wrong_other_class": 48,
+    "new_label": {
+      "Algae": 23,
+      "Water": 99,
+      "Sediment-Laden Water": 3,
+      "Non-Pollutants": 85
+    }
+  },
+  "relabelled_at_selected": {
+    "relabelled": 210,
+    "now_correct": 108,
+    "true_debris_lost": 54,
+    "still_wrong_other_class": 48,
+    "new_label": {
+      "Algae": 23,
+      "Water": 99,
+      "Sediment-Laden Water": 3,
+      "Non-Pollutants": 85
+    }
+  },
+  "paired_scene_bootstrap_0.6_minus_baseline": {
+    "MD precision": {
+      "ci95": [
+        0.0478,
+        0.1348
+      ],
+      "share_of_resamples_improved": 1.0
+    },
+    "MD recall": {
+      "ci95": [
+        -0.0888,
+        -0.0183
+      ],
+      "share_of_resamples_improved": 0.0
+    },
+    "MD F1": {
+      "ci95": [
+        -0.0061,
+        0.0914
+      ],
+      "share_of_resamples_improved": 0.922
+    },
+    "macro F1": {
+      "ci95": [
+        -0.0053,
+        0.0218
+      ],
+      "share_of_resamples_improved": 0.893
+    },
+    "Algae F1": {
+      "ci95": [
+        -0.0286,
+        0.0302
+      ],
+      "share_of_resamples_improved": 0.6385
+    },
+    "Water F1": {
+      "ci95": [
+        -0.0005,
+        0.0006
+      ],
+      "share_of_resamples_improved": 0.596
+    },
+    "Sediment-Laden Water F1": {
+      "ci95": [
+        -0.0,
+        0.0
+      ],
+      "share_of_resamples_improved": 0.622
+    },
+    "Non-Pollutants F1": {
+      "ci95": [
+        -0.0218,
+        0.0286
+      ],
+      "share_of_resamples_improved": 0.6625
+    }
+  },
+  "leave_one_scene_out": {
+    "chosen_T_when_scene_left_out": {
+      "11-6-18_16PCC": 0.55,
+      "12-1-17_16PEC": 0.6,
+      "14-3-20_18QYF": 0.6,
+      "18-1-18_48PZC": 0.6,
+      "18-9-20_16PCC": 0.65,
+      "19-9-18_16PCC": 0.55,
+      "21-2-18_16PCC": 0.6,
+      "24-3-20_18QYF": 0.6,
+      "28-9-20_16PDC": 0.6,
+      "29-12-20_18QYF": null,
+      "29-8-17_51RVQ": 0.55,
+      "7-3-20_18QYG": 0.55
+    },
+    "held_out_MD_P_R_F1": [
+      0.7677902621722846,
+      0.7627906976744186,
+      0.7652823145123658
+    ],
+    "held_out_macro_f1": 0.9149070745258614,
+    "baseline_MD_P_R_F1": [
+      0.6890101325019485,
+      0.8223255813953488,
+      0.7497879558948262
+    ],
+    "baseline_macro_f1": 0.9101246865848784
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "dataset_path": "/home/claude/w/data/MARIDA_5Class",
+  "mapping_identical_to_RF": true,
+  "mapping_identical_to_MariNeXt": true,
+  "train": {
+    "patches": 694,
+    "patches_without_usable_label (only Clouds)": 32,
+    "labelled_pixels": 429412,
+    "ignored_clouds": 65295,
+    "unlabelled": 45052572,
+    "pixels_used": 364117,
+    "nan_band_values": 616,
+    "class_pixels": {
+      "Marine Debris": 1943,
+      "Algae": 1961,
+      "Water": 201866,
+      "Sediment-Laden Water": 154335,
+      "Non-Pollutants": 4012
+    }
+  },
+  "val": {
+    "patches": 328,
+    "patches_without_usable_label (only Clouds)": 7,
+    "labelled_pixels": 213102,
+    "ignored_clouds": 19262,
+    "unlabelled": 21282706,
+    "pixels_used": 193840,
+    "nan_band_values": 767784,
+    "class_pixels": {
+      "Marine Debris": 1075,
+      "Algae": 1552,
+      "Water": 64216,
+      "Sediment-Laden Water": 125565,
+      "Non-Pollutants": 1432
+    }
+  },
+  "test": {
+    "patches": 359,
+    "patches_without_usable_label (only Clouds)": 14,
+    "labelled_pixels": 194863,
+    "ignored_clouds": 32843,
+    "unlabelled": 23332561,
+    "pixels_used": 162020,
+    "nan_band_values": 211068,
+    "class_pixels": {
+      "Marine Debris": 381,
+      "Algae": 1641,
+      "Water": 65738,
+      "Sediment-Laden Water": 93037,
+      "Non-Pollutants": 1223
+    }
+  },
+  "counts_identical_to_RF_and_MariNeXt": true,
+  "official_band_mean_std_equal_training_split": true,
+  "shared_patches_train_val": 0,
+  "shared_scenes_train_val": 0,
+  "shared_patches_train_test": 0,
+  "shared_scenes_train_test": 0,
+  "shared_patches_val_test": 0,
+  "shared_scenes_val_test": 0
+}

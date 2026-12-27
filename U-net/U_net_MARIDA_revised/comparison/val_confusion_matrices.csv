@@ -1,0 +1,31 @@
+,,1 Marine Debris,2 Algae,3 Water,4 Sediment-Laden Water,5 Non-Pollutants
+Baseline,1 Marine Debris,884,1,118,0,72
+Baseline,2 Algae,20,1462,70,0,0
+Baseline,3 Water,189,16,63935,22,54
+Baseline,4 Sediment-Laden Water,6,0,71,125488,0
+Baseline,5 Non-Pollutants,184,0,116,0,1132
+A threshold 0.60,1 Marine Debris,830,10,153,0,82
+A threshold 0.60,2 Algae,6,1475,71,0,0
+A threshold 0.60,3 Water,101,17,63987,23,88
+A threshold 0.60,4 Sediment-Laden Water,2,0,73,125490,0
+A threshold 0.60,5 Non-Pollutants,134,0,125,0,1173
+D hard negatives,1 Marine Debris,912,0,77,0,86
+D hard negatives,2 Algae,24,1491,12,25,0
+D hard negatives,3 Water,95,17,63791,0,313
+D hard negatives,4 Sediment-Laden Water,5,5,17,125538,0
+D hard negatives,5 Non-Pollutants,108,0,32,0,1292
+D hard negatives + T 0.50,1 Marine Debris,891,2,91,0,91
+D hard negatives + T 0.50,2 Algae,13,1501,13,25,0
+D hard negatives + T 0.50,3 Water,51,20,63807,0,338
+D hard negatives + T 0.50,4 Sediment-Laden Water,2,5,18,125540,0
+D hard negatives + T 0.50,5 Non-Pollutants,103,0,32,0,1297
+C CE + Dice,1 Marine Debris,826,1,170,0,78
+C CE + Dice,2 Algae,35,1452,65,0,0
+C CE + Dice,3 Water,92,8,63906,4,206
+C CE + Dice,4 Sediment-Laden Water,0,0,411,125154,0
+C CE + Dice,5 Non-Pollutants,159,0,72,0,1201
+B focal,1 Marine Debris,833,10,97,0,135
+B focal,2 Algae,22,1468,62,0,0
+B focal,3 Water,120,63,63721,1,311
+B focal,4 Sediment-Laden Water,6,0,2214,123345,0
+B focal,5 Non-Pollutants,135,0,47,0,1250

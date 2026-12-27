@@ -1,0 +1,400 @@
+configuration,seed,confusion,scene,pixels
+Baseline,0,Debris as Algae,17-7-16_51PTS,1
+Baseline,0,Algae as Debris,27-1-19_16PCC,1
+Baseline,0,Algae as Debris,3-11-16_16PDC,2
+Baseline,0,Algae as Debris,30-8-18_16PCC,2
+Baseline,0,Water as Debris,12-12-20_16PCC,20
+Baseline,0,Water as Debris,14-11-18_48PZC,1
+Baseline,0,Water as Debris,14-9-18_16PCC,44
+Baseline,0,Water as Debris,15-11-20_16PCC,15
+Baseline,0,Water as Debris,16-2-18_16PEC,7
+Baseline,0,Water as Debris,19-9-18_16PDC,30
+Baseline,0,Water as Debris,27-1-19_16PCC,44
+Baseline,0,Water as Debris,27-1-19_16QED,40
+Baseline,0,Water as Debris,28-9-20_16PCC,2
+Baseline,0,Water as Debris,3-11-16_16PDC,17
+Baseline,0,Water as Debris,30-8-18_16PCC,41
+Baseline,0,Water as Debris,4-3-18_50LLR,230
+Baseline,0,Non-Pollutants as Debris,14-11-18_48PZC,7
+Baseline,0,Non-Pollutants as Debris,14-9-18_16PCC,10
+Baseline,0,Non-Pollutants as Debris,15-11-20_16PCC,24
+Baseline,0,Non-Pollutants as Debris,16-2-18_16PEC,6
+Baseline,0,Non-Pollutants as Debris,17-7-16_51PTS,12
+Baseline,0,Non-Pollutants as Debris,19-9-18_16PDC,6
+Baseline,0,Non-Pollutants as Debris,22-12-20_18QYF,2
+Baseline,0,Non-Pollutants as Debris,27-1-19_16PCC,22
+Baseline,0,Non-Pollutants as Debris,27-1-19_16QED,4
+Baseline,0,Non-Pollutants as Debris,28-9-20_16PCC,11
+Baseline,0,Non-Pollutants as Debris,3-11-16_16PDC,16
+Baseline,0,Non-Pollutants as Debris,30-8-18_16PCC,29
+Baseline,0,Non-Pollutants as Debris,4-3-18_50LLR,14
+Baseline,0,Water as Algae,22-12-20_18QYF,3
+Baseline,0,Water as Algae,27-1-19_16PCC,1
+Baseline,0,Water as Algae,27-1-19_16QED,1
+Baseline,0,Water as Algae,3-11-16_16PDC,8
+Baseline,0,Water as Algae,30-8-18_16PCC,2
+Baseline,0,Water as Algae,4-3-18_50LLR,2
+Baseline,0,Algae as Water,14-9-18_16PCC,19
+Baseline,0,Algae as Water,27-1-19_16PCC,2
+Baseline,0,Algae as Water,27-1-19_16QED,19
+Baseline,0,Algae as Water,30-8-18_16PCC,14
+Baseline,0,Debris as Water,12-12-20_16PCC,2
+Baseline,0,Debris as Water,15-11-20_16PCC,2
+Baseline,0,Debris as Water,18-5-19_51PTS,2
+Baseline,0,Debris as Water,19-9-18_16PDC,11
+Baseline,0,Debris as Water,27-1-19_16PCC,6
+Baseline,0,Debris as Water,28-9-20_16PCC,1
+Baseline,0,Debris as Water,3-11-16_16PDC,25
+Baseline,0,Debris as Water,30-8-18_16PCC,6
+Baseline,0,Debris as Water,4-3-18_50LLR,4
+Baseline,1,Debris as Algae,27-1-19_16PCC,1
+Baseline,1,Debris as Algae,4-3-18_50LLR,3
+Baseline,1,Algae as Debris,27-1-19_16PCC,1
+Baseline,1,Water as Debris,12-12-20_16PCC,1
+Baseline,1,Water as Debris,14-11-18_48PZC,1
+Baseline,1,Water as Debris,14-9-18_16PCC,19
+Baseline,1,Water as Debris,15-11-20_16PCC,18
+Baseline,1,Water as Debris,16-2-18_16PEC,21
+Baseline,1,Water as Debris,19-9-18_16PDC,27
+Baseline,1,Water as Debris,27-1-19_16PCC,45
+Baseline,1,Water as Debris,27-1-19_16QED,46
+Baseline,1,Water as Debris,28-9-20_16PCC,3
+Baseline,1,Water as Debris,3-11-16_16PDC,20
+Baseline,1,Water as Debris,30-8-18_16PCC,24
+Baseline,1,Water as Debris,4-3-18_50LLR,99
+Baseline,1,Non-Pollutants as Debris,14-11-18_48PZC,7
+Baseline,1,Non-Pollutants as Debris,15-11-20_16PCC,20
+Baseline,1,Non-Pollutants as Debris,16-2-18_16PEC,5
+Baseline,1,Non-Pollutants as Debris,17-7-16_51PTS,19
+Baseline,1,Non-Pollutants as Debris,22-12-20_18QYF,2
+Baseline,1,Non-Pollutants as Debris,27-1-19_16PCC,22
+Baseline,1,Non-Pollutants as Debris,27-1-19_16QED,16
+Baseline,1,Non-Pollutants as Debris,28-9-20_16PCC,10
+Baseline,1,Non-Pollutants as Debris,3-11-16_16PDC,22
+Baseline,1,Non-Pollutants as Debris,30-8-18_16PCC,34
+Baseline,1,Non-Pollutants as Debris,4-3-18_50LLR,10
+Baseline,1,Water as Algae,14-11-18_48PZC,1
+Baseline,1,Water as Algae,16-2-18_16PEC,13
+Baseline,1,Water as Algae,22-12-20_18QYF,6
+Baseline,1,Water as Algae,27-1-19_16PCC,4
+Baseline,1,Water as Algae,27-1-19_16QED,3
+Baseline,1,Water as Algae,3-11-16_16PDC,6
+Baseline,1,Water as Algae,30-8-18_16PCC,5
+Baseline,1,Water as Algae,4-3-18_50LLR,3
+Baseline,1,Algae as Water,14-9-18_16PCC,5
+Baseline,1,Algae as Water,27-1-19_16PCC,1
+Baseline,1,Algae as Water,27-1-19_16QED,5
+Baseline,1,Algae as Water,30-8-18_16PCC,12
+Baseline,1,Debris as Water,12-12-20_16PCC,1
+Baseline,1,Debris as Water,18-5-19_51PTS,4
+Baseline,1,Debris as Water,19-9-18_16PDC,18
+Baseline,1,Debris as Water,27-1-19_16PCC,1
+Baseline,1,Debris as Water,28-9-20_16PCC,3
+Baseline,1,Debris as Water,3-11-16_16PDC,16
+Baseline,1,Debris as Water,30-8-18_16PCC,4
+Baseline,1,Debris as Water,4-3-18_50LLR,1
+Baseline,2,Algae as Debris,14-9-18_16PCC,11
+Baseline,2,Algae as Debris,3-11-16_16PDC,13
+Baseline,2,Algae as Debris,30-8-18_16PCC,2
+Baseline,2,Algae as Sediment,14-9-18_16PCC,7
+Baseline,2,Algae as Sediment,30-8-18_16PCC,1
+Baseline,2,Water as Debris,12-12-20_16PCC,4
+Baseline,2,Water as Debris,14-9-18_16PCC,20
+Baseline,2,Water as Debris,15-11-20_16PCC,4
+Baseline,2,Water as Debris,16-2-18_16PEC,7
+Baseline,2,Water as Debris,19-9-18_16PDC,29
+Baseline,2,Water as Debris,27-1-19_16PCC,30
+Baseline,2,Water as Debris,27-1-19_16QED,15
+Baseline,2,Water as Debris,28-9-20_16PCC,3
+Baseline,2,Water as Debris,3-11-16_16PDC,14
+Baseline,2,Water as Debris,30-8-18_16PCC,56
+Baseline,2,Water as Debris,4-3-18_50LLR,84
+Baseline,2,Non-Pollutants as Debris,14-11-18_48PZC,2
+Baseline,2,Non-Pollutants as Debris,15-11-20_16PCC,17
+Baseline,2,Non-Pollutants as Debris,16-2-18_16PEC,1
+Baseline,2,Non-Pollutants as Debris,17-7-16_51PTS,21
+Baseline,2,Non-Pollutants as Debris,19-9-18_16PDC,6
+Baseline,2,Non-Pollutants as Debris,22-12-20_18QYF,2
+Baseline,2,Non-Pollutants as Debris,27-1-19_16PCC,17
+Baseline,2,Non-Pollutants as Debris,27-1-19_16QED,1
+Baseline,2,Non-Pollutants as Debris,28-9-20_16PCC,5
+Baseline,2,Non-Pollutants as Debris,3-11-16_16PDC,15
+Baseline,2,Non-Pollutants as Debris,30-8-18_16PCC,22
+Baseline,2,Non-Pollutants as Debris,4-3-18_50LLR,4
+Baseline,2,Water as Algae,27-1-19_16QED,1
+Baseline,2,Water as Algae,3-11-16_16PDC,1
+Baseline,2,Water as Algae,30-8-18_16PCC,1
+Baseline,2,Algae as Water,27-1-19_16PCC,1
+Baseline,2,Algae as Water,27-1-19_16QED,4
+Baseline,2,Algae as Water,30-8-18_16PCC,11
+Baseline,2,Debris as Water,12-12-20_16PCC,3
+Baseline,2,Debris as Water,18-5-19_51PTS,1
+Baseline,2,Debris as Water,19-9-18_16PDC,9
+Baseline,2,Debris as Water,27-1-19_16PCC,7
+Baseline,2,Debris as Water,28-9-20_16PCC,1
+Baseline,2,Debris as Water,3-11-16_16PDC,17
+Baseline,2,Debris as Water,30-8-18_16PCC,3
+Baseline,2,Debris as Water,4-3-18_50LLR,4
+D,0,Algae as Debris,27-1-19_16QED,2
+D,0,Algae as Debris,3-11-16_16PDC,2
+D,0,Algae as Debris,30-8-18_16PCC,2
+D,0,Water as Debris,12-12-20_16PCC,2
+D,0,Water as Debris,14-11-18_48PZC,5
+D,0,Water as Debris,14-9-18_16PCC,14
+D,0,Water as Debris,15-11-20_16PCC,32
+D,0,Water as Debris,16-2-18_16PEC,8
+D,0,Water as Debris,19-9-18_16PDC,13
+D,0,Water as Debris,27-1-19_16PCC,47
+D,0,Water as Debris,27-1-19_16QED,37
+D,0,Water as Debris,28-9-20_16PCC,2
+D,0,Water as Debris,3-11-16_16PDC,25
+D,0,Water as Debris,30-8-18_16PCC,15
+D,0,Water as Debris,4-3-18_50LLR,135
+D,0,Non-Pollutants as Debris,14-11-18_48PZC,8
+D,0,Non-Pollutants as Debris,15-11-20_16PCC,17
+D,0,Non-Pollutants as Debris,16-2-18_16PEC,1
+D,0,Non-Pollutants as Debris,17-7-16_51PTS,11
+D,0,Non-Pollutants as Debris,19-9-18_16PDC,4
+D,0,Non-Pollutants as Debris,22-12-20_18QYF,2
+D,0,Non-Pollutants as Debris,27-1-19_16PCC,10
+D,0,Non-Pollutants as Debris,28-9-20_16PCC,10
+D,0,Non-Pollutants as Debris,3-11-16_16PDC,15
+D,0,Non-Pollutants as Debris,30-8-18_16PCC,21
+D,0,Non-Pollutants as Debris,4-3-18_50LLR,3
+D,0,Water as Algae,14-9-18_16PCC,1
+D,0,Water as Algae,22-12-20_18QYF,3
+D,0,Water as Algae,3-11-16_16PDC,3
+D,0,Water as Algae,30-8-18_16PCC,2
+D,0,Water as Algae,4-3-18_50LLR,6
+D,0,Algae as Water,14-9-18_16PCC,3
+D,0,Algae as Water,27-1-19_16QED,3
+D,0,Algae as Water,30-8-18_16PCC,2
+D,0,Debris as Water,12-12-20_16PCC,2
+D,0,Debris as Water,18-5-19_51PTS,2
+D,0,Debris as Water,19-9-18_16PDC,7
+D,0,Debris as Water,27-1-19_16PCC,1
+D,0,Debris as Water,28-9-20_16PCC,1
+D,0,Debris as Water,3-11-16_16PDC,17
+D,0,Debris as Water,30-8-18_16PCC,3
+D,0,Debris as Water,4-3-18_50LLR,2
+D,1,Debris as Algae,4-3-18_50LLR,2
+D,1,Algae as Debris,14-9-18_16PCC,2
+D,1,Algae as Debris,27-1-19_16PCC,6
+D,1,Algae as Debris,3-11-16_16PDC,3
+D,1,Algae as Debris,30-8-18_16PCC,2
+D,1,Sediment as Algae,14-9-18_16PCC,74
+D,1,Water as Debris,12-12-20_16PCC,3
+D,1,Water as Debris,14-9-18_16PCC,41
+D,1,Water as Debris,15-11-20_16PCC,32
+D,1,Water as Debris,16-2-18_16PEC,3
+D,1,Water as Debris,19-9-18_16PDC,5
+D,1,Water as Debris,22-12-20_18QYF,1
+D,1,Water as Debris,27-1-19_16PCC,41
+D,1,Water as Debris,27-1-19_16QED,8
+D,1,Water as Debris,28-9-20_16PCC,2
+D,1,Water as Debris,3-11-16_16PDC,12
+D,1,Water as Debris,30-8-18_16PCC,14
+D,1,Water as Debris,4-3-18_50LLR,93
+D,1,Non-Pollutants as Debris,15-11-20_16PCC,13
+D,1,Non-Pollutants as Debris,16-2-18_16PEC,1
+D,1,Non-Pollutants as Debris,17-7-16_51PTS,21
+D,1,Non-Pollutants as Debris,18-5-19_51PTS,3
+D,1,Non-Pollutants as Debris,19-9-18_16PDC,1
+D,1,Non-Pollutants as Debris,22-12-20_18QYF,2
+D,1,Non-Pollutants as Debris,27-1-19_16PCC,22
+D,1,Non-Pollutants as Debris,27-1-19_16QED,7
+D,1,Non-Pollutants as Debris,28-9-20_16PCC,9
+D,1,Non-Pollutants as Debris,3-11-16_16PDC,15
+D,1,Non-Pollutants as Debris,30-8-18_16PCC,22
+D,1,Non-Pollutants as Debris,4-3-18_50LLR,19
+D,1,Water as Algae,14-9-18_16PCC,1
+D,1,Water as Algae,22-12-20_18QYF,3
+D,1,Water as Algae,27-1-19_16PCC,2
+D,1,Water as Algae,27-1-19_16QED,5
+D,1,Water as Algae,3-11-16_16PDC,2
+D,1,Water as Algae,30-8-18_16PCC,1
+D,1,Water as Algae,4-3-18_50LLR,6
+D,1,Algae as Water,14-9-18_16PCC,2
+D,1,Algae as Water,27-1-19_16PCC,3
+D,1,Algae as Water,27-1-19_16QED,4
+D,1,Algae as Water,30-8-18_16PCC,12
+D,1,Debris as Water,15-11-20_16PCC,2
+D,1,Debris as Water,18-5-19_51PTS,3
+D,1,Debris as Water,19-9-18_16PDC,11
+D,1,Debris as Water,27-1-19_16PCC,23
+D,1,Debris as Water,28-9-20_16PCC,1
+D,1,Debris as Water,3-11-16_16PDC,20
+D,1,Debris as Water,30-8-18_16PCC,12
+D,1,Debris as Water,4-3-18_50LLR,1
+D,2,Debris as Algae,17-7-16_51PTS,7
+D,2,Algae as Debris,14-9-18_16PCC,5
+D,2,Algae as Debris,3-11-16_16PDC,8
+D,2,Algae as Debris,30-8-18_16PCC,2
+D,2,Algae as Sediment,14-9-18_16PCC,1
+D,2,Algae as Sediment,30-8-18_16PCC,3
+D,2,Sediment as Algae,14-9-18_16PCC,74
+D,2,Water as Debris,12-12-20_16PCC,3
+D,2,Water as Debris,14-11-18_48PZC,1
+D,2,Water as Debris,14-9-18_16PCC,43
+D,2,Water as Debris,15-11-20_16PCC,46
+D,2,Water as Debris,16-2-18_16PEC,17
+D,2,Water as Debris,19-9-18_16PDC,1
+D,2,Water as Debris,22-12-20_18QYF,1
+D,2,Water as Debris,27-1-19_16PCC,30
+D,2,Water as Debris,27-1-19_16QED,43
+D,2,Water as Debris,28-9-20_16PCC,2
+D,2,Water as Debris,3-11-16_16PDC,38
+D,2,Water as Debris,30-8-18_16PCC,174
+D,2,Water as Debris,4-3-18_50LLR,125
+D,2,Non-Pollutants as Debris,15-11-20_16PCC,17
+D,2,Non-Pollutants as Debris,17-7-16_51PTS,15
+D,2,Non-Pollutants as Debris,19-9-18_16PDC,5
+D,2,Non-Pollutants as Debris,22-12-20_18QYF,2
+D,2,Non-Pollutants as Debris,27-1-19_16PCC,9
+D,2,Non-Pollutants as Debris,27-1-19_16QED,1
+D,2,Non-Pollutants as Debris,28-9-20_16PCC,9
+D,2,Non-Pollutants as Debris,3-11-16_16PDC,16
+D,2,Non-Pollutants as Debris,30-8-18_16PCC,12
+D,2,Non-Pollutants as Debris,4-3-18_50LLR,3
+D,2,Water as Algae,16-2-18_16PEC,6
+D,2,Water as Algae,27-1-19_16PCC,1
+D,2,Water as Algae,27-1-19_16QED,13
+D,2,Water as Algae,3-11-16_16PDC,1
+D,2,Water as Algae,4-3-18_50LLR,5
+D,2,Algae as Water,27-1-19_16QED,3
+D,2,Algae as Water,3-11-16_16PDC,1
+D,2,Debris as Water,12-12-20_16PCC,2
+D,2,Debris as Water,19-9-18_16PDC,4
+D,2,Debris as Water,27-1-19_16PCC,1
+D,2,Debris as Water,3-11-16_16PDC,10
+D,2,Debris as Water,30-8-18_16PCC,3
+D,2,Debris as Water,4-3-18_50LLR,1
+D + T 0.50,0,Debris as Algae,4-3-18_50LLR,5
+D + T 0.50,0,Algae as Debris,3-11-16_16PDC,2
+D + T 0.50,0,Algae as Debris,30-8-18_16PCC,1
+D + T 0.50,0,Water as Debris,14-11-18_48PZC,3
+D + T 0.50,0,Water as Debris,14-9-18_16PCC,9
+D + T 0.50,0,Water as Debris,15-11-20_16PCC,24
+D + T 0.50,0,Water as Debris,16-2-18_16PEC,7
+D + T 0.50,0,Water as Debris,19-9-18_16PDC,5
+D + T 0.50,0,Water as Debris,27-1-19_16PCC,36
+D + T 0.50,0,Water as Debris,27-1-19_16QED,28
+D + T 0.50,0,Water as Debris,28-9-20_16PCC,1
+D + T 0.50,0,Water as Debris,3-11-16_16PDC,9
+D + T 0.50,0,Water as Debris,30-8-18_16PCC,9
+D + T 0.50,0,Water as Debris,4-3-18_50LLR,88
+D + T 0.50,0,Non-Pollutants as Debris,14-11-18_48PZC,8
+D + T 0.50,0,Non-Pollutants as Debris,15-11-20_16PCC,15
+D + T 0.50,0,Non-Pollutants as Debris,17-7-16_51PTS,10
+D + T 0.50,0,Non-Pollutants as Debris,19-9-18_16PDC,2
+D + T 0.50,0,Non-Pollutants as Debris,22-12-20_18QYF,2
+D + T 0.50,0,Non-Pollutants as Debris,27-1-19_16PCC,9
+D + T 0.50,0,Non-Pollutants as Debris,28-9-20_16PCC,6
+D + T 0.50,0,Non-Pollutants as Debris,3-11-16_16PDC,14
+D + T 0.50,0,Non-Pollutants as Debris,30-8-18_16PCC,21
+D + T 0.50,0,Non-Pollutants as Debris,4-3-18_50LLR,3
+D + T 0.50,0,Water as Algae,14-9-18_16PCC,1
+D + T 0.50,0,Water as Algae,22-12-20_18QYF,3
+D + T 0.50,0,Water as Algae,3-11-16_16PDC,3
+D + T 0.50,0,Water as Algae,30-8-18_16PCC,2
+D + T 0.50,0,Water as Algae,4-3-18_50LLR,6
+D + T 0.50,0,Algae as Water,14-9-18_16PCC,3
+D + T 0.50,0,Algae as Water,27-1-19_16QED,5
+D + T 0.50,0,Algae as Water,30-8-18_16PCC,2
+D + T 0.50,0,Debris as Water,12-12-20_16PCC,2
+D + T 0.50,0,Debris as Water,18-5-19_51PTS,2
+D + T 0.50,0,Debris as Water,19-9-18_16PDC,10
+D + T 0.50,0,Debris as Water,27-1-19_16PCC,1
+D + T 0.50,0,Debris as Water,28-9-20_16PCC,1
+D + T 0.50,0,Debris as Water,3-11-16_16PDC,18
+D + T 0.50,0,Debris as Water,30-8-18_16PCC,3
+D + T 0.50,0,Debris as Water,4-3-18_50LLR,4
+D + T 0.50,1,Debris as Algae,17-7-16_51PTS,5
+D + T 0.50,1,Debris as Algae,4-3-18_50LLR,3
+D + T 0.50,1,Algae as Debris,3-11-16_16PDC,1
+D + T 0.50,1,Algae as Debris,30-8-18_16PCC,1
+D + T 0.50,1,Sediment as Algae,14-9-18_16PCC,74
+D + T 0.50,1,Water as Debris,12-12-20_16PCC,2
+D + T 0.50,1,Water as Debris,14-9-18_16PCC,28
+D + T 0.50,1,Water as Debris,15-11-20_16PCC,22
+D + T 0.50,1,Water as Debris,16-2-18_16PEC,1
+D + T 0.50,1,Water as Debris,19-9-18_16PDC,3
+D + T 0.50,1,Water as Debris,27-1-19_16PCC,35
+D + T 0.50,1,Water as Debris,27-1-19_16QED,4
+D + T 0.50,1,Water as Debris,28-9-20_16PCC,1
+D + T 0.50,1,Water as Debris,3-11-16_16PDC,7
+D + T 0.50,1,Water as Debris,30-8-18_16PCC,7
+D + T 0.50,1,Water as Debris,4-3-18_50LLR,54
+D + T 0.50,1,Non-Pollutants as Debris,15-11-20_16PCC,9
+D + T 0.50,1,Non-Pollutants as Debris,16-2-18_16PEC,1
+D + T 0.50,1,Non-Pollutants as Debris,17-7-16_51PTS,15
+D + T 0.50,1,Non-Pollutants as Debris,19-9-18_16PDC,1
+D + T 0.50,1,Non-Pollutants as Debris,22-12-20_18QYF,2
+D + T 0.50,1,Non-Pollutants as Debris,27-1-19_16PCC,22
+D + T 0.50,1,Non-Pollutants as Debris,27-1-19_16QED,6
+D + T 0.50,1,Non-Pollutants as Debris,28-9-20_16PCC,5
+D + T 0.50,1,Non-Pollutants as Debris,3-11-16_16PDC,14
+D + T 0.50,1,Non-Pollutants as Debris,30-8-18_16PCC,20
+D + T 0.50,1,Non-Pollutants as Debris,4-3-18_50LLR,12
+D + T 0.50,1,Water as Algae,14-9-18_16PCC,1
+D + T 0.50,1,Water as Algae,22-12-20_18QYF,3
+D + T 0.50,1,Water as Algae,27-1-19_16PCC,2
+D + T 0.50,1,Water as Algae,27-1-19_16QED,5
+D + T 0.50,1,Water as Algae,3-11-16_16PDC,2
+D + T 0.50,1,Water as Algae,30-8-18_16PCC,1
+D + T 0.50,1,Water as Algae,4-3-18_50LLR,8
+D + T 0.50,1,Algae as Water,14-9-18_16PCC,3
+D + T 0.50,1,Algae as Water,27-1-19_16PCC,5
+D + T 0.50,1,Algae as Water,27-1-19_16QED,4
+D + T 0.50,1,Algae as Water,30-8-18_16PCC,12
+D + T 0.50,1,Debris as Water,12-12-20_16PCC,1
+D + T 0.50,1,Debris as Water,15-11-20_16PCC,2
+D + T 0.50,1,Debris as Water,18-5-19_51PTS,3
+D + T 0.50,1,Debris as Water,19-9-18_16PDC,13
+D + T 0.50,1,Debris as Water,27-1-19_16PCC,26
+D + T 0.50,1,Debris as Water,28-9-20_16PCC,1
+D + T 0.50,1,Debris as Water,3-11-16_16PDC,21
+D + T 0.50,1,Debris as Water,30-8-18_16PCC,15
+D + T 0.50,1,Debris as Water,4-3-18_50LLR,4
+D + T 0.50,2,Debris as Algae,17-7-16_51PTS,9
+D + T 0.50,2,Algae as Debris,14-9-18_16PCC,1
+D + T 0.50,2,Algae as Debris,3-11-16_16PDC,2
+D + T 0.50,2,Algae as Debris,30-8-18_16PCC,2
+D + T 0.50,2,Algae as Sediment,14-9-18_16PCC,1
+D + T 0.50,2,Algae as Sediment,30-8-18_16PCC,3
+D + T 0.50,2,Sediment as Algae,14-9-18_16PCC,74
+D + T 0.50,2,Water as Debris,12-12-20_16PCC,1
+D + T 0.50,2,Water as Debris,14-9-18_16PCC,22
+D + T 0.50,2,Water as Debris,15-11-20_16PCC,27
+D + T 0.50,2,Water as Debris,16-2-18_16PEC,3
+D + T 0.50,2,Water as Debris,27-1-19_16PCC,16
+D + T 0.50,2,Water as Debris,27-1-19_16QED,27
+D + T 0.50,2,Water as Debris,28-9-20_16PCC,1
+D + T 0.50,2,Water as Debris,3-11-16_16PDC,13
+D + T 0.50,2,Water as Debris,30-8-18_16PCC,72
+D + T 0.50,2,Water as Debris,4-3-18_50LLR,79
+D + T 0.50,2,Non-Pollutants as Debris,15-11-20_16PCC,12
+D + T 0.50,2,Non-Pollutants as Debris,17-7-16_51PTS,11
+D + T 0.50,2,Non-Pollutants as Debris,19-9-18_16PDC,3
+D + T 0.50,2,Non-Pollutants as Debris,22-12-20_18QYF,2
+D + T 0.50,2,Non-Pollutants as Debris,27-1-19_16PCC,9
+D + T 0.50,2,Non-Pollutants as Debris,27-1-19_16QED,1
+D + T 0.50,2,Non-Pollutants as Debris,28-9-20_16PCC,4
+D + T 0.50,2,Non-Pollutants as Debris,3-11-16_16PDC,15
+D + T 0.50,2,Non-Pollutants as Debris,30-8-18_16PCC,9
+D + T 0.50,2,Non-Pollutants as Debris,4-3-18_50LLR,3
+D + T 0.50,2,Water as Algae,16-2-18_16PEC,8
+D + T 0.50,2,Water as Algae,22-12-20_18QYF,1
+D + T 0.50,2,Water as Algae,27-1-19_16PCC,2
+D + T 0.50,2,Water as Algae,27-1-19_16QED,13
+D + T 0.50,2,Water as Algae,3-11-16_16PDC,5
+D + T 0.50,2,Water as Algae,4-3-18_50LLR,6
+D + T 0.50,2,Algae as Water,14-9-18_16PCC,2
+D + T 0.50,2,Algae as Water,27-1-19_16QED,3
+D + T 0.50,2,Algae as Water,3-11-16_16PDC,1
+D + T 0.50,2,Debris as Water,12-12-20_16PCC,2
+D + T 0.50,2,Debris as Water,19-9-18_16PDC,6
+D + T 0.50,2,Debris as Water,27-1-19_16PCC,2
+D + T 0.50,2,Debris as Water,3-11-16_16PDC,15
+D + T 0.50,2,Debris as Water,30-8-18_16PCC,3
+D + T 0.50,2,Debris as Water,4-3-18_50LLR,1

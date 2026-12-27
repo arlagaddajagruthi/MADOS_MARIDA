@@ -1,0 +1,61 @@
+,,1 Marine Debris,2 Algae,3 Water,4 Sediment-Laden Water,5 Non-Pollutants
+"Baseline, seed 0",1 Marine Debris,884,1,118,0,72
+"Baseline, seed 0",2 Algae,20,1462,70,0,0
+"Baseline, seed 0",3 Water,189,16,63935,22,54
+"Baseline, seed 0",4 Sediment-Laden Water,6,0,71,125488,0
+"Baseline, seed 0",5 Non-Pollutants,184,0,116,0,1132
+"Baseline, seed 1",1 Marine Debris,827,2,156,0,90
+"Baseline, seed 1",2 Algae,18,1499,35,0,0
+"Baseline, seed 1",3 Water,84,17,63903,0,212
+"Baseline, seed 1",4 Sediment-Laden Water,61,1,257,125246,0
+"Baseline, seed 1",5 Non-Pollutants,190,0,149,0,1093
+"Baseline, seed 2",1 Marine Debris,911,0,71,0,93
+"Baseline, seed 2",2 Algae,102,1368,31,51,0
+"Baseline, seed 2",3 Water,97,2,63794,10,313
+"Baseline, seed 2",4 Sediment-Laden Water,6,4,105,125449,1
+"Baseline, seed 2",5 Non-Pollutants,114,0,56,0,1262
+"Baseline + T 0.60 (A), seed 0",1 Marine Debris,830,10,153,0,82
+"Baseline + T 0.60 (A), seed 0",2 Algae,6,1475,71,0,0
+"Baseline + T 0.60 (A), seed 0",3 Water,101,17,63987,23,88
+"Baseline + T 0.60 (A), seed 0",4 Sediment-Laden Water,2,0,73,125490,0
+"Baseline + T 0.60 (A), seed 0",5 Non-Pollutants,134,0,125,0,1173
+"Baseline + T 0.60 (A), seed 1",1 Marine Debris,614,8,232,0,221
+"Baseline + T 0.60 (A), seed 1",2 Algae,0,1510,38,0,4
+"Baseline + T 0.60 (A), seed 1",3 Water,30,21,63920,0,245
+"Baseline + T 0.60 (A), seed 1",4 Sediment-Laden Water,2,1,261,125301,0
+"Baseline + T 0.60 (A), seed 1",5 Non-Pollutants,102,1,154,0,1175
+"Baseline + T 0.60 (A), seed 2",1 Marine Debris,813,2,117,0,143
+"Baseline + T 0.60 (A), seed 2",2 Algae,53,1409,38,51,1
+"Baseline + T 0.60 (A), seed 2",3 Water,29,2,63819,10,356
+"Baseline + T 0.60 (A), seed 2",4 Sediment-Laden Water,2,6,105,125449,3
+"Baseline + T 0.60 (A), seed 2",5 Non-Pollutants,84,0,60,0,1288
+"D, seed 0",1 Marine Debris,912,0,77,0,86
+"D, seed 0",2 Algae,24,1491,12,25,0
+"D, seed 0",3 Water,95,17,63791,0,313
+"D, seed 0",4 Sediment-Laden Water,5,5,17,125538,0
+"D, seed 0",5 Non-Pollutants,108,0,32,0,1292
+"D, seed 1",1 Marine Debris,888,5,95,0,87
+"D, seed 1",2 Algae,38,1441,73,0,0
+"D, seed 1",3 Water,99,31,63919,1,166
+"D, seed 1",4 Sediment-Laden Water,8,102,24,125431,0
+"D, seed 1",5 Non-Pollutants,120,0,49,0,1263
+"D, seed 2",1 Marine Debris,883,5,57,0,130
+"D, seed 2",2 Algae,55,1477,6,14,0
+"D, seed 2",3 Water,136,12,63483,319,266
+"D, seed 2",4 Sediment-Laden Water,9,92,10,125453,1
+"D, seed 2",5 Non-Pollutants,95,0,50,0,1287
+"D + T 0.50, seed 0",1 Marine Debris,891,2,91,0,91
+"D + T 0.50, seed 0",2 Algae,13,1501,13,25,0
+"D + T 0.50, seed 0",3 Water,51,20,63807,0,338
+"D + T 0.50, seed 0",4 Sediment-Laden Water,2,5,18,125540,0
+"D + T 0.50, seed 0",5 Non-Pollutants,103,0,32,0,1297
+"D + T 0.50, seed 1",1 Marine Debris,834,15,123,0,103
+"D + T 0.50, seed 1",2 Algae,5,1466,74,0,7
+"D + T 0.50, seed 1",3 Water,44,35,63937,1,199
+"D + T 0.50, seed 1",4 Sediment-Laden Water,5,104,25,125431,0
+"D + T 0.50, seed 1",5 Non-Pollutants,103,0,50,0,1279
+"D + T 0.50, seed 2",1 Marine Debris,834,7,81,0,153
+"D + T 0.50, seed 2",2 Algae,33,1495,7,14,3
+"D + T 0.50, seed 2",3 Water,47,13,63518,319,319
+"D + T 0.50, seed 2",4 Sediment-Laden Water,4,92,12,125453,4
+"D + T 0.50, seed 2",5 Non-Pollutants,82,0,53,0,1297

@@ -1,0 +1,32 @@
+{
+  "written": "2026-12-16T23:17:24",
+  "before_loading_the_test_split": true,
+  "configurations": [
+    "Baseline",
+    "D",
+    "D + T 0.50"
+  ],
+  "D_threshold": 0.5,
+  "threshold_source": "validation, seed 0",
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "checkpoint_rule": "best validation macro F1",
+  "checkpoints_sha256": {
+    "Baseline_seed0": "3cb37562afb630544ec433ae5274cb2fba0161110b92ec231e026bdaa05a7fb6",
+    "D_seed0": "56b1e4e8a795be53cfe936b55cc55aa0e945aeb1b0209ee566ea3cca63d3b765",
+    "Baseline_seed1": "77e8f934598635a2cbbdedd1a735055e75747f9593ea068daffaebc2b7fa5401",
+    "D_seed1": "ec4018330836fb3600aa065e736d44b70932f411c609c8de642beeb4c51bbd50",
+    "Baseline_seed2": "c699f1301792a8a63f4dd8c397630a555d37bc847442a6cf698a8e784d93bdde",
+    "D_seed2": "8d283ada7847bc76cb2f220917ce5d57d96d26740e2c2a31b3c775b518abe89f"
+  },
+  "questions": [
+    "debris precision and F1 gain on test",
+    "Algae F1 vs baseline",
+    "Algae / Sediment-Laden Water confusion",
+    "Marine Debris / Algae confusion",
+    "mean and SD of all class metrics"
+  ]
+}

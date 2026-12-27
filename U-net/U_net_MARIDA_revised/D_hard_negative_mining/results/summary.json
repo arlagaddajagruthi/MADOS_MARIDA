@@ -1,0 +1,314 @@
+{
+ "experiment": "D_hard_negative_mining",
+ "selected_epoch": 44,
+ "selected_threshold": 0.5,
+ "recall_floor_reachable": true,
+ "variants": {
+  "argmax": {
+   "overall": {
+    "n_pixels": 193840,
+    "overall_accuracy": 0.9957903425505572,
+    "macro_precision": 0.9088698690635466,
+    "macro_recall": 0.94089385796665,
+    "macro_f1": 0.9235441938690568,
+    "weighted_precision": 0.9961716794884119,
+    "weighted_recall": 0.9957903425505572,
+    "weighted_f1": 0.9959313506849626,
+    "mean_iou": 0.868302419140375,
+    "weighted_iou": 0.9925606066816015,
+    "cohen_kappa": 0.9910618110147933,
+    "classes_without_support": []
+   },
+   "per_class": [
+    {
+     "class_id": 1,
+     "class_name": "Marine Debris",
+     "precision": 0.7972027972027972,
+     "recall": 0.8483720930232558,
+     "f1": 0.821991888237945,
+     "iou": 0.6977811782708493,
+     "support_true": 1075,
+     "predicted": 1144
+    },
+    {
+     "class_id": 2,
+     "class_name": "Algae",
+     "precision": 0.985459352280238,
+     "recall": 0.9606958762886598,
+     "f1": 0.9729200652528548,
+     "iou": 0.9472681067344345,
+     "support_true": 1552,
+     "predicted": 1513
+    },
+    {
+     "class_id": 3,
+     "class_name": "Water",
+     "precision": 0.9978413552534844,
+     "recall": 0.9933817117229351,
+     "f1": 0.99560653946701,
+     "iou": 0.9912515150573391,
+     "support_true": 64216,
+     "predicted": 63929
+    },
+    {
+     "class_id": 4,
+     "class_name": "Sediment-Laden Water",
+     "precision": 0.9998008967609885,
+     "recall": 0.9997849719268904,
+     "f1": 0.9997929342805263,
+     "iou": 0.9995859542957242,
+     "support_true": 125565,
+     "predicted": 125563
+    },
+    {
+     "class_id": 5,
+     "class_name": "Non-Pollutants",
+     "precision": 0.7640449438202247,
+     "recall": 0.9022346368715084,
+     "f1": 0.8274095421069484,
+     "iou": 0.7056253413435282,
+     "support_true": 1432,
+     "predicted": 1691
+    }
+   ],
+   "confusion_matrix": [
+    [
+     912,
+     0,
+     77,
+     0,
+     86
+    ],
+    [
+     24,
+     1491,
+     12,
+     25,
+     0
+    ],
+    [
+     95,
+     17,
+     63791,
+     0,
+     313
+    ],
+    [
+     5,
+     5,
+     17,
+     125538,
+     0
+    ],
+    [
+     108,
+     0,
+     32,
+     0,
+     1292
+    ]
+   ],
+   "debris_false_positives": {
+    "Dense Sargassum": 3,
+    "Sparse Sargassum": 21,
+    "Natural Organic Material": 76,
+    "Ship": 32,
+    "Marine Water": 3,
+    "Sediment-Laden Water": 5,
+    "Foam": 42,
+    "Turbid Water": 0,
+    "Shallow Water": 0,
+    "Waves": 2,
+    "Cloud Shadows": 5,
+    "Wakes": 11,
+    "Mixed Water": 32
+   }
+  },
+  "T_0.50": {
+   "overall": {
+    "n_pixels": 193840,
+    "overall_accuracy": 0.9958522492777548,
+    "macro_precision": 0.9143474998173755,
+    "macro_recall": 0.9390268824573234,
+    "macro_f1": 0.9252300471207203,
+    "weighted_precision": 0.996211538376068,
+    "weighted_recall": 0.9958522492777548,
+    "weighted_f1": 0.9959768332417307,
+    "mean_iou": 0.870926457609278,
+    "weighted_iou": 0.9926365063925322,
+    "cohen_kappa": 0.9911921156121798,
+    "classes_without_support": []
+   },
+   "per_class": [
+    {
+     "class_id": 1,
+     "class_name": "Marine Debris",
+     "precision": 0.840566037735849,
+     "recall": 0.8288372093023256,
+     "f1": 0.8346604215456674,
+     "iou": 0.7162379421221865,
+     "support_true": 1075,
+     "predicted": 1060
+    },
+    {
+     "class_id": 2,
+     "class_name": "Algae",
+     "precision": 0.9823298429319371,
+     "recall": 0.967139175257732,
+     "f1": 0.9746753246753247,
+     "iou": 0.9506016466117796,
+     "support_true": 1552,
+     "predicted": 1528
+    },
+    {
+     "class_id": 3,
+     "class_name": "Water",
+     "precision": 0.9975922827973296,
+     "recall": 0.9936308708110129,
+     "f1": 0.9956076363154076,
+     "iou": 0.9912536896069598,
+     "support_true": 64216,
+     "predicted": 63961
+    },
+    {
+     "class_id": 4,
+     "class_name": "Sediment-Laden Water",
+     "precision": 0.999800899932306,
+     "recall": 0.999800899932306,
+     "f1": 0.999800899932306,
+     "iou": 0.999601879130504,
+     "support_true": 125565,
+     "predicted": 125565
+    },
+    {
+     "class_id": 5,
+     "class_name": "Non-Pollutants",
+     "precision": 0.7514484356894554,
+     "recall": 0.9057262569832403,
+     "f1": 0.8214059531348955,
+     "iou": 0.6969371305749597,
+     "support_true": 1432,
+     "predicted": 1726
+    }
+   ],
+   "confusion_matrix": [
+    [
+     891,
+     2,
+     91,
+     0,
+     91
+    ],
+    [
+     13,
+     1501,
+     13,
+     25,
+     0
+    ],
+    [
+     51,
+     20,
+     63807,
+     0,
+     338
+    ],
+    [
+     2,
+     5,
+     18,
+     125540,
+     0
+    ],
+    [
+     103,
+     0,
+     32,
+     0,
+     1297
+    ]
+   ],
+   "debris_false_positives": {
+    "Dense Sargassum": 3,
+    "Sparse Sargassum": 10,
+    "Natural Organic Material": 76,
+    "Ship": 27,
+    "Marine Water": 0,
+    "Sediment-Laden Water": 2,
+    "Foam": 23,
+    "Turbid Water": 0,
+    "Shallow Water": 0,
+    "Waves": 0,
+    "Cloud Shadows": 1,
+    "Wakes": 6,
+    "Mixed Water": 21
+   }
+  }
+ },
+ "ranking_baseline": {
+  "average_precision": 0.8203331021004727,
+  "precision_at_recall_0.75": 0.7877312560856865,
+  "precision_at_recall_0.77": 0.7764265668849392,
+  "precision_at_recall_0.8": 0.7319148936170212,
+  "precision_at_recall_0.85": 0.6477675407512402
+ },
+ "ranking_experiment": {
+  "average_precision": 0.8606549271323903,
+  "precision_at_recall_0.75": 0.8848684210526315,
+  "precision_at_recall_0.77": 0.8808510638297873,
+  "precision_at_recall_0.8": 0.8660624370594159,
+  "precision_at_recall_0.85": 0.8110026619343389
+ },
+ "bootstrap_argmax_minus_baseline": {
+  "MD precision": {
+   "ci95": [
+    0.0371,
+    0.1671
+   ],
+   "share_improved": 0.9995
+  },
+  "MD recall": {
+   "ci95": [
+    -0.0093,
+    0.0447
+   ],
+   "share_improved": 0.915
+  },
+  "MD F1": {
+   "ci95": [
+    0.0279,
+    0.1285
+   ],
+   "share_improved": 0.9995
+  },
+  "macro F1": {
+   "ci95": [
+    -0.0176,
+    0.026
+   ],
+   "share_improved": 0.8415
+  }
+ },
+ "last_5_epochs_mean_min_max": {
+  "val_P Marine Debris": [
+   0.7535252582269518,
+   0.7233870967741935,
+   0.7972027972027972
+  ],
+  "val_R Marine Debris": [
+   0.8373953488372093,
+   0.8093023255813954,
+   0.8530232558139534
+  ],
+  "val_F1 Marine Debris": [
+   0.7931176671673584,
+   0.7658450704225352,
+   0.821991888237945
+  ],
+  "val_macroF1": [
+   0.9182323910781394,
+   0.9138002458060006,
+   0.9235441938690568
+  ]
+ }
+}

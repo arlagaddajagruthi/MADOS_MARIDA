@@ -1,0 +1,14 @@
+{
+  "n_pixels": 193840,
+  "overall_accuracy": 0.9935874948411061,
+  "macro_precision": 0.8979094755071946,
+  "macro_recall": 0.9266103745654479,
+  "macro_f1": 0.910107245195918,
+  "weighted_precision": 0.9940179423808555,
+  "weighted_recall": 0.9935874948411061,
+  "weighted_f1": 0.9937186251754427,
+  "mean_iou": 0.8464846343087429,
+  "weighted_iou": 0.9883249999237482,
+  "cohen_kappa": 0.9863757076925113,
+  "classes_without_support": []
+}

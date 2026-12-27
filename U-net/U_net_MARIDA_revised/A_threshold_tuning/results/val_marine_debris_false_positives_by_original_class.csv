@@ -1,0 +1,15 @@
+,labelled_pixels,baseline_argmax,T_0.60
+Dense Sargassum (Algae),1167,2,0
+Sparse Sargassum (Algae),385,18,6
+Natural Organic Material (Non-Pollutants),92,86,70
+Ship (Non-Pollutants),1340,98,64
+Marine Water (Water),18839,0,0
+Sediment-Laden Water (Sediment-Laden Water),125565,6,2
+Foam (Water),369,144,81
+Turbid Water (Water),38566,1,0
+Shallow Water (Water),1011,0,0
+Waves (Water),987,4,1
+Cloud Shadows (Water),2404,0,0
+Wakes (Water),1946,11,6
+Mixed Water (Water),94,29,13
+Total false positives,192765,399,243

@@ -1,0 +1,194 @@
+{
+ "experiment": "B_focal",
+ "selected_epoch": 39,
+ "selected_threshold": null,
+ "recall_floor_reachable": true,
+ "variants": {
+  "argmax": {
+   "overall": {
+    "n_pixels": 193840,
+    "overall_accuracy": 0.9833728848534874,
+    "macro_precision": 0.8798951256851509,
+    "macro_recall": 0.9136553184448706,
+    "macro_f1": 0.8955143613302035,
+    "weighted_precision": 0.984145250023665,
+    "weighted_recall": 0.9833728848534874,
+    "weighted_f1": 0.9835934658701757,
+    "mean_iou": 0.8241910698553598,
+    "weighted_iou": 0.9686622093716166,
+    "cohen_kappa": 0.9649662020834323,
+    "classes_without_support": []
+   },
+   "per_class": [
+    {
+     "class_id": 1,
+     "class_name": "Marine Debris",
+     "precision": 0.746415770609319,
+     "recall": 0.7748837209302326,
+     "f1": 0.7603833865814696,
+     "iou": 0.6134020618556701,
+     "support_true": 1075,
+     "predicted": 1116
+    },
+    {
+     "class_id": 2,
+     "class_name": "Algae",
+     "precision": 0.9526281635301752,
+     "recall": 0.9458762886597938,
+     "f1": 0.949240219851277,
+     "iou": 0.9033846153846153,
+     "support_true": 1552,
+     "predicted": 1541
+    },
+    {
+     "class_id": 3,
+     "class_name": "Water",
+     "precision": 0.9634114996749369,
+     "recall": 0.992291640712595,
+     "f1": 0.9776383316584456,
+     "iou": 0.956254877243532,
+     "support_true": 64216,
+     "predicted": 66141
+    },
+    {
+     "class_id": 4,
+     "class_name": "Sediment-Laden Water",
+     "precision": 0.999991892724531,
+     "recall": 0.9823199139887707,
+     "f1": 0.991077131986935,
+     "iou": 0.9823120908526194,
+     "support_true": 125565,
+     "predicted": 123346
+    },
+    {
+     "class_id": 5,
+     "class_name": "Non-Pollutants",
+     "precision": 0.7370283018867925,
+     "recall": 0.8729050279329609,
+     "f1": 0.7992327365728901,
+     "iou": 0.6656017039403621,
+     "support_true": 1432,
+     "predicted": 1696
+    }
+   ],
+   "confusion_matrix": [
+    [
+     833,
+     10,
+     97,
+     0,
+     135
+    ],
+    [
+     22,
+     1468,
+     62,
+     0,
+     0
+    ],
+    [
+     120,
+     63,
+     63721,
+     1,
+     311
+    ],
+    [
+     6,
+     0,
+     2214,
+     123345,
+     0
+    ],
+    [
+     135,
+     0,
+     47,
+     0,
+     1250
+    ]
+   ],
+   "debris_false_positives": {
+    "Dense Sargassum": 3,
+    "Sparse Sargassum": 19,
+    "Natural Organic Material": 81,
+    "Ship": 54,
+    "Marine Water": 5,
+    "Sediment-Laden Water": 6,
+    "Foam": 34,
+    "Turbid Water": 4,
+    "Shallow Water": 0,
+    "Waves": 21,
+    "Cloud Shadows": 5,
+    "Wakes": 19,
+    "Mixed Water": 32
+   }
+  }
+ },
+ "ranking_baseline": {
+  "average_precision": 0.8203331021004727,
+  "precision_at_recall_0.75": 0.7877312560856865,
+  "precision_at_recall_0.77": 0.7764265668849392,
+  "precision_at_recall_0.8": 0.7319148936170212,
+  "precision_at_recall_0.85": 0.6477675407512402
+ },
+ "ranking_experiment": {
+  "average_precision": 0.8244479753904247,
+  "precision_at_recall_0.75": 0.7980295566502463,
+  "precision_at_recall_0.77": 0.7855787476280834,
+  "precision_at_recall_0.8": 0.7471763683753258,
+  "precision_at_recall_0.85": 0.6594516594516594
+ },
+ "bootstrap_argmax_minus_baseline": {
+  "MD precision": {
+   "ci95": [
+    0.0059,
+    0.1095
+   ],
+   "share_improved": 0.986
+  },
+  "MD recall": {
+   "ci95": [
+    -0.1349,
+    0.0291
+   ],
+   "share_improved": 0.117
+  },
+  "MD F1": {
+   "ci95": [
+    -0.0492,
+    0.073
+   ],
+   "share_improved": 0.641
+  },
+  "macro F1": {
+   "ci95": [
+    -0.0681,
+    0.0034
+   ],
+   "share_improved": 0.0605
+  }
+ },
+ "last_5_epochs_mean_min_max": {
+  "val_P Marine Debris": [
+   0.6196122437358518,
+   0.5966057441253264,
+   0.6418732782369146
+  ],
+  "val_R Marine Debris": [
+   0.8630697674418604,
+   0.8437209302325581,
+   0.8772093023255814
+  ],
+  "val_F1 Marine Debris": [
+   0.7211885529763002,
+   0.7011891062523974,
+   0.737633557578156
+  ],
+  "val_macroF1": [
+   0.8898404111354667,
+   0.8851550711112507,
+   0.8937033130146312
+  ]
+ }
+}

@@ -1,0 +1,23 @@
+{
+  "selected_checkpoint": {
+    "epoch": 45,
+    "macroF1": 0.9101246865848784,
+    "selected_on": "validation macro F1"
+  },
+  "checks": {
+    "checkpoint_loads_and_equals_selected_epoch": true,
+    "ignored_pixels_do_not_change_loss": true,
+    "val_inputs_finite": true,
+    "val_predictions_only_ids_1_to_5": true,
+    "val_confusion_matrix_5x5_and_sums_to_labelled_pixels": true,
+    "val_macro_f1_reproduces_training_log": true,
+    "test_inputs_finite": true,
+    "test_predictions_only_ids_1_to_5": true,
+    "test_confusion_matrix_5x5_and_sums_to_labelled_pixels": true,
+    "test_pixels_equal_RF_and_MariNeXt (162,020)": true,
+    "epochs_completed": 45,
+    "every_epoch_used_694_patches_139_batches": true,
+    "every_epoch_validated_on_193840_pixels": true,
+    "batches_without_usable_label_total": 0
+  }
+}
